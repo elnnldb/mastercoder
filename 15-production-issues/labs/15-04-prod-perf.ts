@@ -12,8 +12,15 @@ export async function batchFetch(
   ids: string[],
   fetchMany: (ids: string[]) => Promise<Row[]>
 ): Promise<Row[]> {
-  // TODO: single fetchMany; return rows in the same order as ids; skip missing
-  throw new Error('TODO: batchFetch')
+  // One round-trip; reorder by requested ids and drop missing.
+  const rows = await fetchMany(ids)
+  const byId = new Map(rows.map((r) => [r.id, r]))
+  const ordered: Row[] = []
+  for (const id of ids) {
+    const row = byId.get(id)
+    if (row) ordered.push(row)
+  }
+  return ordered
 }
 
 /**
@@ -22,6 +29,14 @@ export async function batchFetch(
  * Must be O(n) — one pass preferred.
  */
 export function selectVisible(rows: Row[], query: string, limit: number): Row[] {
-  // TODO
-  throw new Error('TODO: selectVisible')
+  const q = query.toLowerCase()
+  const out: Row[] = []
+  // Single pass: filter + early stop at limit.
+  for (const row of rows) {
+    if (!row.active) continue
+    if (!row.name.toLowerCase().includes(q)) continue
+    out.push(row)
+    if (out.length >= limit) break
+  }
+  return out
 }

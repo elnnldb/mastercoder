@@ -15,8 +15,8 @@ const RANK: Record<Target, number> = {
 
 /** Return the lowest-capability target (most compatible) from a list */
 export function weakestTarget(targets: Target[]): Target {
-  // TODO
-  throw new Error('TODO: weakestTarget')
+  // Lowest RANK = oldest/most compatible compile target.
+  return targets.reduce((a, b) => (RANK[b] < RANK[a] ? b : a))
 }
 
 /**
@@ -29,8 +29,8 @@ export function supportsFeature(
   target: Target,
   feature: 'optionalChaining' | 'nullishCoalescing' | 'topLevelAwait'
 ): boolean {
-  // TODO
-  throw new Error('TODO: supportsFeature')
+  const need = feature === 'topLevelAwait' ? 3 : 2
+  return RANK[target] >= need
 }
 
 /**
@@ -42,8 +42,7 @@ export function needsPolyfill(
   shippedTarget: Target,
   feature: 'optionalChaining' | 'nullishCoalescing' | 'topLevelAwait'
 ): boolean {
-  // TODO
-  throw new Error('TODO: needsPolyfill')
+  return !supportsFeature(shippedTarget, feature)
 }
 
 export { RANK }

@@ -36,8 +36,7 @@ export class Penguin implements Named, Swimmer {
 
 /** Only Flyers — must not accept Penguin */
 export function migrateSouth(birds: Flyer[]): string[] {
-  // TODO
-  throw new Error('TODO: migrateSouth')
+  return birds.map((b) => b.fly())
 }
 
 /**
@@ -64,6 +63,7 @@ export class InMemoryJobs implements JobReader, JobWriter {
 
 /** Depends only on JobReader — prove ISP by type + behavior */
 export async function formatJobReport(reader: JobReader): Promise<string> {
-  // TODO: return "jobs: a, b" or "jobs: (none)"
-  throw new Error('TODO: formatJobReport')
+  const jobs = await reader.list()
+  // Empty list gets an explicit sentinel so UI never shows "jobs: ".
+  return jobs.length === 0 ? 'jobs: (none)' : `jobs: ${jobs.join(', ')}`
 }

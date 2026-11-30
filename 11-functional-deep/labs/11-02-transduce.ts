@@ -6,15 +6,15 @@ export type Reducer<A, T> = (acc: A, value: T) => A
 
 export function mapR<T, U>(fn: (t: T) => U) {
   return <A>(reducer: Reducer<A, U>): Reducer<A, T> => {
-    // TODO
-    throw new Error('TODO: mapR')
+    // Transform the value before the downstream reducer sees it.
+    return (acc, value) => reducer(acc, fn(value))
   }
 }
 
 export function filterR<T>(pred: (t: T) => boolean) {
   return <A>(reducer: Reducer<A, T>): Reducer<A, T> => {
-    // TODO
-    throw new Error('TODO: filterR')
+    // Skip values that fail the predicate — one pass, no intermediate arrays.
+    return (acc, value) => (pred(value) ? reducer(acc, value) : acc)
   }
 }
 
@@ -24,8 +24,8 @@ export function transduce<T, A>(
   init: A,
   values: T[]
 ): A {
-  // TODO: apply xf to reducer, then reduce values
-  throw new Error('TODO: transduce')
+  const step = xf(reducer)
+  return values.reduce(step, init)
 }
 
 export const intoArray = <T>(acc: T[], v: T) => {

@@ -12,8 +12,7 @@ export type ExportMap = Record<string, string> // public path -> file
  * Drop names starting with '_' (internal by convention).
  */
 export function publicNames(exported: string[]): string[] {
-  // TODO
-  throw new Error('TODO: publicNames')
+  return exported.filter((n) => !n.startsWith('_')).sort()
 }
 
 /**
@@ -22,8 +21,10 @@ export function publicNames(exported: string[]): string[] {
  * subpath like './internal/x' → blocked unless in map.
  */
 export function isAllowedSubpath(exportMap: ExportMap, subpath: string): boolean {
-  // TODO: normalize: '' or '.' → '.'; ensure starts with './' for others except '.'
-  throw new Error('TODO: isAllowedSubpath')
+  // Normalize empty / bare root to '.'
+  let key = subpath === '' || subpath === '.' ? '.' : subpath
+  if (key !== '.' && !key.startsWith('./')) key = `./${key}`
+  return Object.prototype.hasOwnProperty.call(exportMap, key)
 }
 
 /**
@@ -31,6 +32,7 @@ export function isAllowedSubpath(exportMap: ExportMap, subpath: string): boolean
  * entries: [['.', 'dist/index.js'], ['./result', 'dist/result.js']]
  */
 export function lockExports(entries: Array<[string, string]>): ExportMap {
-  // TODO
-  throw new Error('TODO: lockExports')
+  const map: ExportMap = {}
+  for (const [path, file] of entries) map[path] = file
+  return map
 }

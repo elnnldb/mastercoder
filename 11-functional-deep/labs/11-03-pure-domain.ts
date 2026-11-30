@@ -6,16 +6,18 @@ export type RawFinding = { id: string; severity: string; title: string }
 export type Finding = { id: string; severity: 'low' | 'medium' | 'high'; title: string }
 
 export function parseSeverity(s: string): Finding['severity'] | null {
-  // TODO: accept low|medium|high case-insensitive; else null
-  throw new Error('TODO: parseSeverity')
+  const v = s.toLowerCase()
+  if (v === 'low' || v === 'medium' || v === 'high') return v
+  return null
 }
 
 export function normalizeFinding(raw: RawFinding): Finding | null {
-  // TODO
-  throw new Error('TODO: normalizeFinding')
+  const severity = parseSeverity(raw.severity)
+  if (!severity) return null
+  return { id: raw.id, severity, title: raw.title }
 }
 
 export function topNHigh(findings: Finding[], n: number): Finding[] {
-  // TODO: filter high, stable order preserved, take n — pure, no mutate input
-  throw new Error('TODO: topNHigh')
+  // Filter then slice — never mutate the input array.
+  return findings.filter((f) => f.severity === 'high').slice(0, n)
 }

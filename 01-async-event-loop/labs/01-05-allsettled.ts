@@ -1,5 +1,7 @@
 /**
  * Lab 01-05 — Promise.allSettled from scratch
+ *
+ * Unlike all(), this never short-circuits: every input becomes a descriptor.
  */
 
 export type Settled<T> =
@@ -16,6 +18,12 @@ export function allSettled<T>(
 export function allSettled(
   promises: Iterable<unknown>
 ): Promise<Array<Settled<unknown>>> {
-  // TODO: do not use Promise.allSettled
-  throw new Error('TODO: allSettled')
+  // Map each input to a non-rejecting promise, then wait for all of those.
+  const tasks = [...promises].map((p) =>
+    Promise.resolve(p).then(
+      (value): Settled<unknown> => ({ status: 'fulfilled', value }),
+      (reason): Settled<unknown> => ({ status: 'rejected', reason })
+    )
+  )
+  return Promise.all(tasks)
 }

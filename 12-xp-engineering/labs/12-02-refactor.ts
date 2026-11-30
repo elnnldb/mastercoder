@@ -27,11 +27,33 @@ export function legacyReport(rows: Row[]): string {
   return out
 }
 
+type Band = 'PASS' | 'WARN' | 'FAIL'
+
+/** Score bands mirror the legacy thresholds exactly. */
+function bandFor(score: number): Band {
+  if (score >= 80) return 'PASS'
+  if (score >= 50) return 'WARN'
+  return 'FAIL'
+}
+
+/** Marker + name casing differ per band (PASS uppercases the name). */
+function formatLine(row: Row): string {
+  const band = bandFor(row.score)
+  if (band === 'PASS') return `* ${row.name.toUpperCase()} PASS(${row.score})\n`
+  if (band === 'WARN') return `- ${row.name} WARN(${row.score})\n`
+  return `x ${row.name} FAIL(${row.score})\n`
+}
+
 /**
  * Your refactored version — must match legacyReport output exactly.
  * Prefer extract functions: formatLine, bandFor, etc.
  */
 export function report(rows: Row[]): string {
-  // TODO: reimplement cleanly (may call helpers). Must === legacyReport(rows)
-  throw new Error('TODO: report')
+  // Skip inactive rows; concatenate the same markers the legacy path used.
+  let out = 'REPORT\n'
+  for (const row of rows) {
+    if (!row.active) continue
+    out += formatLine(row)
+  }
+  return out
 }

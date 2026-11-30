@@ -7,8 +7,7 @@
 
 /** Reject if length > maxLen */
 export function assertBounded(input: string, maxLen: number): void {
-  // TODO: throw Error('too long') when over cap
-  throw new Error('TODO: 17-05 assertBounded')
+  if (input.length > maxLen) throw new Error('too long')
 }
 
 /**
@@ -21,8 +20,26 @@ export function assertBounded(input: string, maxLen: number): void {
  * Do NOT use nested quantifiers like (a+)+$
  */
 export function looksLikeEmail(input: string): boolean {
-  // TODO
-  throw new Error('TODO: 17-05 looksLikeEmail')
+  try {
+    assertBounded(input, 254)
+  } catch {
+    return false
+  }
+
+  // Exactly one @ — avoid regex backtracking entirely.
+  const at = input.indexOf('@')
+  if (at < 0 || input.indexOf('@', at + 1) !== -1) return false
+
+  const local = input.slice(0, at)
+  const domain = input.slice(at + 1)
+  if (!local || !domain) return false
+  if (!domain.includes('.')) return false
+
+  const localOk = (c: string) => /[A-Za-z0-9._%+-]/.test(c)
+  const domainOk = (c: string) => /[A-Za-z0-9.-]/.test(c)
+  for (const c of local) if (!localOk(c)) return false
+  for (const c of domain) if (!domainOk(c)) return false
+  return true
 }
 
 /**
@@ -31,6 +48,7 @@ export function looksLikeEmail(input: string): boolean {
  * - length > 64
  */
 export function isDangerousUserRegex(pattern: string): boolean {
-  // TODO
-  throw new Error('TODO: 17-05 isDangerousUserRegex')
+  if (pattern.length > 64) return true
+  // Nested quantifier smells like (a+)+ or (a*)+
+  return pattern.includes('+)') || pattern.includes('*)')
 }

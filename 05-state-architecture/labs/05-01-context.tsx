@@ -5,7 +5,6 @@ import {
   createContext,
   useCallback,
   useContext,
-  useMemo,
   useState,
   type ReactNode
 } from 'react'
@@ -16,8 +15,16 @@ const ThemeValueContext = createContext<Theme | null>(null)
 const ThemeSetContext = createContext<((t: Theme) => void) | null>(null)
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  // TODO: provide value + setter in separate contexts; memoize setter
-  return <>{children}</>
+  // Split value vs setter so consumers of only the setter skip re-renders on theme change.
+  const [theme, setTheme] = useState<Theme>('light')
+  // Stable identity — setter context never changes.
+  const set = useCallback((t: Theme) => setTheme(t), [])
+
+  return (
+    <ThemeSetContext.Provider value={set}>
+      <ThemeValueContext.Provider value={theme}>{children}</ThemeValueContext.Provider>
+    </ThemeSetContext.Provider>
+  )
 }
 
 export function useTheme() {

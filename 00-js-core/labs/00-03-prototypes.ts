@@ -1,10 +1,20 @@
 /**
  * Lab 00-03 — prototypes & inheritance
+ *
+ * Instances share behavior via the prototype chain; own properties hold state.
+ * Prefer Object.create over class when you need explicit chain control.
  */
 
 export type Animal = {
   name: string
   speak: () => string
+}
+
+/** Shared dog behavior — one function object for all dogs. */
+const dogProto = {
+  speak(this: Animal): string {
+    return `Woof, I am ${this.name}`
+  }
 }
 
 /**
@@ -15,19 +25,26 @@ export type Animal = {
  * (not own-property function copies), except Cat's overridden speak.
  */
 export function createDog(name: string): Animal {
-  // TODO
-  throw new Error('TODO: createDog')
+  const dog = Object.create(dogProto) as Animal
+  dog.name = name
+  return dog
+}
+
+/** Cat proto inherits from dogProto but replaces speak. */
+const catProto = Object.create(dogProto) as Animal
+catProto.speak = function (this: Animal): string {
+  return `Meow, I am ${this.name}`
 }
 
 export function createCat(name: string): Animal {
-  // TODO
-  throw new Error('TODO: createCat')
+  const cat = Object.create(catProto) as Animal
+  cat.name = name
+  return cat
 }
 
 /** Return true if `obj` has `key` as own property (not inherited). */
 export function hasOwn(obj: object, key: PropertyKey): boolean {
-  // TODO
-  throw new Error('TODO: hasOwn')
+  return Object.prototype.hasOwnProperty.call(obj, key)
 }
 
 /**
@@ -35,6 +52,5 @@ export function hasOwn(obj: object, key: PropertyKey): boolean {
  * do not collide with Object.prototype.
  */
 export function createDict<V>(): Record<string, V> {
-  // TODO
-  throw new Error('TODO: createDict')
+  return Object.create(null) as Record<string, V>
 }

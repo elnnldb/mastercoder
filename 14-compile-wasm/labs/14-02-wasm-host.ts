@@ -16,16 +16,32 @@ export type WasmExports = {
 
 /** Create a fake wasm module with its own memory (e.g. 1 page = 64KiB) */
 export function createFakeWasmModule(pageSize = 64 * 1024): WasmExports {
-  // TODO
-  throw new Error('TODO: createFakeWasmModule')
+  // Linear memory mirrors WASM's ArrayBuffer-backed pages.
+  const buffer = new ArrayBuffer(pageSize)
+  const memory = { buffer }
+
+  return {
+    memory,
+    write(offset: number, bytes: Uint8Array): number {
+      new Uint8Array(buffer, offset, bytes.length).set(bytes)
+      return bytes.length
+    },
+    checksum(offset: number, len: number): number {
+      // Sum mod 65536 — classic 16-bit wrap used in tiny WASM demos.
+      const view = new Uint8Array(buffer, offset, len)
+      let sum = 0
+      for (let i = 0; i < view.length; i++) sum = (sum + view[i]!) % 65536
+      return sum
+    }
+  }
 }
 
 /**
  * Host helper: copy input into wasm memory at 0, return checksum via exports.
  */
 export function checksumWithModule(mod: WasmExports, data: Uint8Array): number {
-  // TODO
-  throw new Error('TODO: checksumWithModule')
+  mod.write(0, data)
+  return mod.checksum(0, data.length)
 }
 
 /**
@@ -37,6 +53,8 @@ export function checksumWithModule(mod: WasmExports, data: Uint8Array): number {
  * Tests will pass a null bytes → throw TypeError for invalid input.
  */
 export async function instantiateFromBytes(bytes: BufferSource | null): Promise<WebAssembly.Instance> {
-  // TODO
-  throw new Error('TODO: instantiateFromBytes')
+  // Null/invalid input must fail loudly — real WASM APIs reject bad modules.
+  if (bytes == null) throw new TypeError('invalid wasm bytes')
+  const result = await WebAssembly.instantiate(bytes)
+  return result.instance
 }

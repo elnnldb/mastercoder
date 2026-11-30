@@ -1,7 +1,10 @@
 /**
  * Lab 04-04 — Portal + Suspense
+ *
+ * Portals escape the DOM hierarchy (modals/toasts). Suspense + `use` let
+ * async data suspend rendering until the promise resolves.
  */
-import { Suspense, use, type ReactNode } from 'react'
+import { Suspense, use, useEffect, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 
 /**
@@ -9,8 +12,20 @@ import { createPortal } from 'react-dom'
  * The portal host element must have data-testid="portal-host".
  */
 export function BodyPortal({ children }: { children: ReactNode }): ReactNode {
-  // TODO
-  throw new Error('TODO: BodyPortal')
+  const [host] = useState(() => {
+    const el = document.createElement('div')
+    el.setAttribute('data-testid', 'portal-host')
+    document.body.appendChild(el)
+    return el
+  })
+
+  useEffect(() => {
+    return () => {
+      host.remove()
+    }
+  }, [host])
+
+  return createPortal(children, host)
 }
 
 /**
@@ -18,8 +33,8 @@ export function BodyPortal({ children }: { children: ReactNode }): ReactNode {
  * Use React `use(promise)`.
  */
 export function SuspendedText({ promise }: { promise: Promise<string> }): ReactNode {
-  // TODO
-  throw new Error('TODO: SuspendedText')
+  const text = use(promise)
+  return <p>{text}</p>
 }
 
 /** Suspense boundary with fallback around SuspendedText */
@@ -30,8 +45,11 @@ export function TextGate({
   promise: Promise<string>
   fallback: ReactNode
 }): ReactNode {
-  // TODO
-  throw new Error('TODO: TextGate')
+  return (
+    <Suspense fallback={fallback}>
+      <SuspendedText promise={promise} />
+    </Suspense>
+  )
 }
 
 export { Suspense, use, createPortal }

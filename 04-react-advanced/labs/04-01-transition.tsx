@@ -1,5 +1,8 @@
 /**
  * Lab 04-01 — useTransition for expensive filter
+ *
+ * Keep the input urgent (responsive typing); defer the heavy list update
+ * so React can keep the UI snappy under load.
  */
 import { useState, useTransition } from 'react'
 
@@ -8,10 +11,8 @@ export function SearchBigList({ items }: { items: string[] }) {
   const [deferredQuery, setDeferredQuery] = useState('')
   const [isPending, startTransition] = useTransition()
 
-  // TODO: update query urgently; update deferredQuery inside startTransition
-  // Filter items by deferredQuery (case-insensitive includes)
-
-  const visible = items.filter(() => false)
+  const q = deferredQuery.toLowerCase()
+  const visible = items.filter((item) => item.toLowerCase().includes(q))
 
   return (
     <div>
@@ -19,7 +20,11 @@ export function SearchBigList({ items }: { items: string[] }) {
         aria-label="search"
         value={query}
         onChange={(e) => {
-          /* TODO */
+          const next = e.target.value
+          // Urgent: mirror keystrokes into the controlled input immediately.
+          setQuery(next)
+          // Deferred: filter work can wait a frame under concurrent rendering.
+          startTransition(() => setDeferredQuery(next))
         }}
       />
       {isPending ? <span data-testid="pending">pending</span> : null}

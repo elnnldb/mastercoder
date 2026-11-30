@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { render, screen, waitFor } from '@testing-library/react'
+import { act, render, screen, waitFor } from '@testing-library/react'
 import { BodyPortal, TextGate } from './04-04-portal-suspense'
 
 describe('04-04 portal + suspense', () => {
@@ -22,7 +22,10 @@ describe('04-04 portal + suspense', () => {
     const promise = new Promise<string>((r) => {
       resolve = r
     })
-    render(<TextGate promise={promise} fallback={<div>loading-suspense</div>} />)
+    // React 19: suspending render must be inside awaited act or the boundary never wakes.
+    await act(async () => {
+      render(<TextGate promise={promise} fallback={<div>loading-suspense</div>} />)
+    })
     expect(screen.getByText('loading-suspense')).toBeInTheDocument()
     resolve('hello-suspense')
     await waitFor(() => expect(screen.getByText('hello-suspense')).toBeInTheDocument())

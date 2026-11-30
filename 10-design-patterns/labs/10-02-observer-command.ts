@@ -13,13 +13,15 @@ export class Observable<T> {
   }
 
   set(value: T): void {
-    // TODO: update + notify
-    throw new Error('TODO: Observable.set')
+    this.value = value
+    for (const fn of this.listeners) fn(value)
   }
 
   subscribe(fn: Listener<T>): () => void {
-    // TODO: add + return unsubscribe
-    throw new Error('TODO: Observable.subscribe')
+    this.listeners.add(fn)
+    return () => {
+      this.listeners.delete(fn)
+    }
   }
 }
 
@@ -33,23 +35,38 @@ export class CommandStack {
   private redoStack: Command[] = []
 
   run(cmd: Command): void {
-    // TODO: execute, push undo, clear redo
-    throw new Error('TODO: run')
+    // New branch invalidates redo history (standard undo UX).
+    cmd.execute()
+    this.undoStack.push(cmd)
+    this.redoStack = []
   }
 
   undo(): void {
-    // TODO
-    throw new Error('TODO: undo')
+    const cmd = this.undoStack.pop()
+    if (!cmd) return
+    cmd.undo()
+    this.redoStack.push(cmd)
   }
 
   redo(): void {
-    // TODO
-    throw new Error('TODO: redo')
+    const cmd = this.redoStack.pop()
+    if (!cmd) return
+    cmd.execute()
+    this.undoStack.push(cmd)
   }
 }
 
 /** Command that sets observable to a new value (stores previous for undo) */
 export function setValueCommand<T>(obs: Observable<T>, next: T): Command {
-  // TODO
-  throw new Error('TODO: setValueCommand')
+  // Capture previous at execute-time so chained undos restore correctly.
+  let prev!: T
+  return {
+    execute() {
+      prev = obs.get()
+      obs.set(next)
+    },
+    undo() {
+      obs.set(prev)
+    }
+  }
 }

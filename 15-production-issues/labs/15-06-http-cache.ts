@@ -33,8 +33,12 @@ export function decideGet(
   entry: CacheEntry | undefined,
   nowMs: number
 ): CacheDecision {
-  // TODO
-  throw new Error('TODO: 15-06 decideGet')
+  if (!entry) return { action: 'miss' }
+  const freshUntil = entry.storedAt + entry.maxAgeSec * 1000
+  if (freshUntil > nowMs) return { action: 'hit', body: entry.body }
+  // Stale: only revalidate when we have an etag to send.
+  if (entry.etag) return { action: 'revalidate', ifNoneMatch: entry.etag }
+  return { action: 'miss' }
 }
 
 /**
@@ -50,12 +54,26 @@ export function applyResponse(
   headers: Record<string, string>,
   nowMs: number
 ): CacheEntry | undefined {
-  // TODO
-  throw new Error('TODO: 15-06 applyResponse')
+  if (status === 200) {
+    const etag = headers.etag ?? headers.ETag
+    const entry: CacheEntry = {
+      body,
+      storedAt: nowMs,
+      maxAgeSec: parseMaxAge(headers['cache-control'] ?? headers['Cache-Control'])
+    }
+    if (etag !== undefined) entry.etag = etag
+    return entry
+  }
+  if (status === 304 && prev) {
+    // Not Modified: refresh freshness clock only.
+    return { ...prev, storedAt: nowMs }
+  }
+  return prev
 }
 
 /** Parse max-age from Cache-Control; default 0 */
 export function parseMaxAge(cacheControl: string | undefined): number {
-  // TODO
-  throw new Error('TODO: 15-06 parseMaxAge')
+  if (!cacheControl) return 0
+  const m = /max-age\s*=\s*(\d+)/i.exec(cacheControl)
+  return m ? Number(m[1]) : 0
 }

@@ -1,5 +1,8 @@
 /**
  * Lab 03-01 — understand render batching & derived state
+ *
+ * Prefer functional setState when next value depends on previous.
+ * Derive filtered lists during render — do not mirror props into effect state.
  */
 import { useState } from 'react'
 
@@ -9,11 +12,18 @@ import { useState } from 'react'
  */
 export function TripleBump() {
   const [count, setCount] = useState(0)
-  // TODO
   return (
     <div>
       <span data-testid="count">{count}</span>
-      <button type="button" onClick={() => {}}>
+      <button
+        type="button"
+        onClick={() => {
+          // Each updater sees the previous queued value — net +3 in one batch.
+          setCount((c) => c + 1)
+          setCount((c) => c + 1)
+          setCount((c) => c + 1)
+        }}
+      >
         bump
       </button>
     </div>
@@ -28,8 +38,13 @@ export type Todo = { id: string; text: string; done: boolean }
 export function TodoFilter({ todos }: { todos: Todo[] }) {
   const [query, setQuery] = useState('')
   const [onlyOpen, setOnlyOpen] = useState(false)
-  // TODO: derive visible list during render
-  const visible: Todo[] = []
+  // Derived every render from props + local filters — single source of truth.
+  const q = query.toLowerCase()
+  const visible = todos.filter((t) => {
+    if (onlyOpen && t.done) return false
+    if (q && !t.text.toLowerCase().includes(q)) return false
+    return true
+  })
   return (
     <div>
       <input

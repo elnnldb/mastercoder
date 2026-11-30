@@ -18,6 +18,20 @@ export function fetchReducer<T>(
   state: FetchState<T>,
   action: FetchAction<T>
 ): FetchState<T> {
-  // TODO: enforce sensible transitions (e.g. success only from loading)
-  throw new Error('TODO: fetchReducer')
+  // Illegal transitions return the same state — no silent corruption.
+  switch (action.type) {
+    case 'start':
+      return { status: 'loading' }
+    case 'success':
+      // Success only valid after a request is in flight.
+      if (state.status !== 'loading') return state
+      return { status: 'success', data: action.data }
+    case 'error':
+      if (state.status !== 'loading') return state
+      return { status: 'error', error: action.error }
+    case 'reset':
+      return { status: 'idle' }
+    default:
+      return state
+  }
 }

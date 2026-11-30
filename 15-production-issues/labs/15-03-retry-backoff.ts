@@ -24,8 +24,8 @@ export function backoffMs(
   baseMs: number,
   random: () => number
 ): number {
-  // TODO
-  throw new Error('TODO: backoffMs')
+  // Full jitter: 50–100% of the exponential slot to avoid thundering herds.
+  return baseMs * 2 ** attempt * (0.5 + 0.5 * random())
 }
 
 /**
@@ -33,6 +33,18 @@ export function backoffMs(
  * Attempt 0 is the first call. Total calls <= retries + 1.
  */
 export async function withRetry<T>(fn: () => Promise<T>, opts: RetryOptions): Promise<T> {
-  // TODO
-  throw new Error('TODO: withRetry')
+  const sleep = opts.sleep ?? ((ms) => new Promise((r) => setTimeout(r, ms)))
+  const random = opts.random ?? Math.random
+  let attempt = 0
+  // eslint-disable-next-line no-constant-condition
+  while (true) {
+    try {
+      return await fn()
+    } catch (err) {
+      // Stop when non-retryable or retry budget exhausted.
+      if (attempt >= opts.retries || !opts.shouldRetry(err, attempt)) throw err
+      await sleep(backoffMs(attempt, opts.baseMs, random))
+      attempt++
+    }
+  }
 }

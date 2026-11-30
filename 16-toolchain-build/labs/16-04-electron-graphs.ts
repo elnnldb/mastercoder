@@ -21,8 +21,8 @@ const ALLOWED: Record<Graph, Set<ModuleUse['apis'][number]>> = {
 
 /** Return API names that are illegal for the module's graph */
 export function illegalApis(mod: ModuleUse): string[] {
-  // TODO
-  throw new Error('TODO: illegalApis')
+  const allowed = ALLOWED[mod.graph]
+  return mod.apis.filter((api) => !allowed.has(api))
 }
 
 export type BridgeSpec = {
@@ -38,8 +38,29 @@ export type BridgeSpec = {
  * Return list of human-readable violations (empty = ok).
  */
 export function auditElectronSplit(modules: ModuleUse[], bridge: BridgeSpec): string[] {
-  // TODO
-  throw new Error('TODO: auditElectronSplit')
+  const violations: string[] = []
+
+  for (const mod of modules) {
+    for (const api of illegalApis(mod)) {
+      violations.push(`${mod.id} (${mod.graph}) must not use ${api}`)
+    }
+  }
+
+  // Bridge methods must be non-empty and unique — duplicate IPC names are footguns.
+  const seen = new Set<string>()
+  for (const name of bridge.methods) {
+    if (!name) {
+      violations.push('bridge method name is empty')
+      continue
+    }
+    if (seen.has(name)) {
+      violations.push(`duplicate bridge method: ${name}`)
+    } else {
+      seen.add(name)
+    }
+  }
+
+  return violations
 }
 
 export { ALLOWED }

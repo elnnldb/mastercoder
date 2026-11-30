@@ -1,5 +1,8 @@
 /**
  * Lab 04-03 — refs & imperative handle
+ *
+ * Expose a narrow imperative API to parents without leaking the DOM node
+ * unless you intend to.
  */
 import { forwardRef, useImperativeHandle, useRef } from 'react'
 
@@ -12,8 +15,13 @@ export const TextField = forwardRef<FocusHandle, { label: string }>(function Tex
   { label },
   ref
 ) {
-  // TODO
-  return <input aria-label={label} />
+  const inputRef = useRef<HTMLInputElement>(null)
+  useImperativeHandle(ref, () => ({
+    focus: () => {
+      inputRef.current?.focus()
+    }
+  }))
+  return <input ref={inputRef} aria-label={label} />
 })
 
 export function FocusDemo() {

@@ -38,6 +38,10 @@ export type Scenario = {
  * 6. else → compiler-likely-handles
  */
 export function primaryFix(s: Scenario): RenderHint {
-  // TODO
-  throw new Error('TODO: 06-03 primaryFix')
+  // Ordered by impact — don't memo when the real fix is off-main or virtualize.
+  if (s.mainThreadMs >= 50) return 'move-work-off-main'
+  if (s.listSize >= 1000) return 'virtualize-list'
+  if (s.fatContext) return 'split-context'
+  if (s.expensiveChild && s.chattyParent && s.unstableProps) return 'stabilize-props'
+  return 'compiler-likely-handles'
 }

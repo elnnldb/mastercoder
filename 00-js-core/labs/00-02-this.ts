@@ -1,5 +1,8 @@
 /**
  * Lab 00-02 — this binding
+ *
+ * `this` is decided by call site (or bind/arrow), not by where the function
+ * was defined — except arrows, which lexically capture this.
  */
 
 export type Greeter = {
@@ -10,9 +13,19 @@ export type Greeter = {
 
 /** Build a greeter that returns `${greeting}, ${this.name}!` */
 export function createGreeter(name: string): Greeter {
-  // TODO: implement greet and greetLater (setTimeout + Promise).
-  // greetLater must keep correct `this` even after delay.
-  throw new Error('TODO: createGreeter')
+  return {
+    name,
+    greet(greeting: string) {
+      return `${greeting}, ${this.name}!`
+    },
+    greetLater(greeting: string, ms: number) {
+      // Capture the receiver now; setTimeout would otherwise lose `this`.
+      const self = this
+      return new Promise((resolve) => {
+        setTimeout(() => resolve(self.greet(greeting)), ms)
+      })
+    }
+  }
 }
 
 type AnyFn = (...args: never[]) => unknown
@@ -26,8 +39,12 @@ export function softBind<T extends AnyFn>(
   fn: T,
   context: ThisParameterType<T>
 ): (...args: Parameters<T>) => ReturnType<T> {
-  // TODO
-  throw new Error('TODO: softBind')
+  return function (this: unknown, ...args: Parameters<T>): ReturnType<T> {
+    const unbound =
+      this === null || this === undefined || this === globalThis
+    const receiver = (unbound ? context : this) as ThisParameterType<T>
+    return (fn as (...a: Parameters<T>) => ReturnType<T>).apply(receiver, args)
+  }
 }
 
 /** Extract method without losing this — return a bound function. */
@@ -35,6 +52,14 @@ export function borrowMethod<O extends object, K extends keyof O>(
   obj: O,
   key: K
 ): O[K] extends (...args: infer A) => infer R ? (...args: A) => R : never {
-  // TODO
-  throw new Error('TODO: borrowMethod')
+  const method = obj[key]
+  if (typeof method !== 'function') {
+    throw new TypeError(`Property ${String(key)} is not a function`)
+  }
+  // Function.prototype.bind locks the receiver permanently.
+  return (method as (...args: unknown[]) => unknown).bind(obj) as O[K] extends (
+    ...args: infer A
+  ) => infer R
+    ? (...args: A) => R
+    : never
 }

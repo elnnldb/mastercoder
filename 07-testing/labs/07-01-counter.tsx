@@ -9,13 +9,25 @@
 import { useState } from 'react'
 
 export function Counter({ initial = 0 }: { initial?: number }) {
-  // TODO
+  const [count, setCount] = useState(initial)
+
   return (
     <div>
-      <output aria-live="polite">{initial}</output>
-      <button type="button">+</button>
-      <button type="button">-</button>
-      <button type="button">reset</button>
+      {/* role=status is implicit on <output>; aria-live for screen readers */}
+      <output aria-live="polite">{count}</output>
+      <button type="button" onClick={() => setCount((c) => c + 1)}>
+        +
+      </button>
+      <button
+        type="button"
+        disabled={count === 0}
+        onClick={() => setCount((c) => Math.max(0, c - 1))}
+      >
+        -
+      </button>
+      <button type="button" onClick={() => setCount(initial)}>
+        reset
+      </button>
     </div>
   )
 }

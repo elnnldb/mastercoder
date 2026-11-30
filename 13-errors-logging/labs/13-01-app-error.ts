@@ -7,35 +7,42 @@ export class AppError extends Error {
   override readonly cause?: unknown
 
   constructor(message: string, code: string, cause?: unknown) {
-    // TODO: super, name='AppError', assign code/cause
+    // Preserve cause for chain walking; name helps `instanceof` / logs.
     super(message)
-    throw new Error('TODO: AppError')
+    this.name = 'AppError'
+    this.code = code
+    if (cause !== undefined) this.cause = cause
   }
 }
 
 export class NotFoundError extends AppError {
   constructor(resource: string, id: string, cause?: unknown) {
-    // TODO: code NOT_FOUND, message like `Scan 2690 not found` for resource Scan
-    super('', '', cause)
-    throw new Error('TODO: NotFoundError')
+    // Stable NOT_FOUND code + human message for UI/API boundaries.
+    super(`${resource} ${id} not found`, 'NOT_FOUND', cause)
+    this.name = 'NotFoundError'
   }
 }
 
 export class ValidationError extends AppError {
   constructor(message: string, cause?: unknown) {
-    // TODO: code VALIDATION
-    super(message, '', cause)
-    throw new Error('TODO: ValidationError')
+    super(message, 'VALIDATION', cause)
+    this.name = 'ValidationError'
   }
 }
 
 export function isAppError(e: unknown): e is AppError {
-  // TODO
-  throw new Error('TODO: isAppError')
+  // Prefer instanceof so subclasses count as AppError.
+  return e instanceof AppError
 }
 
 /** Walk cause chain; return codes from outer to inner AppErrors */
 export function errorChainCodes(e: unknown): string[] {
-  // TODO
-  throw new Error('TODO: errorChainCodes')
+  const codes: string[] = []
+  let cur: unknown = e
+  // Follow `.cause` while nodes are AppErrors (outer → inner).
+  while (isAppError(cur)) {
+    codes.push(cur.code)
+    cur = cur.cause
+  }
+  return codes
 }

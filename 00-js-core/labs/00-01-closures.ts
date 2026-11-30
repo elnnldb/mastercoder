@@ -1,13 +1,15 @@
 /**
  * Lab 00-01 — Scope & closures
  *
- * Implement without looking up solutions first. Predict, then verify.
+ * Closures capture variables by reference from their lexical environment.
+ * That is both the power (private state) and the classic loop trap.
  */
 
 /** Return a function that returns successive integers starting at `start`. */
 export function makeCounter(start = 0): () => number {
-  // TODO
-  throw new Error('TODO: makeCounter')
+  // Mutable binding lives in the closure; each call advances it.
+  let current = start
+  return () => current++
 }
 
 /**
@@ -15,8 +17,12 @@ export function makeCounter(start = 0): () => number {
  * Classic trap: do not close over a single loop variable incorrectly.
  */
 export function makeIndexGetters(n: number): Array<() => number> {
-  // TODO
-  throw new Error('TODO: makeIndexGetters')
+  const getters: Array<() => number> = []
+  // `let` gives each iteration its own binding — no var/shared-index bug.
+  for (let i = 0; i < n; i++) {
+    getters.push(() => i)
+  }
+  return getters
 }
 
 /**
@@ -25,13 +31,18 @@ export function makeIndexGetters(n: number): Array<() => number> {
  * withdraw that would go negative must throw Error('insufficient').
  */
 export function createAccount(initial: number) {
-  // TODO
-  throw new Error('TODO: createAccount')
+  // balance is unreachable from outside — encapsulation without classes.
+  let balance = initial
   return {
-    deposit(_amount: number): void {},
-    withdraw(_amount: number): void {},
+    deposit(amount: number): void {
+      balance += amount
+    },
+    withdraw(amount: number): void {
+      if (amount > balance) throw new Error('insufficient')
+      balance -= amount
+    },
     getBalance(): number {
-      return 0
+      return balance
     }
   }
 }
@@ -41,6 +52,13 @@ export function createAccount(initial: number) {
  * without re-running fn. (Not memoize-by-args — literally once.)
  */
 export function once<T>(fn: () => T): () => T {
-  // TODO
-  throw new Error('TODO: once')
+  let called = false
+  let cached: T
+  return () => {
+    if (!called) {
+      called = true
+      cached = fn()
+    }
+    return cached
+  }
 }

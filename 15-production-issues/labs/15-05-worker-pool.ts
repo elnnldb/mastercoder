@@ -25,8 +25,31 @@ export async function runWorkerPool<T, R>(
   concurrency: number,
   workerFn: (input: T) => Promise<R>
 ): Promise<Array<WorkerResult<R>>> {
-  // TODO: reuse async-pool ideas; never throw on single task failure
-  throw new Error('TODO: runWorkerPool')
+  const results: Array<WorkerResult<R> | undefined> = new Array(tasks.length)
+  let next = 0
+
+  async function runOne(): Promise<void> {
+    while (true) {
+      const i = next++
+      if (i >= tasks.length) return
+      const task = tasks[i]!
+      try {
+        const value = await workerFn(task.input)
+        results[i] = { id: task.id, ok: true, value }
+      } catch (e) {
+        // Capture per-task failure; pool keeps going.
+        results[i] = {
+          id: task.id,
+          ok: false,
+          error: e instanceof Error ? e.message : String(e)
+        }
+      }
+    }
+  }
+
+  const workers = Array.from({ length: Math.max(1, concurrency) }, () => runOne())
+  await Promise.all(workers)
+  return results as Array<WorkerResult<R>>
 }
 
 /**
@@ -37,6 +60,7 @@ export async function runWorkerPool<T, R>(
  * - else false
  */
 export function shouldOffload(opts: { bytes?: number; itemCount?: number }): boolean {
-  // TODO
-  throw new Error('TODO: shouldOffload')
+  if ((opts.bytes ?? 0) >= 1_000_000) return true
+  if ((opts.itemCount ?? 0) >= 10_000) return true
+  return false
 }

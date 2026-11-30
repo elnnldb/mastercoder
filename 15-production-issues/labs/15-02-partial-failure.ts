@@ -22,6 +22,28 @@ export async function runBatch<T>(
   ids: string[],
   worker: (id: string) => Promise<T>
 ): Promise<BatchSummary<T>> {
-  // TODO
-  throw new Error('TODO: runBatch')
+  // allSettled so one failure does not abort the batch.
+  const settled = await Promise.all(
+    ids.map(async (id) => {
+      try {
+        const value = await worker(id)
+        return { ok: true as const, id, value }
+      } catch (e) {
+        return {
+          ok: false as const,
+          id,
+          error: e instanceof Error ? e.message : String(e)
+        }
+      }
+    })
+  )
+
+  const succeeded: BatchSummary<T>['succeeded'] = []
+  const failed: BatchSummary<T>['failed'] = []
+  // Walk in original id order so grouping stays stable.
+  for (const r of settled) {
+    if (r.ok) succeeded.push({ id: r.id, value: r.value })
+    else failed.push({ id: r.id, error: r.error })
+  }
+  return { succeeded, failed, ok: failed.length === 0 }
 }

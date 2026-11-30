@@ -15,8 +15,14 @@ export type CspDirectives = {
 
 /** Serialize directives to a CSP header value (sorted directive names). */
 export function buildCsp(directives: CspDirectives): string {
-  // TODO: `directive value1 value2; other ...`
-  throw new Error('TODO: buildCsp')
+  // Sorted names keep headers deterministic for tests and diffs.
+  const names = Object.keys(directives).sort() as Array<keyof CspDirectives>
+  return names
+    .map((name) => {
+      const values = directives[name] ?? []
+      return `${name} ${values.join(' ')}`
+    })
+    .join('; ')
 }
 
 /**
@@ -28,14 +34,38 @@ export function buildCsp(directives: CspDirectives): string {
  * Return list of issue strings; empty if reasonably strict.
  */
 export function auditCsp(header: string): string[] {
-  // TODO
-  throw new Error('TODO: auditCsp')
+  const issues: string[] = []
+  const parts = header.split(';').map((p) => p.trim()).filter(Boolean)
+  const map = new Map<string, string[]>()
+  for (const part of parts) {
+    const [name, ...rest] = part.split(/\s+/)
+    if (name) map.set(name, rest)
+  }
+
+  const script = map.get('script-src') ?? []
+  if (script.includes("'unsafe-inline'")) issues.push("script-src allows 'unsafe-inline'")
+  if (script.includes("'unsafe-eval'")) issues.push("script-src allows 'unsafe-eval'")
+  if (script.includes('*')) issues.push('script-src allows *')
+
+  if (!map.has('object-src')) issues.push("missing object-src (recommend 'none')")
+  if (!map.has('frame-ancestors')) issues.push('missing frame-ancestors (clickjacking)')
+
+  return issues
 }
 
 /** Opinionated secure baseline for a static SPA shell */
 export function secureSpaCsp(opts?: { apiOrigin?: string }): string {
-  // TODO: default-src 'self'; script-src 'self'; style-src 'self';
-  // img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
-  // connect-src 'self' + apiOrigin if provided
-  throw new Error('TODO: secureSpaCsp')
+  const connect: string[] = ["'self'"]
+  if (opts?.apiOrigin) connect.push(opts.apiOrigin)
+
+  return buildCsp({
+    'default-src': ["'self'"],
+    'script-src': ["'self'"],
+    'style-src': ["'self'"],
+    'img-src': ["'self'", 'data:'],
+    'object-src': ["'none'"],
+    'base-uri': ["'self'"],
+    'frame-ancestors': ["'none'"],
+    'connect-src': connect
+  })
 }

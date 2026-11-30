@@ -19,13 +19,22 @@ export type ApiResult<T> = ApiSuccess<T> | ApiFailure
  * - other → code INTERNAL, message "Internal error" (do not leak e.message)
  */
 export function toApiResult<T>(fn: () => T): ApiResult<T> {
-  // TODO
-  throw new Error('TODO: toApiResult')
+  try {
+    return { ok: true, data: fn() }
+  } catch (e) {
+    // Typed domain errors are safe to surface; unknowns become INTERNAL.
+    if (isAppError(e)) return { ok: false, code: e.code, message: e.message }
+    return { ok: false, code: 'INTERNAL', message: 'Internal error' }
+  }
 }
 
 export async function toApiResultAsync<T>(fn: () => Promise<T>): Promise<ApiResult<T>> {
-  // TODO
-  throw new Error('TODO: toApiResultAsync')
+  try {
+    return { ok: true, data: await fn() }
+  } catch (e) {
+    if (isAppError(e)) return { ok: false, code: e.code, message: e.message }
+    return { ok: false, code: 'INTERNAL', message: 'Internal error' }
+  }
 }
 
 export { NotFoundError, ValidationError, AppError, isAppError }

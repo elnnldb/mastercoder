@@ -10,6 +10,7 @@
 import {
   createContext,
   useContext,
+  useEffect,
   useState,
   type ReactNode,
   type ButtonHTMLAttributes,
@@ -38,8 +39,19 @@ export function Tabs({
   defaultValue: string
   children: ReactNode
 }) {
-  // TODO: value state + register tab values for keyboard order
-  return <div>{children}</div>
+  const [value, setValue] = useState(defaultValue)
+  const [values, setValues] = useState<string[]>([])
+
+  // Collect tab ids in render order so ArrowLeft/Right can walk them.
+  const register = (v: string) => {
+    setValues((prev) => (prev.includes(v) ? prev : [...prev, v]))
+  }
+
+  return (
+    <Ctx.Provider value={{ value, setValue, values, register }}>
+      <div>{children}</div>
+    </Ctx.Provider>
+  )
 }
 
 export function TabList({ children }: { children: ReactNode }) {
@@ -50,20 +62,45 @@ export function Tab({
   value,
   ...rest
 }: { value: string } & ButtonHTMLAttributes<HTMLButtonElement>) {
-  // TODO: role=tab, aria-selected, onClick, onKeyDown ArrowLeft/Right
-  void useTabsCtx
-  void value
+  const { value: selected, setValue, values, register } = useTabsCtx()
+  const selectedHere = selected === value
+
+  useEffect(() => {
+    register(value)
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- register once per tab value
+  }, [value])
+
+  function onKeyDown(e: KeyboardEvent<HTMLButtonElement>) {
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return
+    e.preventDefault()
+    const i = values.indexOf(value)
+    if (i < 0) return
+    const next =
+      e.key === 'ArrowRight'
+        ? values[(i + 1) % values.length]
+        : values[(i - 1 + values.length) % values.length]
+    if (next != null) setValue(next)
+  }
+
   return (
-    <button type="button" {...rest}>
+    <button
+      type="button"
+      role="tab"
+      aria-selected={selectedHere}
+      onClick={() => setValue(value)}
+      onKeyDown={onKeyDown}
+      {...rest}
+    >
       {rest.children}
     </button>
   )
 }
 
 export function TabPanel({ value, children }: { value: string; children: ReactNode }) {
-  // TODO: render only when selected; role=tabpanel
-  void value
-  return <div>{children}</div>
+  const { value: selected } = useTabsCtx()
+  // Unmount inactive panels — keeps DOM lean and matches a11y expectations.
+  if (selected !== value) return null
+  return <div role="tabpanel">{children}</div>
 }
 
 Tabs.List = TabList

@@ -25,8 +25,26 @@ export type ManifestInput = {
  * - license MIT
  */
 export function buildManifest(input: ManifestInput): Record<string, unknown> {
-  // TODO
-  throw new Error('TODO: buildManifest')
+  const exportEntry: Record<string, string> = {
+    types: input.typesEntry,
+    import: input.importEntry
+  }
+  if (input.requireEntry) exportEntry.require = input.requireEntry
+
+  const pkg: Record<string, unknown> = {
+    name: input.name,
+    version: input.version,
+    description: input.description,
+    type: 'module',
+    exports: { '.': exportEntry },
+    files: ['dist'],
+    sideEffects: input.sideEffects ?? false,
+    license: 'MIT'
+  }
+  if (input.peerReact) {
+    pkg.peerDependencies = { react: input.peerReact }
+  }
+  return pkg
 }
 
 /**
@@ -38,6 +56,11 @@ export function buildManifest(input: ManifestInput): Record<string, unknown> {
  * Return string[] of problems; empty if ok.
  */
 export function validateForPublish(pkg: Record<string, unknown>): string[] {
-  // TODO: problems if !name, !version match /^\d+\.\d+\.\d+$/, !exports && !main
-  throw new Error('TODO: validateForPublish')
+  const problems: string[] = []
+  if (!pkg.name) problems.push('missing name')
+  if (typeof pkg.version !== 'string' || !/^\d+\.\d+\.\d+$/.test(pkg.version)) {
+    problems.push('invalid version')
+  }
+  if (!pkg.exports && !pkg.main) problems.push('missing exports or main')
+  return problems
 }

@@ -1,16 +1,14 @@
 /**
  * Lab 01-01 — predict & produce event-loop order
  *
- * Return the array of labels in the order they log for the classic pattern:
- * sync, promise, timeout, nested promise inside timeout, etc.
- *
- * Implement `runSchedule` so tests see the real order; implement `predictOrder`
- * as your mental model (must match).
+ * Sync code runs first. Microtasks (promise then) drain before the next
+ * macrotask (setTimeout). Nested micros scheduled during a micro still run
+ * before the next macrotask.
  */
 
 export function predictOrder(): string[] {
-  // TODO: return expected order of labels from runSchedule without relying on runSchedule
-  throw new Error('TODO: predictOrder')
+  // Mentally simulate runSchedule — do not call it.
+  return ['sync-1', 'sync-2', 'micro-1', 'micro-2', 'timeout-1', 'micro-in-timeout']
 }
 
 export async function runSchedule(log: (label: string) => void): Promise<void> {

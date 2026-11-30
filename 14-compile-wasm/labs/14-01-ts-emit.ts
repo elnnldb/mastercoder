@@ -13,8 +13,8 @@ export type RuntimeKind =
   | 'symbol'
 
 export function runtimeKind(value: unknown): RuntimeKind {
-  // TODO: use typeof; typeof null === 'object'
-  throw new Error('TODO: runtimeKind')
+  // typeof null === 'object' — match JS runtime, not TS wishful thinking.
+  return typeof value as RuntimeKind
 }
 
 export type TargetProfile = {
@@ -30,8 +30,16 @@ export type TargetProfile = {
  * and the LOWEST chrome/node majors among non-null entries.
  */
 export function negotiateTarget(profiles: TargetProfile[]): TargetProfile {
-  // TODO
-  throw new Error('TODO: negotiateTarget')
+  // Weakest wins so one build still runs on the oldest supported runtime.
+  let chrome: number | null = null
+  let node: number | null = null
+  let es: TargetProfile['es'] = 2022
+  for (const p of profiles) {
+    if (p.chrome != null) chrome = chrome == null ? p.chrome : Math.min(chrome, p.chrome)
+    if (p.node != null) node = node == null ? p.node : Math.min(node, p.node)
+    if (p.es < es) es = p.es
+  }
+  return { chrome, node, es }
 }
 
 /**
@@ -45,12 +53,15 @@ export function resolveEntry(pkg: {
   module?: string
   exports?: { '.'?: { import?: string; require?: string } }
 }): string | null {
-  // TODO
-  throw new Error('TODO: resolveEntry')
+  // Prefer modern exports map, then ESM module field, then CJS main.
+  const imp = pkg.exports?.['.']?.import
+  if (imp) return imp
+  if (pkg.module) return pkg.module
+  if (pkg.main) return pkg.main
+  return null
 }
 
 /** True if shipped ES year cannot express top-level await (needs es2022+) */
 export function needsTopLevelAwaitDownlevel(es: TargetProfile['es']): boolean {
-  // TODO
-  throw new Error('TODO: needsTopLevelAwaitDownlevel')
+  return es < 2022
 }

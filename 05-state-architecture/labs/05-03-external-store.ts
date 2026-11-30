@@ -11,9 +11,23 @@ export type Store<T> = {
 }
 
 export function createStore<T>(initial: T): Store<T> {
-  // TODO: getState, setState (support updater fn), subscribe → unsubscribe
-  // setState must notify listeners
-  throw new Error('TODO: 05-03 createStore')
+  let state = initial
+  const listeners = new Set<Listener>()
+
+  return {
+    getState: () => state,
+    setState: (next) => {
+      // Support both value and updater-fn forms (React setState style).
+      state = typeof next === 'function' ? (next as (prev: T) => T)(state) : next
+      for (const fn of listeners) fn()
+    },
+    subscribe: (fn) => {
+      listeners.add(fn)
+      return () => {
+        listeners.delete(fn)
+      }
+    }
+  }
 }
 
 /**
@@ -24,6 +38,9 @@ export function readWithSubscription<T>(
   store: Store<T>,
   onChange: () => void
 ): { getSnapshot: () => T; unsubscribe: () => void } {
-  // TODO
-  throw new Error('TODO: 05-03 readWithSubscription')
+  const unsubscribe = store.subscribe(onChange)
+  return {
+    getSnapshot: () => store.getState(),
+    unsubscribe
+  }
 }

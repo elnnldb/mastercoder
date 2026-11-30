@@ -21,11 +21,23 @@ export type ModuleInfo = {
 }
 
 export function reachable(entry: string, modules: ModuleInfo[]): Set<string> {
-  // TODO: BFS/DFS from entry following imports; unknown import ids ignored
-  throw new Error('TODO: reachable')
+  const byId = new Map(modules.map((m) => [m.id, m]))
+  const seen = new Set<string>()
+  const queue = [entry]
+  // BFS from entry; ignore unknown import ids.
+  while (queue.length) {
+    const id = queue.pop()!
+    if (seen.has(id)) continue
+    const mod = byId.get(id)
+    if (!mod) continue
+    seen.add(id)
+    for (const dep of mod.imports) queue.push(dep)
+  }
+  return seen
 }
 
 export function deadCode(entry: string, modules: ModuleInfo[]): string[] {
-  // TODO: module ids not in reachable, sorted
-  throw new Error('TODO: deadCode')
+  const live = reachable(entry, modules)
+  // Sorted ids that the bundler can drop.
+  return modules.map((m) => m.id).filter((id) => !live.has(id)).sort()
 }

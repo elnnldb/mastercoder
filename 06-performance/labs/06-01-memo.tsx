@@ -1,7 +1,7 @@
 /**
  * Lab 06-01 — memo only when props are stable
  */
-import { memo, useState, type ReactNode } from 'react'
+import { memo, useCallback, useState, type ReactNode } from 'react'
 
 export let expensiveRenderCount = 0
 export function resetExpensiveRenderCount() {
@@ -30,13 +30,15 @@ export const ExpensiveChild = memo(function ExpensiveChild({
 export function Parent() {
   const [n, setN] = useState(0)
   const [label] = useState('child')
-  // TODO
+  // Stable callback so memo'd child skips re-render when only `n` ticks.
+  const onPing = useCallback(() => {}, [])
+
   return (
     <div>
       <button type="button" onClick={() => setN((x) => x + 1)}>
         tick {n}
       </button>
-      <ExpensiveChild label={label} onPing={() => {}} />
+      <ExpensiveChild label={label} onPing={onPing} />
     </div>
   )
 }

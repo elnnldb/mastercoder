@@ -1,27 +1,21 @@
 # Start here
 
-Goal: **hardcore mastery** of JavaScript, TypeScript, and React — learn the hard way.
+**Complete reference track** for JavaScript, TypeScript, and React — every lab is implemented with short explanations. Read → run → absorb. Optionally re-code blind later for hardcore drill.
 
-## Why everything says `TODO`
-
-Read **[WHY_TODOS.md](./WHY_TODOS.md)** first.
-
-Those are **not** missing author work. Same idea as `todo!("…")` in `rustmaster`.  
-**You** replace them. Red tests = normal. Green = you earned it.
-
-## Session 1 — ~60–90 min
+## Session 1
 
 ```bash
 cd jsmaster
 npm install
-npm run lab -- 00-01   # will FAIL until you implement
+npm run lab -- 00-01    # should pass
+npm run check           # tsc green
+npm test                # all labs green
 ```
 
-1. Skim `WHY_TODOS.md` + `HARDCORE_PROGRAMMER.md`
+1. Skim [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 2. Read `00-js-core/LESSON.md`
-3. Edit `00-js-core/labs/00-01-closures.ts` — remove every `TODO`
-4. `npm run lab -- 00-01` until green
-5. Check `progress/TRACK.md` only when you can teach it
+3. Open `00-js-core/labs/00-01-closures.ts` — study the implementation + comments
+4. Continue module by module; mark `progress/TRACK.md` as you understand each lab
 
 ## Path
 
@@ -29,21 +23,20 @@ npm run lab -- 00-01   # will FAIL until you implement
 00–08   language + React
 09–14   SOLID / patterns / FP / XP / errors / WASM
 15–19   production + security + platform
-projects/  capstones (after deps in projects/README.md)
+projects/  capstones (build these yourself — briefs only)
 ```
 
-```bash
-npm run check      # tsc — must stay green
-npm run lab -- XX-YY
-npm run progress
-```
+## Mode
 
-## Coach prompts
+| What | Status |
+|------|--------|
+| Lab implementations | **Complete** with comments |
+| LESSON.md | Concepts + checkpoints |
+| Capstones (`projects/`) | Briefs — you still build these |
+| Tests | Green reference suite |
 
-- Failing assertion + your hypothesis (not “give solution”)
-- “What SOLID smell is 09-01 enforcing?”
-- “Map 15-01 onto my ArchivePage fetch”
+See [WHY_TODOS.md](./WHY_TODOS.md).
 
-## Next action
+## Next
 
-Open `00-js-core/labs/00-01-closures.ts` and implement `makeCounter`.
+Open `00-js-core/labs/00-01-closures.ts` and read `makeCounter` / `createAccount` / `once`.

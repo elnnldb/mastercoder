@@ -13,13 +13,16 @@ export interface SeverityStrategy {
 }
 
 export class SeverityRegistry {
-  // TODO: register / get / score using registered strategy by name
-  register(_s: SeverityStrategy): void {
-    throw new Error('TODO: register')
+  private strategies = new Map<string, SeverityStrategy>()
+
+  register(s: SeverityStrategy): void {
+    this.strategies.set(s.name, s)
   }
 
-  score(_name: string, _finding: Finding): 'low' | 'medium' | 'high' | 'critical' {
-    throw new Error('TODO: score')
+  score(name: string, finding: Finding): 'low' | 'medium' | 'high' | 'critical' {
+    const s = this.strategies.get(name)
+    if (!s) throw new Error(`unknown strategy: ${name}`)
+    return s.score(finding)
   }
 }
 
@@ -27,8 +30,10 @@ export class SeverityRegistry {
 export const cvssStrategy: SeverityStrategy = {
   name: 'cvss',
   score(finding) {
-    // TODO
-    throw new Error('TODO: cvssStrategy')
+    if (finding.cvss < 4) return 'low'
+    if (finding.cvss < 7) return 'medium'
+    if (finding.cvss < 9) return 'high'
+    return 'critical'
   }
 }
 
@@ -36,7 +41,7 @@ export const cvssStrategy: SeverityStrategy = {
 export const keywordStrategy: SeverityStrategy = {
   name: 'keyword',
   score(finding) {
-    // TODO
-    throw new Error('TODO: keywordStrategy')
+    if (/RCE|SQLi/i.test(finding.title)) return 'critical'
+    return 'medium'
   }
 }

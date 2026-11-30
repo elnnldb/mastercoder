@@ -14,8 +14,24 @@ export type KvStore = {
 }
 
 export function createMemoryKv(): KvStore {
-  // TODO
-  throw new Error('TODO: createMemoryKv')
+  const map = new Map<string, unknown>()
+  return {
+    async get<T>(key: string): Promise<T | undefined> {
+      return map.get(key) as T | undefined
+    },
+    async set<T>(key: string, value: T): Promise<void> {
+      map.set(key, value)
+    },
+    async delete(key: string): Promise<void> {
+      map.delete(key)
+    },
+    async keys(): Promise<string[]> {
+      return [...map.keys()]
+    },
+    async clear(): Promise<void> {
+      map.clear()
+    }
+  }
 }
 
 /**
@@ -27,6 +43,10 @@ export async function getOrSet<T>(
   key: string,
   compute: () => Promise<T>
 ): Promise<T> {
-  // TODO
-  throw new Error('TODO: getOrSet')
+  const cached = await store.get<T>(key)
+  if (cached !== undefined) return cached
+  // Only write on success — failed computes stay uncached for retry.
+  const value = await compute()
+  await store.set(key, value)
+  return value
 }

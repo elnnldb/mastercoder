@@ -23,18 +23,42 @@ export type Violation = { name: string; reason: string }
  * Check deps against policy. Return violations (empty = ok).
  */
 export function auditDeps(deps: Dep[], policy: Policy): Violation[] {
-  // TODO
-  throw new Error('TODO: auditDeps')
+  const violations: Violation[] = []
+  const deny = new Set(policy.deny)
+
+  for (const dep of deps) {
+    // One violation per dep — first matching rule wins for a clear audit list.
+    if (deny.has(dep.name)) {
+      violations.push({ name: dep.name, reason: 'denied package' })
+      continue
+    }
+    if (
+      policy.denyInstallScripts &&
+      (dep.scripts?.postinstall || dep.scripts?.install || dep.scripts?.preinstall)
+    ) {
+      violations.push({ name: dep.name, reason: 'install script not allowed' })
+      continue
+    }
+    if (policy.allowScopes?.length) {
+      const allowed = policy.allowScopes.some((prefix) => dep.name.startsWith(prefix))
+      if (!allowed) {
+        violations.push({ name: dep.name, reason: 'outside allowScopes' })
+      }
+    }
+  }
+  return violations
 }
 
 /** Semver major from '1.2.3' | '^1.2.3' | '~1.2.3' | 'v1.2.3' → number | null */
 export function majorVersion(range: string): number | null {
-  // TODO
-  throw new Error('TODO: majorVersion')
+  const m = /^[\^~vV]?(\d+)/.exec(range.trim())
+  return m ? Number(m[1]) : null
 }
 
 /** True if locked major differs from previous major (breaking bump alert) */
 export function isMajorBump(prev: string, next: string): boolean {
-  // TODO
-  throw new Error('TODO: isMajorBump')
+  const a = majorVersion(prev)
+  const b = majorVersion(next)
+  if (a == null || b == null) return false
+  return b !== a
 }

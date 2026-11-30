@@ -7,6 +7,7 @@
  * - service: ArchiveService that depends on the port (not concrete Http)
  */
 
+
 export type ScanRef = { siteId: string; scanId: number }
 export type ReportFormat = 'html' | 'pdf' | 'xml'
 
@@ -20,8 +21,11 @@ export function computeArchivePlan(
   scans: ScanRef[],
   opts: { includePdf: boolean; includeXml: boolean }
 ): ArchivePlan {
-  // TODO: always include html; add pdf/xml from opts; copy scans (no mutate)
-  throw new Error('TODO: computeArchivePlan')
+  // Always html; optional formats from opts. Copy scans so callers can't mutate the plan.
+  const formats: ReportFormat[] = ['html']
+  if (opts.includePdf) formats.push('pdf')
+  if (opts.includeXml) formats.push('xml')
+  return { scans: scans.map((s) => ({ ...s })), formats }
 }
 
 export interface ReportFetcher {
@@ -43,8 +47,15 @@ export class ArchiveService {
   constructor(private readonly fetcher: ReportFetcher) {}
 
   async pull(plan: ArchivePlan): Promise<StoredReport[]> {
-    // TODO
-    throw new Error('TODO: ArchiveService.pull')
+    // Cartesian product of scans × formats through the injected port.
+    const out: StoredReport[] = []
+    for (const scan of plan.scans) {
+      for (const format of plan.formats) {
+        const bytes = await this.fetcher.fetch(scan, format)
+        out.push({ siteId: scan.siteId, scanId: scan.scanId, format, bytes })
+      }
+    }
+    return out
   }
 }
 

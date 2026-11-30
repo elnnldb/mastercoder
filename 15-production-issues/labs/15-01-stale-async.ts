@@ -17,12 +17,29 @@ export type LoadState<T> =
  * - getState() returns current state
  */
 export function createStaleSafeLoader<T>(fetchFn: (key: string) => Promise<T>) {
-  // TODO
-  throw new Error('TODO: createStaleSafeLoader')
+  let latestId = 0
+  let state: LoadState<T> = { status: 'idle' }
+
   return {
-    async load(_key: string): Promise<void> {},
+    async load(key: string): Promise<void> {
+      // Bump id first so older in-flight work becomes stale immediately.
+      const requestId = ++latestId
+      state = { status: 'loading', requestId }
+      try {
+        const data = await fetchFn(key)
+        if (requestId !== latestId) return // ignore stale success
+        state = { status: 'success', requestId, data }
+      } catch (e) {
+        if (requestId !== latestId) return // ignore stale error
+        state = {
+          status: 'error',
+          requestId,
+          error: e instanceof Error ? e.message : String(e)
+        }
+      }
+    },
     getState(): LoadState<T> {
-      return { status: 'idle' }
+      return state
     }
   }
 }

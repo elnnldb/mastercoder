@@ -20,16 +20,28 @@ export function Dialog({
   onClose: () => void
   children: ReactNode
 }) {
-  // TODO: useId for title, useRef+useEffect for focus, keydown Escape
-  void useEffect
-  void useId
-  void useRef
+  const titleId = useId()
+  const closeRef = useRef<HTMLButtonElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    // Move focus into the dialog so keyboard users land on Close.
+    closeRef.current?.focus()
+
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === 'Escape') onClose()
+    }
+    document.addEventListener('keydown', onKeyDown)
+    return () => document.removeEventListener('keydown', onKeyDown)
+  }, [open, onClose])
+
   if (!open) return null
+
   return (
-    <div>
-      <h2>{title}</h2>
+    <div role="dialog" aria-modal="true" aria-labelledby={titleId}>
+      <h2 id={titleId}>{title}</h2>
       {children}
-      <button type="button" onClick={onClose}>
+      <button type="button" ref={closeRef} onClick={onClose}>
         Close
       </button>
     </div>

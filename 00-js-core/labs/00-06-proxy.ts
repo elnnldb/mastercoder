@@ -1,5 +1,8 @@
 /**
  * Lab 00-06 — Proxy & Reflect
+ *
+ * Proxy intercepts fundamental operations; Reflect forwards the default
+ * behavior so you do not break invariants when wrapping.
  */
 
 /**
@@ -10,16 +13,33 @@ export function observable<T extends object>(
   target: T,
   listener: (prop: string | symbol, value: unknown) => void
 ): T {
-  // TODO
-  throw new Error('TODO: observable')
+  return new Proxy(target, {
+    get(obj, prop, receiver) {
+      return Reflect.get(obj, prop, receiver)
+    },
+    set(obj, prop, value, receiver) {
+      const ok = Reflect.set(obj, prop, value, receiver)
+      if (ok) listener(prop, value)
+      return ok
+    }
+  })
 }
 
 /**
  * Readonly view: get works, set/deleteProperty throw TypeError.
  */
 export function readonly<T extends object>(target: T): T {
-  // TODO
-  throw new Error('TODO: readonly')
+  return new Proxy(target, {
+    get(obj, prop, receiver) {
+      return Reflect.get(obj, prop, receiver)
+    },
+    set() {
+      throw new TypeError('Cannot set property on readonly proxy')
+    },
+    deleteProperty() {
+      throw new TypeError('Cannot delete property on readonly proxy')
+    }
+  })
 }
 
 /**
@@ -27,6 +47,20 @@ export function readonly<T extends object>(target: T): T {
  * Positive indices behave normally. Setting via negative index should set the mapped index.
  */
 export function negativeArray<T>(arr: T[]): T[] {
-  // TODO
-  throw new Error('TODO: negativeArray')
+  const mapIndex = (prop: string | symbol): string | symbol => {
+    if (typeof prop === 'string' && /^-?\d+$/.test(prop)) {
+      const i = Number(prop)
+      if (i < 0) return String(arr.length + i)
+    }
+    return prop
+  }
+
+  return new Proxy(arr, {
+    get(obj, prop, receiver) {
+      return Reflect.get(obj, mapIndex(prop), receiver)
+    },
+    set(obj, prop, value, receiver) {
+      return Reflect.set(obj, mapIndex(prop), value, receiver)
+    }
+  })
 }

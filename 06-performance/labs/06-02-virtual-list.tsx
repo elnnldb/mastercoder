@@ -19,9 +19,15 @@ export function VirtualList({
 }) {
   const [scrollTop, setScrollTop] = useState(0)
 
-  // TODO: compute start/end indices, total height, offset translate
-  const start = 0
-  const end = items.length
+  // Window from scrollTop: first visible index ± overscan buffer.
+  const { start, end } = useMemo(() => {
+    const visible = Math.ceil(height / rowHeight)
+    const first = Math.floor(scrollTop / rowHeight)
+    const startIdx = Math.max(0, first - overscan)
+    const endIdx = Math.min(items.length, first + visible + overscan)
+    return { start: startIdx, end: endIdx }
+  }, [scrollTop, rowHeight, height, overscan, items.length])
+
   const slice = items.slice(start, end)
 
   return (

@@ -1,29 +1,12 @@
-# Why so many `TODO`s?
+# Reference mode (complete samples)
 
-**They are not unfinished curriculum.** They are **your work**.
+This track ships **complete, commented reference implementations** — not empty `TODO` stubs.
 
-Same pattern as [`rustmaster`](../rustmaster/) using `todo!("04-01: …")`:
+## How to learn from it
 
-| What you see | What it means |
-|--------------|---------------|
-| `throw new Error('TODO: …')` | Function/body you must implement |
-| Red `npm run lab -- XX-YY` | Expected until you solve it |
-| Green lab | You own that skill |
-| Empty `solutions/` | On purpose — learn the hard way |
+1. Read `LESSON.md` for the mental model
+2. Read the lab `.ts` / `.tsx` — code + short why-comments
+3. Run `npm run lab -- XX-YY` (should be green)
+4. Re-implement from memory later if you want hardcore drill
 
-## Hardcore contract
-
-1. Read `LESSON.md`
-2. Open the lab file — replace every `TODO`
-3. Run `npm run lab -- XX-YY` until green
-4. Explain the solution **without looking**
-5. Only then check `progress/TRACK.md`
-
-If we shipped filled-in implementations, you would **read** JavaScript, not **master** it.
-
-## What “gaps” vs “TODOs” means
-
-- **TODO in a lab** → exercise (keep / solve yourself)
-- **Missing topic** → we add a new lab module (curriculum gap)
-
-Asking to “remove all TODOs” = asking for spoilers. Ask instead: *failing test + hypothesis*.
+Older docs that talked about filling `TODO`s referred to exercise mode. **Current mode = annotated samples.**
