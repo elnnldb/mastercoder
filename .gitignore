@@ -3,19 +3,32 @@
 .env
 .idea/
 .vscode/
+_gen/
 
 # JS
 **/node_modules/
 **/dist/
 **/coverage/
 
-# Rust
+# Rust / C / C++
 **/target/
+**/build/
+**/bin/
+**/out/
+**/*.o
+**/*.a
+**/*.so
+**/*.dylib
 **/*.rs.bk
+
+# Python
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/*.egg-info/
 
 # Dart / Flutter
 **/.dart_tool/
-**/build/
 **/.packages
 **/.pub-cache/
 **/.pub/
@@ -26,3 +39,10 @@
 **/android/.gradle/
 **/android/local.properties
 **/macos/Flutter/ephemeral/
+
+# Swift / Kotlin / Java
+**/.build/
+**/.swiftpm/
+**/DerivedData/
+**/*.class
+**/kotlin/lib/

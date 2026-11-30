@@ -1,0 +1,25 @@
+# 13 — Production Issues (expert floor)
+
+Batch settle and bounded retry — unbounded optimism is an incident.
+
+## Mental model
+
+```
+settle: per-item Ok|Err → counts + details
+retry: attempts_used < max; succeed or exhaust
+```
+
+## Labs
+
+- `13-01` — Batch settle / partial failure
+- `13-02` — Retry + budget
+
+```bash
+make lab LAB=13-01
+```
+
+## Checkpoint
+
+1. Why must a batch report both successes and failures?
+2. What production failure does unbounded retry cause?
+3. Where would you add jitter in a real client?

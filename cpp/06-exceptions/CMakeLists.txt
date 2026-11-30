@@ -1,0 +1,10 @@
+# 06-exceptions
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_06_01 lab_06_01_exception_safety.cpp)
+target_include_directories(lab_06_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_06_01 PRIVATE cxx_std_20)
+add_test(NAME 06-01 COMMAND lab_06_01)
+add_executable(lab_06_02 lab_06_02_expected_style.cpp)
+target_include_directories(lab_06_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_06_02 PRIVATE cxx_std_20)
+add_test(NAME 06-02 COMMAND lab_06_02)

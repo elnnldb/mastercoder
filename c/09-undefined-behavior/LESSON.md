@@ -1,0 +1,32 @@
+# 09 — Undefined Behavior
+
+UB means the abstract machine gives no requirements — compilers may delete checks,
+miscompile, or worse. Experts program in the defined subset.
+
+## Mental model
+
+```
+defined behavior  →  portable guarantees
+unspecified       →  one of several OK outcomes
+implementation-defined → documented by the implementation
+undefined         →  anything (nasal demons)
+```
+
+## Common landmines
+
+- Signed integer overflow
+- Out-of-bounds access / use-after-free
+- Strict aliasing violations
+- Shift by ≥ width / negative shift
+- Data races
+
+## Labs
+
+- `09-01` — Safe arithmetic
+- `09-02` — Strict-aliasing-safe type punning
+
+## Checkpoint
+
+1. Why is `(int)((unsigned)a + (unsigned)b)` sometimes preferred?
+2. Is type-punning via union portable in C11?
+3. Why might `-O2` "break" code that worked at `-O0`?

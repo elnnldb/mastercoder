@@ -1,0 +1,10 @@
+# 15-security
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_15_01 lab_15_01_untrusted_parse.cpp)
+target_include_directories(lab_15_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_15_01 PRIVATE cxx_std_20)
+add_test(NAME 15-01 COMMAND lab_15_01)
+add_executable(lab_15_02 lab_15_02_overflow_secrets.cpp)
+target_include_directories(lab_15_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_15_02 PRIVATE cxx_std_20)
+add_test(NAME 15-02 COMMAND lab_15_02)

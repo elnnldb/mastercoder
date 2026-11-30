@@ -1,0 +1,10 @@
+# 11-ranges-fp
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_11_01 lab_11_01_ranges_pipeline.cpp)
+target_include_directories(lab_11_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_11_01 PRIVATE cxx_std_20)
+add_test(NAME 11-01 COMMAND lab_11_01)
+add_executable(lab_11_02 lab_11_02_pure_transform.cpp)
+target_include_directories(lab_11_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_11_02 PRIVATE cxx_std_20)
+add_test(NAME 11-02 COMMAND lab_11_02)

@@ -1,0 +1,21 @@
+[project]
+name = "mastercoder-python"
+version = "0.0.1"
+description = "Hardcore Python curriculum labs"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["."]
+python_files = ["test_*.py"]
+pythonpath = [
+  "00-data-model", "01-oop-protocols", "02-typing-advanced", "03-iterators-generators",
+  "04-async-await", "05-concurrency", "06-descriptors-metaclasses", "07-errors-logging",
+  "08-architecture-solid", "09-design-patterns", "10-functional-deep", "11-xp-testing",
+  "12-production-issues", "13-packaging-toolchain", "14-security", "15-library-delivery",
+]

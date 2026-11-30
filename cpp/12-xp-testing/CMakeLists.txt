@@ -1,0 +1,10 @@
+# 12-xp-testing
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_12_01 lab_12_01_tdd_fizzbuzz.cpp)
+target_include_directories(lab_12_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_12_01 PRIVATE cxx_std_20)
+add_test(NAME 12-01 COMMAND lab_12_01)
+add_executable(lab_12_02 lab_12_02_refactor_legacy.cpp)
+target_include_directories(lab_12_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_12_02 PRIVATE cxx_std_20)
+add_test(NAME 12-02 COMMAND lab_12_02)

@@ -1,0 +1,10 @@
+# 10-design-patterns
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_10_01 lab_10_01_builder.cpp)
+target_include_directories(lab_10_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_10_01 PRIVATE cxx_std_20)
+add_test(NAME 10-01 COMMAND lab_10_01)
+add_executable(lab_10_02 lab_10_02_type_erasure.cpp)
+target_include_directories(lab_10_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_10_02 PRIVATE cxx_std_20)
+add_test(NAME 10-02 COMMAND lab_10_02)

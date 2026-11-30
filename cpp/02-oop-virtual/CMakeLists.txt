@@ -1,0 +1,10 @@
+# 02-oop-virtual
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_02_01 lab_02_01_virtual_dispatch.cpp)
+target_include_directories(lab_02_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_02_01 PRIVATE cxx_std_20)
+add_test(NAME 02-01 COMMAND lab_02_01)
+add_executable(lab_02_02 lab_02_02_interfaces.cpp)
+target_include_directories(lab_02_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_02_02 PRIVATE cxx_std_20)
+add_test(NAME 02-02 COMMAND lab_02_02)

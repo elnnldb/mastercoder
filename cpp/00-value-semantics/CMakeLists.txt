@@ -1,0 +1,10 @@
+# 00-value-semantics
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_00_01 lab_00_01_copy_assign.cpp)
+target_include_directories(lab_00_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_00_01 PRIVATE cxx_std_20)
+add_test(NAME 00-01 COMMAND lab_00_01)
+add_executable(lab_00_02 lab_00_02_value_categories.cpp)
+target_include_directories(lab_00_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_00_02 PRIVATE cxx_std_20)
+add_test(NAME 00-02 COMMAND lab_00_02)

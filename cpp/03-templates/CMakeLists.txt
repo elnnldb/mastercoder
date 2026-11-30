@@ -1,0 +1,10 @@
+# 03-templates
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_03_01 lab_03_01_class_templates.cpp)
+target_include_directories(lab_03_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_03_01 PRIVATE cxx_std_20)
+add_test(NAME 03-01 COMMAND lab_03_01)
+add_executable(lab_03_02 lab_03_02_concepts_specialization.cpp)
+target_include_directories(lab_03_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_03_02 PRIVATE cxx_std_20)
+add_test(NAME 03-02 COMMAND lab_03_02)

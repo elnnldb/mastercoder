@@ -1,0 +1,10 @@
+# 01-raii-ownership
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_01_01 lab_01_01_scope_guard.cpp)
+target_include_directories(lab_01_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_01_01 PRIVATE cxx_std_20)
+add_test(NAME 01-01 COMMAND lab_01_01)
+add_executable(lab_01_02 lab_01_02_unique_buffer.cpp)
+target_include_directories(lab_01_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_01_02 PRIVATE cxx_std_20)
+add_test(NAME 01-02 COMMAND lab_01_02)

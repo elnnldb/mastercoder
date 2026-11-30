@@ -1,0 +1,10 @@
+# 14-cmake-toolchain
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_14_01 lab_14_01_compile_features.cpp)
+target_include_directories(lab_14_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_14_01 PRIVATE cxx_std_20)
+add_test(NAME 14-01 COMMAND lab_14_01)
+add_executable(lab_14_02 lab_14_02_warning_hygiene.cpp)
+target_include_directories(lab_14_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_14_02 PRIVATE cxx_std_20)
+add_test(NAME 14-02 COMMAND lab_14_02)

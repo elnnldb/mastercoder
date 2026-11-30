@@ -1,0 +1,25 @@
+# 10 — Design Patterns (expert floor)
+
+Patterns earn their keep on the second real use — not the first sketch.
+
+## Mental model
+
+```
+Builder → many optional fields + validation at build()
+Type erasure → one type, many callables (std::function shape)
+```
+
+## Labs
+
+- `10-01` — Fluent builder
+- `10-02` — Type erasure / any-callable
+
+```bash
+make lab LAB=10-01
+```
+
+## Checkpoint
+
+1. When is a builder better than telescoping constructors?
+2. What heap cost does type erasure usually pay?
+3. YAGNI: when do you refuse to add a pattern?

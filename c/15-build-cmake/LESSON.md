@@ -1,0 +1,15 @@
+# 15 — Build & CMake
+
+Feature macros toggle optional code. CMake (or Make) encodes targets, includes,
+and install rules. Labs stay self-contained — no network fetches.
+
+## Labs
+
+- `15-01` — Feature macros
+- `15-02` — Multi-file CMake layout sketch (compiles as one TU demo + ships CMakeLists)
+
+## Checkpoint
+
+1. Why prefer `target_include_directories` over global `-I`?
+2. What is a feature macro vs a runtime flag?
+3. Why separate PUBLIC vs PRIVATE link deps?

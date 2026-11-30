@@ -1,0 +1,10 @@
+# 04-stl
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_04_01 lab_04_01_containers_algos.cpp)
+target_include_directories(lab_04_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_04_01 PRIVATE cxx_std_20)
+add_test(NAME 04-01 COMMAND lab_04_01)
+add_executable(lab_04_02 lab_04_02_custom_iterator.cpp)
+target_include_directories(lab_04_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_04_02 PRIVATE cxx_std_20)
+add_test(NAME 04-02 COMMAND lab_04_02)

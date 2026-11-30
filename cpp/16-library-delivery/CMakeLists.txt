@@ -1,0 +1,10 @@
+# 16-library-delivery
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_16_01 lab_16_01_export_surface.cpp)
+target_include_directories(lab_16_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_16_01 PRIVATE cxx_std_20)
+add_test(NAME 16-01 COMMAND lab_16_01)
+add_executable(lab_16_02 lab_16_02_semver_abi.cpp)
+target_include_directories(lab_16_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_16_02 PRIVATE cxx_std_20)
+add_test(NAME 16-02 COMMAND lab_16_02)

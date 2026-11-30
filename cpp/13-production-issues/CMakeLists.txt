@@ -1,0 +1,10 @@
+# 13-production-issues
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_13_01 lab_13_01_partial_failure.cpp)
+target_include_directories(lab_13_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_13_01 PRIVATE cxx_std_20)
+add_test(NAME 13-01 COMMAND lab_13_01)
+add_executable(lab_13_02 lab_13_02_retry_backoff.cpp)
+target_include_directories(lab_13_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_13_02 PRIVATE cxx_std_20)
+add_test(NAME 13-02 COMMAND lab_13_02)

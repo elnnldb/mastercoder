@@ -1,0 +1,10 @@
+# 09-architecture-solid
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_09_01 lab_09_01_srp_dip.cpp)
+target_include_directories(lab_09_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_09_01 PRIVATE cxx_std_20)
+add_test(NAME 09-01 COMMAND lab_09_01)
+add_executable(lab_09_02 lab_09_02_ocp_isp.cpp)
+target_include_directories(lab_09_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_09_02 PRIVATE cxx_std_20)
+add_test(NAME 09-02 COMMAND lab_09_02)

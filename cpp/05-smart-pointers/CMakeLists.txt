@@ -1,0 +1,10 @@
+# 05-smart-pointers
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_05_01 lab_05_01_unique_ptr.cpp)
+target_include_directories(lab_05_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_05_01 PRIVATE cxx_std_20)
+add_test(NAME 05-01 COMMAND lab_05_01)
+add_executable(lab_05_02 lab_05_02_shared_weak.cpp)
+target_include_directories(lab_05_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_05_02 PRIVATE cxx_std_20)
+add_test(NAME 05-02 COMMAND lab_05_02)

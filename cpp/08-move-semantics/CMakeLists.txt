@@ -1,0 +1,10 @@
+# 08-move-semantics
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_08_01 lab_08_01_rule_of_five.cpp)
+target_include_directories(lab_08_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_08_01 PRIVATE cxx_std_20)
+add_test(NAME 08-01 COMMAND lab_08_01)
+add_executable(lab_08_02 lab_08_02_perfect_forward.cpp)
+target_include_directories(lab_08_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_08_02 PRIVATE cxx_std_20)
+add_test(NAME 08-02 COMMAND lab_08_02)

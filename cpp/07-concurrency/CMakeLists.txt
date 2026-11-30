@@ -1,0 +1,10 @@
+# 07-concurrency
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_07_01 lab_07_01_mutex_guard.cpp)
+target_include_directories(lab_07_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_07_01 PRIVATE cxx_std_20)
+add_test(NAME 07-01 COMMAND lab_07_01)
+add_executable(lab_07_02 lab_07_02_cv_atomics.cpp)
+target_include_directories(lab_07_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_07_02 PRIVATE cxx_std_20)
+add_test(NAME 07-02 COMMAND lab_07_02)
