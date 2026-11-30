@@ -1,0 +1,31 @@
+# 06 — Performance
+
+Measure first. Guessing is how you get `useMemo` everywhere and still jank.
+
+## Tools
+
+- React Profiler (commit duration, why did this render?)
+- Chrome Performance panel
+- `why-did-you-render` sparingly in dev
+
+## When memo helps
+
+- Child is **expensive** AND
+- Parent re-renders often AND
+- Props are stable (or carefully equal)
+
+If props are new objects every render, `memo` does nothing. Stabilize with careful state design before wrapping.
+
+## Lists
+
+For thousands of rows: windowing (virtualize). Do not memo your way out of mounting 20k DOM nodes.
+
+## Bundle discipline
+
+- Route-level `lazy` + Suspense
+- Avoid accidental whole-library imports
+- Know your Electron/renderer split — keep Node APIs out of the renderer bundle
+
+## Lab ethos
+
+Implement a tiny virtualization sketch and a memo example where stability matters.
