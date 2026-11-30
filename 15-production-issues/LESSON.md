@@ -37,4 +37,4 @@ Every long job needs: `jobId`, `phase`, `counts`, `durationMs`, `error.code`, ou
 
 ## Lab ethos
 
-Implement the fix patterns: stale-guard, allSettled aggregation, idempotent retry, circuit-ish backoff.
+Implement the fix patterns: stale-guard, allSettled aggregation, idempotent retry, circuit-ish backoff, batch-vs-N+1, and a **worker-pool** pattern (15-05) for off-main-thread style concurrency.

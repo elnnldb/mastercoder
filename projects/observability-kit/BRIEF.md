@@ -1,9 +1,22 @@
 # observability-kit
 
-Extract production-ready:
+## Goal
 
-- `createLogger` + redact + child bindings (13-02)
-- `AppError` / `toApiResult` (13-01, 13-03)
-- optional `withRequestId` middleware (10-03)
+Production logging + error boundary DTOs reusable across Electron apps.
 
-Ship with tests. Then wire a thin adapter into one of your Electron apps (log archive jobs with `requestId` + `scanId`).
+## Acceptance
+
+- [ ] `createLogger` + redact + `child` bindings
+- [ ] `AppError` / `NotFoundError` / `ValidationError` + cause chain
+- [ ] `toApiResult` / `toApiResultAsync` (hide INTERNAL messages)
+- [ ] Optional `withRequestId` middleware
+- [ ] Tests for redaction + mapping
+- [ ] README: how to wire into an Electron main logger
+
+## Stretch
+
+Log one archive-job line from BurpSuite Helper with `requestId` + `scanId`.
+
+## Depends
+
+13, 10.

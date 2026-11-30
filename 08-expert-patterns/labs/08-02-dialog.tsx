@@ -2,7 +2,7 @@
  * Lab 08-02 — accessible dialog basics
  *
  * Requirements:
- * - role="dialog" aria-modal="true" aria-labelledby
+ * - role="dialog" aria-modal="true" aria-labelledby pointing at title id
  * - Escape closes
  * - Focus moves to close button on open
  * - onClose called when Escape or close clicked
@@ -20,7 +20,10 @@ export function Dialog({
   onClose: () => void
   children: ReactNode
 }) {
-  // TODO
+  // TODO: useId for title, useRef+useEffect for focus, keydown Escape
+  void useEffect
+  void useId
+  void useRef
   if (!open) return null
   return (
     <div>

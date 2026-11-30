@@ -1,11 +1,15 @@
 /**
- * Lab 07-01 — simple interactive widget for RTL practice
- * Implement the component; tests already describe behavior.
+ * Lab 07-01 — interactive counter (RTL practice)
+ *
+ * - Show count in <output role="status" aria-live="polite">
+ * - Buttons: +, -, reset (accessible names)
+ * - Decrement disabled at 0; never go below 0
+ * - Reset restores `initial`
  */
 import { useState } from 'react'
 
 export function Counter({ initial = 0 }: { initial?: number }) {
-  // TODO: increment / decrement / reset; decrement must not go below 0
+  // TODO
   return (
     <div>
       <output aria-live="polite">{initial}</output>

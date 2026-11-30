@@ -1,9 +1,23 @@
 # perf-dashboard
 
-Create a Vite React app here when ready. Intentionally include:
+## Goal
+
+Vite React app with deliberate jank → measured fixes.
+
+## Seeds (break these)
 
 - 5k-row unvirtualized table
-- inline object props breaking memo
-- expensive filter on every keystroke without transition
+- Inline object/function props defeating `memo`
+- Expensive filter on every keystroke without `startTransition`
 
-Then fix using modules 04 + 06. Document profiler numbers in `BEFORE_AFTER.md`.
+## Acceptance
+
+- [ ] React Profiler (or performance marks) before/after
+- [ ] `BEFORE_AFTER.md` with numbers
+- [ ] Virtualization or windowing for the table
+- [ ] Transition or deferred value for filter input
+- [ ] Stable callbacks / split context where needed
+
+## Depends
+
+Modules 04, 06, 15.

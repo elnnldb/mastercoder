@@ -8,7 +8,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "lab": "node scripts/run-lab.mjs",
-    "check": "tsc --noEmit && vitest run",
+    "check": "tsc --noEmit",
+    "check:full": "tsc --noEmit && vitest run",
     "progress": "node scripts/progress.mjs"
   },
   "devDependencies": {

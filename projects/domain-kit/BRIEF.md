@@ -1,18 +1,33 @@
 # domain-kit
 
-Reusable domain package proving SOLID + FP:
+## Goal
+
+Reusable domain package (no React) proving SOLID + FP + Result errors.
+
+## Layout
 
 ```
 projects/domain-kit/
-  src/
-    result.ts          # Result helpers (from 02/11)
-    errors.ts          # AppError family (from 13)
-    scans/
-      types.ts         # branded ScanId, Finding
-      parse.ts         # pure normalize
-      score.ts         # SeverityStrategy registry (09)
-    ports.ts           # ReportFetcher etc.
+  src/result.ts
+  src/errors.ts
+  src/scans/types.ts      # branded ScanId, Finding
+  src/scans/parse.ts      # pure normalize
+  src/scans/score.ts      # SeverityStrategy registry
+  src/ports.ts            # ReportFetcher
   src/*.test.ts
+  package.json            # optional publishable
+  README.md
 ```
 
-Rules: no React import; no `console.log`; all expected failures as Result; throw only on invariants.
+## Acceptance
+
+- [ ] No `react` import
+- [ ] No `console.log`
+- [ ] Expected failures as `Result`
+- [ ] Throw only on invariants (`AppError`)
+- [ ] Strategy registry for severity (OCP)
+- [ ] Tests cover parse + score + ports with fake fetcher
+
+## Depends
+
+02, 09–11, 13.

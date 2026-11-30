@@ -18,12 +18,18 @@ describe('02-01 advanced types', () => {
 
   it('type-level checks', () => {
     type DR = DeepReadonly<{ a: { b: number } }>
-    expectTypeOf<DR['a']>().toMatchTypeOf<{ readonly b: number }>()
+    // Remove @ts-expect-error when DeepReadonly is recursive
+    // @ts-expect-error TODO: DeepReadonly should make nested props readonly
+    expectTypeOf<DR['a']>().toEqualTypeOf<{ readonly b: number }>()
 
     type P = PickByValue<{ a: string; b: number; c: string }, string>
-    expectTypeOf<P>().toMatchTypeOf<{ a: string; c: string }>()
+    // Remove @ts-expect-error when PickByValue filters by value type
+    // @ts-expect-error TODO: PickByValue should keep only string fields
+    expectTypeOf<P>().toEqualTypeOf<{ a: string; c: string }>()
 
     type A = AwaitedLike<Promise<number>>
+    // Remove @ts-expect-error when AwaitedLike uses conditional + infer
+    // @ts-expect-error TODO: AwaitedLike<Promise<number>> should be number
     expectTypeOf<A>().toEqualTypeOf<number>()
 
     const u: UserId = asUserId('u1')

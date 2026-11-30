@@ -9,8 +9,11 @@ export function deepEqual(a: unknown, b: unknown): boolean {
 }
 
 /**
- * ToNumber that matches JS Number() for strings/bools/null/undefined,
- * but returns null for objects/symbols/bigint (refuse silent object coercion).
+ * Coerce to a finite number, or null if not usable.
+ * - strings / bools / null → like Number(...) when the result is finite
+ * - undefined → null (unlike Number(undefined) which is NaN)
+ * - Infinity / NaN → null
+ * - objects / symbols / bigint → null (refuse silent object coercion)
  */
 export function toFiniteNumber(value: unknown): number | null {
   // TODO

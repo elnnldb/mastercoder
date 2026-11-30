@@ -23,8 +23,28 @@ describe('04-02 custom hooks', () => {
     expect(JSON.parse(localStorage.getItem('k')!)).toEqual({ n: 2 })
   })
 
-  it('useOnline', () => {
+  it('useOnline tracks online/offline events', () => {
+    Object.defineProperty(window.navigator, 'onLine', {
+      configurable: true,
+      get: () => true
+    })
     const { result } = renderHook(() => useOnline())
-    expect(typeof result.current).toBe('boolean')
+    expect(result.current).toBe(true)
+    act(() => {
+      Object.defineProperty(window.navigator, 'onLine', {
+        configurable: true,
+        get: () => false
+      })
+      window.dispatchEvent(new Event('offline'))
+    })
+    expect(result.current).toBe(false)
+    act(() => {
+      Object.defineProperty(window.navigator, 'onLine', {
+        configurable: true,
+        get: () => true
+      })
+      window.dispatchEvent(new Event('online'))
+    })
+    expect(result.current).toBe(true)
   })
 })

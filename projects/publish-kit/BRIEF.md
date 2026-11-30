@@ -1,22 +1,32 @@
 # publish-kit
 
-Ship a tiny real library locally (npm pack — no need to publish public):
+## Goal
+
+Ship a tiny library locally (`npm pack` — public publish optional).
+
+## Layout
 
 ```
 projects/publish-kit/
-  package.json          # from lab 18-02 patterns
-  src/index.ts          # Result helpers or safeHref
+  package.json          # exports, files, sideEffects, types
+  src/index.ts
   src/*.test.ts
-  tsconfig.json
+  dist/                 # build output
   README.md
   CHANGELOG.md
+  LICENSE
 ```
 
-Prove:
+## Acceptance
 
-```bash
-npm test
-npm pack --dry-run     # only dist + README + LICENSE + package.json
-```
+- [ ] `exports` with `import` + `types` (and `require` if dual)
+- [ ] `sideEffects: false`
+- [ ] `files` / pack contents exclude tests and src secrets
+- [ ] `npm test` green
+- [ ] `npm pack --dry-run` shows only intended files
+- [ ] Semver policy documented in README
+- [ ] Public API does not export `_`-prefixed internals
 
-Use `exports`, `sideEffects: false`, peerDeps if React touched. Document semver policy in README.
+## Depends
+
+16, 18. Good candidates to export: Result helpers or `safeHref`.

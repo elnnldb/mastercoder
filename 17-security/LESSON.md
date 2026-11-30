@@ -39,4 +39,4 @@ Content-Security-Policy reduces XSS blast radius. `'unsafe-inline'` for scripts 
 
 ## Labs
 
-Sanitize URL/href, safe deep merge (anti-pollution), and dependency allowlist checks — **defensive** patterns only.
+Sanitize URL/href, safe deep merge (anti-pollution), dependency allowlist checks, and **CSP build/audit** (17-04) — **defensive** patterns only.

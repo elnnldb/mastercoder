@@ -1,28 +1,37 @@
 /**
- * Lab 14-01 — think like the compiler
- *
- * Implement helpers that mirror what emit/bundlers care about.
+ * Lab 14-01 — think like the compiler / package entry
  */
 
-/** Downlevel-ish: strip types mentally — return runtime typeof for a TS value shape */
-export type RuntimeKind = 'string' | 'number' | 'boolean' | 'object' | 'function' | 'undefined' | 'bigint' | 'symbol'
+export type RuntimeKind =
+  | 'string'
+  | 'number'
+  | 'boolean'
+  | 'object'
+  | 'function'
+  | 'undefined'
+  | 'bigint'
+  | 'symbol'
 
 export function runtimeKind(value: unknown): RuntimeKind {
-  // TODO: use typeof; typeof null === 'object' is correct JS — return 'object'
+  // TODO: use typeof; typeof null === 'object'
   throw new Error('TODO: runtimeKind')
 }
 
+export type TargetProfile = {
+  /** minimum chrome major, or null if not a browser target */
+  chrome: number | null
+  /** minimum node major, or null if not a node target */
+  node: number | null
+  es: 2019 | 2020 | 2022
+}
+
 /**
- * Feature detect: can we use top-level await / es modules in this realm?
- * Return a small capability object. In vitest/node this should be truthful enough.
+ * Negotiate a ship target from requested profiles — pick the WEAKEST es year
+ * and the LOWEST chrome/node majors among non-null entries.
  */
-export function detectCapabilities(): {
-  esm: boolean
-  bigInt: boolean
-  abortController: boolean
-} {
+export function negotiateTarget(profiles: TargetProfile[]): TargetProfile {
   // TODO
-  throw new Error('TODO: detectCapabilities')
+  throw new Error('TODO: negotiateTarget')
 }
 
 /**
@@ -38,4 +47,10 @@ export function resolveEntry(pkg: {
 }): string | null {
   // TODO
   throw new Error('TODO: resolveEntry')
+}
+
+/** True if shipped ES year cannot express top-level await (needs es2022+) */
+export function needsTopLevelAwaitDownlevel(es: TargetProfile['es']): boolean {
+  // TODO
+  throw new Error('TODO: needsTopLevelAwaitDownlevel')
 }

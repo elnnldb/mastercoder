@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest'
-import { detectCapabilities, resolveEntry, runtimeKind } from './14-01-ts-emit'
+import {
+  needsTopLevelAwaitDownlevel,
+  negotiateTarget,
+  resolveEntry,
+  runtimeKind
+} from './14-01-ts-emit'
 
 describe('14-01 ts emit mindset', () => {
   it('runtimeKind', () => {
@@ -9,11 +14,14 @@ describe('14-01 ts emit mindset', () => {
     expect(runtimeKind(() => {})).toBe('function')
   })
 
-  it('detectCapabilities', () => {
-    const c = detectCapabilities()
-    expect(c.esm).toBe(true)
-    expect(c.bigInt).toBe(true)
-    expect(c.abortController).toBe(true)
+  it('negotiateTarget picks weakest', () => {
+    expect(
+      negotiateTarget([
+        { chrome: 110, node: null, es: 2022 },
+        { chrome: 90, node: 18, es: 2020 },
+        { chrome: null, node: 20, es: 2019 }
+      ])
+    ).toEqual({ chrome: 90, node: 18, es: 2019 })
   })
 
   it('resolveEntry', () => {
@@ -27,5 +35,10 @@ describe('14-01 ts emit mindset', () => {
     expect(resolveEntry({ main: 'cjs.js', module: 'esm.js' })).toBe('esm.js')
     expect(resolveEntry({ main: 'cjs.js' })).toBe('cjs.js')
     expect(resolveEntry({})).toBeNull()
+  })
+
+  it('needsTopLevelAwaitDownlevel', () => {
+    expect(needsTopLevelAwaitDownlevel(2020)).toBe(true)
+    expect(needsTopLevelAwaitDownlevel(2022)).toBe(false)
   })
 })

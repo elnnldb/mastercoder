@@ -25,8 +25,8 @@ describe('00-03 prototypes', () => {
 
   it('createDict has null prototype', () => {
     const d = createDict<number>()
-    d.toString = 1
-    expect(d.toString).toBe(1)
+    d['toString'] = 1
+    expect(d['toString']).toBe(1)
     expect(Object.getPrototypeOf(d)).toBe(null)
   })
 })

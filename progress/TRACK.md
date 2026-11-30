@@ -15,6 +15,7 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 01-02 promise combinators
 - [ ] 01-03 AbortController
 - [ ] 01-04 async pool / concurrency limit
+- [ ] 01-05 allSettled
 
 ## 02 — Types & FP
 - [ ] 02-01 advanced TS types
@@ -30,6 +31,7 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 04-01 useTransition / useDeferredValue
 - [ ] 04-02 custom hooks design
 - [ ] 04-03 refs & imperatives
+- [ ] 04-04 portal + Suspense
 
 ## 05 — State & Architecture
 - [ ] 05-01 context without re-render storms
@@ -82,21 +84,29 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 15-02 partial failure batch
 - [ ] 15-03 retry + backoff
 - [ ] 15-04 prod perf (batch + select)
+- [ ] 15-05 worker pool / offload
 
 ## 16 — Toolchain & Build
 - [ ] 16-01 compile targets
 - [ ] 16-02 tree-shake reachability
 - [ ] 16-03 dual package / exports
+- [ ] 16-04 Electron multi-graph audit
 
 ## 17 — Security
 - [ ] 17-01 safe href
 - [ ] 17-02 safe merge (anti-pollution)
 - [ ] 17-03 supply-chain policy
+- [ ] 17-04 CSP build & audit
 
 ## 18 — npm Delivery
 - [ ] 18-01 semver bump
 - [ ] 18-02 package manifest
 - [ ] 18-03 public API lock
+
+## 19 — Platform
+- [ ] 19-01 Intl formatting
+- [ ] 19-02 durable kv / cache-aside
+- [ ] 19-03 hydration-safe props
 
 ## Capstones
 - [ ] mini-query
@@ -105,4 +115,3 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] domain-kit
 - [ ] observability-kit
 - [ ] publish-kit
-

@@ -45,4 +45,4 @@ Ship three mental compile graphs, not one.
 
 ## Labs
 
-Model target negotiation, side-effect marking, and a mini bundler dependency graph walker (tree-shake reachability).
+Model target negotiation, tree-shake reachability, dual `exports`, and an **Electron three-graph audit** (16-04): main / preload / renderer API allowlists + bridge uniqueness.

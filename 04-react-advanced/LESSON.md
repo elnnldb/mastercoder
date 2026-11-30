@@ -26,3 +26,7 @@ Name hooks after **behavior**, return stable APIs, document cleanup semantics.
 ## Portals
 
 `createPortal` for modals/tooltips that must escape overflow/stacking contexts — still React-owned events.
+
+## Lab 04-04
+
+Practice `createPortal` + `Suspense`/`use(promise)` with a deferred resource — the loading fallback must appear while the promise is pending.

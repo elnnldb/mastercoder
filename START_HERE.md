@@ -20,11 +20,13 @@ npm run lab -- 00-01
 ## Path
 
 ```
-00–08   language + React floor
+00–08   language + React floor (+ 04-04 portal/Suspense)
 09–14   SOLID / patterns / FP / XP / errors / WASM
-15–18   PRODUCTION HARDCORE ← failures, toolchain, security, npm
-projects/  proof (incl. publish-kit)
+15–19   PRODUCTION HARDCORE + platform (Intl/IDB/hydration)
+projects/  proof (incl. publish-kit) — see dependency table in projects/README.md
 ```
+
+`npm run check` must stay typecheck-green. Labs fail until you solve them (`npm run lab -- XX-YY`).
 
 ## Coach prompts
 

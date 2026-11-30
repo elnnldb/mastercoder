@@ -1,81 +1,55 @@
 # Hardcore programmer alignment
 
-Not “learn React hooks.” **Become dangerous with JavaScript, TypeScript, and React in production** — language, paradigms, architecture, failure modes, toolchain, security, and library delivery.
+**Become dangerous with JavaScript, TypeScript, and React in production** — language, paradigms, architecture, failure modes, toolchain, security, library delivery, and browser platform.
 
-## How the pieces fit
+## Map
 
 ```
-                         XP / TDD (12)
-                              │
 00–01 JS ──► 02 Types ──► 09 SOLID ──► 10 Patterns
                 │              │
-                └──── 11 FP ───┘
+                └──── 11 FP ───┘          XP (12)
                         │
-              React 03–08 (consumes all)
+              React 03–08 (+ 04-04 Suspense/portal)
                         │
-         13 errors/logs ──► 15 production failures
+         13 errors/logs ──► 15 production (+ workers)
                         │
-         14 WASM ◄───────┼──────► 16 toolchain (tsc/bundle/dual package)
+         14 WASM ◄───────┼──────► 16 toolchain (+ Electron graphs)
                         │
-                   17 security
+                   17 security (+ CSP)
                         │
                    18 npm publish
+                        │
+                   19 platform (Intl / IDB / hydration)
 ```
 
-| Concern | Modules | Expert bar |
-|---------|---------|------------|
-| Language | 00–01 | Predict runtime without running |
-| TypeScript | 02, 09, 13 | Invariants in types; branded IDs |
-| SOLID / OOP | 09 | Ports/adapters; no god pages |
-| Patterns | 10 | Name smell → apply pattern |
-| FP | 02, 11 | Pure core; impure edges |
-| XP | 07, 12 | Red-green-refactor; YAGNI |
-| React | 03–08 | Concurrent UI, a11y, architecture |
-| Errors / logs | 13 | AppError; structured; redact |
-| WASM | 14 | Host contract + when *not* to use |
-| **Production issues** | **15** | Stale async, partial fail, retry, N+1 |
-| **Toolchain** | **16** | Targets, tree-shake, `exports`, dual hazard |
-| **Security** | **17** | XSS href, anti-pollution, supply chain |
-| **npm delivery** | **18** | Semver, manifest, public API lock |
-| Perf | 06, 15 | Measure; virtualize; batch; main-thread hygiene |
+| Concern | Modules |
+|---------|---------|
+| Language / async | 00–01, 01-05 |
+| TypeScript | 02, 09, 13 |
+| SOLID / patterns / FP / XP | 09–12 |
+| React | 03–08, 04-04 |
+| Errors / logs | 13 |
+| Production failures / perf | 06, 15 |
+| WASM / toolchain / Electron | 14, 16 |
+| Security / CSP | 17 |
+| npm libraries | 18 |
+| Intl / durable storage / SSR awareness | 19 |
 
-## Production use cases (your world)
+## Production ↔ labs
 
-| Use case | Failure mode | Module skill |
-|----------|--------------|--------------|
-| Archive many scans | One PDF fails → whole job “OK” | 15-02 allSettled summary |
-| Fast site switching | Stale fetch paints wrong site | 15-01 requestId guard |
-| Flaky vendor API | No backoff → ban / thundering herd | 15-03 retry + jitter |
-| Huge HTML reports | Main-thread parse jank | 06 + 15-04; workers later |
-| Electron IPC | Stack traces leak; secrets in logs | 13 boundary + redact |
-| Ship shared util | Wrong `exports` → dual React copies | 16–18 |
+| Use case | Lab skill |
+|----------|-----------|
+| Fast navigation stale fetch | 15-01, 03-02 |
+| One PDF fails archive batch | 15-02, 01-05 |
+| Flaky vendor API | 15-03 |
+| Huge report parse | 15-05 offload heuristic + workers pattern |
+| Electron privilege split | 16-04 |
+| XSS href / CSP | 17-01, 17-04 |
+| Ship shared util | 18 + publish-kit |
 
-## Compilation — not only WASM
+## Tooling notes
 
-| Layer | What | Module |
-|-------|------|--------|
-| Typecheck | `tsc` strict | 02, 14 |
-| Transform | JSX, downlevel, SWC/Babel/esbuild | 16 |
-| Bundle | Vite/Rollup/webpack; code-split | 16 |
-| Tree-shake | sideEffects, named ESM | 16 |
-| Dual package | `import`/`require` exports | 16, 18 |
-| Native speed | WASM | 14 |
-| Ship library | `npm pack` / publish | 18 |
-
-## Security (defensive)
-
-- Safe URLs / no `javascript:` hrefs  
-- Safe merges (block `__proto__`)  
-- Lockfiles + install-script policy  
-- Secrets never in renderer bundles  
-
-## npm library delivery
-
-- Semver is a contract (types included)  
-- `exports` + `files` + `peerDependencies`  
-- Do not export `_internals`  
-- `npm pack --dry-run` before publish  
-
-## Capstones
-
-`mini-query` · `headless-select` · `perf-dashboard` · `domain-kit` · `observability-kit` · **`publish-kit`**
+- `npm run check` = **tsc only** (stubs must typecheck; unfair contracts fixed)
+- `npm test` = all labs (expected red until solved)
+- `npm run lab -- XX-YY` requires exact id (`00-01`, not `1`)
+- Capstone briefs list module dependencies and acceptance checklists

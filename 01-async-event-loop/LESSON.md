@@ -37,4 +37,4 @@ Browsers and APIs hate unbounded `Promise.all` over 10k items. Build an async po
 
 ## Lab focus
 
-Predict ordering, implement abortable delay, and write `asyncPool`.
+Predict ordering, implement abortable delay, write `asyncPool`, and implement `allSettled` (01-05) — the production cousin of `all` when partial failure must not kill the batch.

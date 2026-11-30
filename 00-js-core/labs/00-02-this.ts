@@ -15,14 +15,17 @@ export function createGreeter(name: string): Greeter {
   throw new Error('TODO: createGreeter')
 }
 
+type AnyFn = (...args: never[]) => unknown
+
 /**
  * Soft-bind: if called with null/undefined this (or globalThis), use `context`.
  * If called as a method on another object, use that object as this.
+ * Returns a plain function (no required `this`) so unbound calls typecheck.
  */
-export function softBind<T extends (...args: never[]) => unknown>(
+export function softBind<T extends AnyFn>(
   fn: T,
   context: ThisParameterType<T>
-): T {
+): (...args: Parameters<T>) => ReturnType<T> {
   // TODO
   throw new Error('TODO: softBind')
 }

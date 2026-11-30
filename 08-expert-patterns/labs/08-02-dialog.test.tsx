@@ -4,7 +4,7 @@ import userEvent from '@testing-library/user-event'
 import { Dialog } from './08-02-dialog'
 
 describe('08-02 dialog', () => {
-  it('a11y roles and escape', async () => {
+  it('a11y roles, labelledby, focus, escape', async () => {
     const user = userEvent.setup()
     const onClose = vi.fn()
     render(
@@ -14,7 +14,9 @@ describe('08-02 dialog', () => {
     )
     const dialog = screen.getByRole('dialog')
     expect(dialog).toHaveAttribute('aria-modal', 'true')
-    expect(screen.getByRole('heading', { name: 'Confirm' })).toBeInTheDocument()
+    const heading = screen.getByRole('heading', { name: 'Confirm' })
+    expect(dialog.getAttribute('aria-labelledby')).toBe(heading.id)
+    expect(heading.id.length).toBeGreaterThan(0)
     expect(screen.getByRole('button', { name: 'Close' })).toHaveFocus()
     await user.keyboard('{Escape}')
     expect(onClose).toHaveBeenCalled()
