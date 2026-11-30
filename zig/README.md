@@ -8,3 +8,11 @@ zig test 00-basics-comptime/lab_00_01_comptime_fib.zig
 ```
 
 Start: [START_HERE.md](./START_HERE.md)
+
+## Modules (production add-ons)
+
+| # | Module | Outcome |
+|---|--------|---------|
+| 13 | [IO / Evented Shutdown](./13-io-evented-shutdown/) | Threaded server stop + drain |
+| 14 | [Resilience](./14-resilience/) | Circuit breaker, token bucket |
+

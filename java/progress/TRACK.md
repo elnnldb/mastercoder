@@ -66,3 +66,12 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 15-01 Minimal API surface
 - [ ] 15-02 Compatibility check
 
+## 16 — Resilience (Breaker / Bulkhead / Timeout)
+- [ ] 16-01 Circuit breaker
+- [ ] 16-02 Bulkhead / bounded pool
+- [ ] 16-03 Call timeout
+
+## 17 — Transactions & Migrations
+- [ ] 17-01 File-backed tx boundaries
+- [ ] 17-02 Versioned migration runner
+

@@ -39,6 +39,7 @@ make lab 00
 00–07   language floor (data model → descriptors → errors)
 08–11   SOLID / patterns / FP / XP
 12–15   PRODUCTION HARDCORE ← failures, packaging, security, delivery
+16–19   observability, property/fuzz, config/flags, asyncio shutdown
 projects/  proof
 ```
 

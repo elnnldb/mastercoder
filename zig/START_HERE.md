@@ -25,4 +25,7 @@ Protocol: READ → RUN green → STUDY → WIPE → REIMPLEMENT → 48h HARD MOD
 00–06   language / allocators / errors / generics / pointers / threads / build
 07–09   SOLID / patterns / XP
 10–12   production / security / library delivery
+13–14   evented shutdown / resilience (breaker, token bucket)
 ```
+
+Requires Zig **0.17+** (`brew install zig`).

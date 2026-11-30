@@ -17,3 +17,5 @@ READ → RUN green → STUDY → WIPE → REIMPLEMENT → TEACH → 48h HARD MOD
 | Build | 06 |
 | SOLID / patterns / XP | 07–09 |
 | Production / security / delivery | 10–12 |
+| Shutdown / evented IO | 13 |
+| Resilience | 14 |

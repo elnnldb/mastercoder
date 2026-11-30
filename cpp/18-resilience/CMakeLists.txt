@@ -1,0 +1,10 @@
+# 18-resilience
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_18_01 lab_18_01_circuit_breaker.cpp)
+target_include_directories(lab_18_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_18_01 PRIVATE cxx_std_20)
+add_test(NAME 18-01 COMMAND lab_18_01)
+add_executable(lab_18_02 lab_18_02_token_bucket.cpp)
+target_include_directories(lab_18_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_18_02 PRIVATE cxx_std_20)
+add_test(NAME 18-02 COMMAND lab_18_02)

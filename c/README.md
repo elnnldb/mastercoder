@@ -64,6 +64,8 @@ make test             # all labs
 | 15 | [Build & CMake](./15-build-cmake/) | Feature macros, CMake layout |
 | 16 | [Security](./16-security/) | Bounds, safe parse of untrusted input |
 | 17 | [Library Delivery](./17-library-delivery/) | API version, header hygiene |
+| 18 | [Signals & Shutdown](./18-signals-shutdown/) | Self-pipe SIGTERM/INT, pool drain |
+| 19 | [Sockets & Backpressure](./19-sockets-backpressure/) | Echo timeout, bounded work queue |
 
 ## Capstones
 

@@ -18,4 +18,5 @@ pythonpath = [
   "04-async-await", "05-concurrency", "06-descriptors-metaclasses", "07-errors-logging",
   "08-architecture-solid", "09-design-patterns", "10-functional-deep", "11-xp-testing",
   "12-production-issues", "13-packaging-toolchain", "14-security", "15-library-delivery",
+  "16-observability", "17-hypothesis-fuzz", "18-config-flags", "19-asyncio-shutdown",
 ]

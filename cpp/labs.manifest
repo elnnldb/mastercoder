@@ -32,3 +32,7 @@
 15-02 15-security lab_15_02_overflow_secrets.cpp
 16-01 16-library-delivery lab_16_01_export_surface.cpp
 16-02 16-library-delivery lab_16_02_semver_abi.cpp
+17-01 17-stop-token-shutdown lab_17_01_jthread_stop.cpp
+17-02 17-stop-token-shutdown lab_17_02_cv_wakeup.cpp
+18-01 18-resilience lab_18_01_circuit_breaker.cpp
+18-02 18-resilience lab_18_02_token_bucket.cpp

@@ -29,6 +29,8 @@ set(MC_MODULES
   14-cmake-toolchain
   15-security
   16-library-delivery
+  17-stop-token-shutdown
+  18-resilience
 )
 
 foreach(mod ${MC_MODULES})

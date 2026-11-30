@@ -14,6 +14,8 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Java | [`java/`](./java/) | JVM → concurrency → delivery |
 | Kotlin | [`kotlin/`](./kotlin/) | Null safety → coroutines → Gradle |
 | Python | [`python/`](./python/) | Data model → async → packaging |
+| Perl | [`perl/`](./perl/) | Context → regex → CPAN → taint |
+| Shell (Bash/POSIX) | [`shell/`](./shell/) | Quoting → pipelines → ops → safe find |
 | Zig | [`zig/`](./zig/) | Comptime → allocators → build |
 | Swift | [`swift/`](./swift/) | Optionals → concurrency → SPM |
 
@@ -28,6 +30,8 @@ cd cpp && make test
 cd java && ./scripts/run-lab.sh 00-01
 cd kotlin && ./scripts/run-lab.sh 00-01
 cd python && python3 -m pytest
+cd perl && make test
+cd shell && make test    # needs Bash 4+ (brew install bash on macOS)
 cd zig && zig test 00-basics-comptime/lab_00_01_*.zig   # needs zig
 cd swift && swift test
 cd dart && dart test    # per module as documented
@@ -35,3 +39,5 @@ cd flutter && flutter test
 ```
 
 Each language folder is self-contained. See that folder’s `START_HERE.md`.
+
+Production / hard-way gap review (what was missing and what was filled): [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).

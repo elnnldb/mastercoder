@@ -20,6 +20,9 @@ members = [
     "16-toolchain-cargo",
     "17-security",
     "18-crate-delivery",
+    "19-otel-metrics",
+    "20-graceful-shutdown",
+    "21-config-flags",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 # Lab runner: scripts/cargo-lab-runner (used by `cargo lab` alias; not a curriculum crate).

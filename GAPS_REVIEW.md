@@ -1,0 +1,44 @@
+# MasterCoder — production / hard-way gap review
+
+Review date: 2026-11-30. Curriculum goal: learn the hard way + advanced production use.
+
+## Verdict
+
+Spine is strong (language → SOLID/patterns → XP → production → toolchain → security → delivery).
+JS / Rust / Dart / Flutter were already deepest. Systems and JVM/script tracks were thin on
+ops-facing runtime (signals, drain, observability, resilience beyond retry, fuzz, config).
+
+**Filled in this pass** (complete reference labs + LESSON + tests):
+
+| Track | New modules |
+|-------|-------------|
+| `perl/` | Full track (15 modules) — new |
+| `shell/` | Full track (14 modules) — new |
+| `c/` | `18-signals-shutdown`, `19-sockets-backpressure` |
+| `cpp/` | `17-stop-token-shutdown`, `18-resilience` |
+| `zig/` | `13-io-evented-shutdown`, `14-resilience` |
+| `python/` | `16-observability`, `17-hypothesis-fuzz`, `18-config-flags`, `19-asyncio-shutdown` |
+| `java/` | `16-resilience-bulkhead`, `17-transactions-migrations` |
+| `kotlin/` | `15-flow-backpressure`, `16-resilience` |
+| `rust/` | `19-otel-metrics`, `20-graceful-shutdown`, `21-config-flags` |
+| `js/` | `20-node-shutdown`, `21-observability`, `22-config-flags` |
+| `swift/` | `14-asyncsequence-cancel`, `15-resilience` |
+| `dart/` | `19-observability` |
+
+## Remaining (next wave — not blocking)
+
+1. Capstones are still BRIEF-only (`projects/*/BRIEF.md`) — add starter harnesses when needed.
+2. Real OpenTelemetry exporters / `cargo fuzz` / CI-as-lab workflows (current labs are in-process façades).
+3. Authn/TLS pinning / secret-manager drills beyond path-jail + redact on thinner tracks.
+4. `ds/19-concurrent-probabilistic`, Flutter crash/symbolication module, KMP depth.
+5. Expand templated `LESSON.md` files on 2-lab tracks toward JS/Dart depth.
+
+## Cross-cutting themes now covered
+
+- Graceful shutdown / cancel / drain
+- Observability façades (correlation + counters/spans)
+- Resilience beyond retry (circuit breaker, bulkhead, token bucket, Flow backpressure)
+- Config / feature flags (JS, Python, Rust)
+- Property/fuzz mindset (Python)
+- Sockets + backpressure (C)
+- Ops scripting (Perl + Shell tracks)

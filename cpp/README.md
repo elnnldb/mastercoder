@@ -20,7 +20,7 @@ cd mastercoder/cpp
 c++ --version          # Apple clang / g++ with C++20
 make lab LAB=00-01     # or: ./scripts/run-lab.sh 00-01
 make progress
-make test              # all 34 labs
+make test              # all module labs
 
 # Optional CMake path (if cmake installed):
 cmake -S . -B build && cmake --build build && ctest --test-dir build --output-on-failure
@@ -64,6 +64,8 @@ cmake -S . -B build && cmake --build build && ctest --test-dir build --output-on
 | 14 | [CMake & Toolchain](./14-cmake-toolchain/) | Features, warning hygiene |
 | 15 | [Security](./15-security/) | Caps, overflow, secrets |
 | 16 | [Library Delivery](./16-library-delivery/) | Public surface, semver/ABI |
+| 17 | [stop_token Shutdown](./17-stop-token-shutdown/) | jthread cancel, CV wakeup |
+| 18 | [Resilience](./18-resilience/) | Circuit breaker, token bucket |
 
 ## Capstones
 

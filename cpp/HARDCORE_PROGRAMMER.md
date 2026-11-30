@@ -20,6 +20,8 @@ Not “learn syntax.” **Become dangerous with C++ in production** — value se
      14 cmake ◄──────┼──────► 15 security
                 │
            16 library delivery
+                │
+     17 stop_token shutdown ──► 18 resilience
 ```
 
 | Concern | Modules | Expert bar |
@@ -29,7 +31,7 @@ Not “learn syntax.” **Become dangerous with C++ in production** — value se
 | Type system | 02, 03, 10 | Virtual ports; templates; type erasure |
 | STL | 04, 11 | Algorithms + ranges over raw loops |
 | Errors | 06, 13 | Safety guarantees; Result at boundaries |
-| Concurrency | 07 | mutex RAII; CV predicate; atomics basics |
+| Concurrency | 07, 17 | mutex RAII; CV predicate; jthread/stop_token |
 | SOLID / arch | 09 | Abstract ports; no god classes |
 | Patterns | 10 | Builder, erasure — when earned |
 | FP | 11 | Pure core; impure edges |
@@ -38,6 +40,8 @@ Not “learn syntax.” **Become dangerous with C++ in production** — value se
 | **Toolchain** | **14** | C++20 features, warnings, sanitizers |
 | **Security** | **15** | Caps, overflow, secret scrub |
 | **Delivery** | **16** | Minimal `pub` surface, semver/ABI |
+| **Shutdown** | **17** | jthread cancel; CV wakeup on stop |
+| **Resilience** | **18** | Circuit breaker; token bucket |
 
 ## Production use cases
 
@@ -49,6 +53,8 @@ Not “learn syntax.” **Become dangerous with C++ in production** — value se
 | Wire parser | Length claim → OOM | 15-01 |
 | Shared library | Accidental ABI break | 16-02 |
 | Hot path | Alloc / lock per byte → latency | 04 / 07 / 08 |
+| Worker cancel | Stop ignored while blocked on CV | 17 |
+| Sick dependency | Retry storm / unbounded QPS | 18 |
 
 ## Tooling
 

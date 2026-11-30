@@ -77,3 +77,15 @@ version = "0.1.0"
 [[package]]
 name = "m18_crate_delivery"
 version = "0.1.0"
+
+[[package]]
+name = "m19_otel_metrics"
+version = "0.1.0"
+
+[[package]]
+name = "m20_graceful_shutdown"
+version = "0.1.0"
+
+[[package]]
+name = "m21_config_flags"
+version = "0.1.0"

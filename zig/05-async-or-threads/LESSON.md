@@ -8,7 +8,7 @@ Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict be
 
 ## Labs
 
-- `lab_05_01_thread_counter` — Mutex-protected counter
+- `lab_05_01_thread_counter` — `std.Io.Mutex`-protected counter (Zig 0.17+)
 - `lab_05_02_thread_pool_sum` — Spawn/join sum
 
 ## Do This

@@ -65,3 +65,19 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 15 — Library Delivery
 - [ ] 15-01 Export / public API surface
 - [ ] 15-02 Deprecation & compat shims
+
+## 16 — Observability
+- [ ] 16-01 contextvars correlation
+- [ ] 16-02 Counters / timers façade
+
+## 17 — Hypothesis / Fuzz
+- [ ] 17-01 Property helpers (strategies + forall)
+- [ ] 17-02 Fuzz invariants (sort / kv)
+
+## 18 — Config & Feature Flags
+- [ ] 18-01 Typed env schema fail-fast
+- [ ] 18-02 Feature flag evaluation
+
+## 19 — Asyncio Shutdown
+- [ ] 19-01 CancelledError drain
+- [ ] 19-02 Signal + graceful stop

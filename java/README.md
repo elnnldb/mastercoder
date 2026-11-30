@@ -54,6 +54,8 @@ javac -version
 | 13 | [Build Maven/Gradle](./13-build-maven-gradle/) | classpath, semver |
 | 14 | [Security](./14-security/) | path jail, redact |
 | 15 | [Library Delivery](./15-library-delivery/) | API surface, compat |
+| 16 | [Resilience](./16-resilience-bulkhead/) | breaker, bulkhead, timeout |
+| 17 | [Transactions & Migrations](./17-transactions-migrations/) | tx boundaries, migrations |
 
 ## Capstones
 

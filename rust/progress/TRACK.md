@@ -105,6 +105,19 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 18-02 Minimize pub surface
 - [ ] 18-03 Cargo.toml publish hygiene
 
+## 19 — Observability Facades
+- [ ] 19-01 Span façade (enter / attribute / end)
+- [ ] 19-02 Counter registry
+- [ ] 19-03 Histogram (count + sum + buckets)
+
+## 20 — Graceful Shutdown
+- [ ] 20-01 CancelToken (parent/child + wait)
+- [ ] 20-02 Drain in-flight work after cancel
+
+## 21 — Typed Config & Feature Flags
+- [ ] 21-01 Typed config from key/value map
+- [ ] 21-02 Feature flag store with overrides
+
 ## Capstones
 - [ ] mini-runtime
 - [ ] lockfree-queue

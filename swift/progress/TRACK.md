@@ -57,3 +57,11 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 13 — Library Delivery
 - [ ] 13-01 Public API surface
 - [ ] 13-02 Deprecation shims
+
+## 14 — AsyncSequence Cancel & Backpressure
+- [ ] 14-01 Cancel trees
+- [ ] 14-02 Pull-driven backpressure
+
+## 15 — Resilience
+- [ ] 15-01 Circuit breaker
+- [ ] 15-02 Fixed-window rate limit

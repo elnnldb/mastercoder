@@ -42,7 +42,7 @@ cd rustmaster
 00–07   language floor
 08–10   concurrency / async / unsafe
 11–14   SOLID / patterns / FP / XP
-15–18   PRODUCTION HARDCORE ← failures, cargo, security, publish
+15–21   PRODUCTION HARDCORE ← failures, cargo, security, publish, otel, shutdown, config
 projects/  proof (incl. publish-crate)
 ```
 

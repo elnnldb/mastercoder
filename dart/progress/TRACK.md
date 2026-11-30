@@ -106,6 +106,10 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 18-02 Public API surface
 - [ ] 18-03 pub.dev hygiene
 
+## 19 — Observability
+- [ ] 19-01 Zone correlation id
+- [ ] 19-02 Counter registry
+
 ## Capstones
 - [ ] mini-cli
 - [ ] isolate-pool

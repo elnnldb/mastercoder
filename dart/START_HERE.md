@@ -40,7 +40,7 @@ cd dartmaster
 ```
 00–09   language floor (null → FFI/codegen)
 10–14   libraries / SOLID / patterns / FP / XP
-15–18   PRODUCTION HARDCORE ← failures, pub, security, publish
+15–19   PRODUCTION HARDCORE ← failures, pub, security, publish, observability
 projects/  proof (incl. publish-package)
 ```
 

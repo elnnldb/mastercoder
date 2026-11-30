@@ -70,6 +70,14 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 16-01 Minimal public surface
 - [ ] 16-02 Semver / ABI notes
 
+## 17 — stop_token Shutdown
+- [ ] 17-01 jthread + stop_token
+- [ ] 17-02 CV wakeup on shutdown
+
+## 18 — Resilience
+- [ ] 18-01 Circuit breaker
+- [ ] 18-02 Token bucket rate limit
+
 ## Capstones
 - [ ] raii-pool
 - [ ] thread-safe-queue

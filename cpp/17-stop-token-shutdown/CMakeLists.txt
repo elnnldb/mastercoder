@@ -1,0 +1,13 @@
+# 17-stop-token-shutdown
+set(MC_MODULE_DIR ${CMAKE_CURRENT_SOURCE_DIR})
+add_executable(lab_17_01 lab_17_01_jthread_stop.cpp)
+target_include_directories(lab_17_01 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_17_01 PRIVATE cxx_std_20)
+find_package(Threads REQUIRED)
+target_link_libraries(lab_17_01 PRIVATE Threads::Threads)
+add_test(NAME 17-01 COMMAND lab_17_01)
+add_executable(lab_17_02 lab_17_02_cv_wakeup.cpp)
+target_include_directories(lab_17_02 PRIVATE ${MC_INCLUDE})
+target_compile_features(lab_17_02 PRIVATE cxx_std_20)
+target_link_libraries(lab_17_02 PRIVATE Threads::Threads)
+add_test(NAME 17-02 COMMAND lab_17_02)

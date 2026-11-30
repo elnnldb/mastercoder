@@ -22,7 +22,7 @@ npm test                # all labs green
 ```
 00–08   language + React
 09–14   SOLID / patterns / FP / XP / errors / WASM
-15–19   production + security + platform
+15–22   production + security + platform + shutdown/obs/config
 projects/  capstones (build these yourself — briefs only)
 ```
 

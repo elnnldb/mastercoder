@@ -113,6 +113,18 @@ Mark `[x]` when green **and** you can explain without looking.
 - [x] 19-02 durable kv / cache-aside
 - [x] 19-03 hydration-safe props
 
+## 20 — Node Shutdown
+- [ ] 20-01 Process-signal → AbortSignal
+- [ ] 20-02 HTTP server close / drain
+
+## 21 — Observability
+- [ ] 21-01 Correlation id context
+- [ ] 21-02 Counter façade
+
+## 22 — Config & Flags
+- [ ] 22-01 Env schema parser
+- [ ] 22-02 Feature flags
+
 ## Capstones
 - [ ] mini-query
 - [ ] headless-select

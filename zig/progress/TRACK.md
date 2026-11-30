@@ -53,3 +53,12 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 12 — Library Delivery
 - [ ] 12-01 Public API allowlist
 - [ ] 12-02 Semver bump
+
+## 13 — IO / Evented Shutdown
+- [ ] 13-01 Threaded server stop flag
+- [ ] 13-02 Clean teardown drain
+
+## 14 — Resilience
+- [ ] 14-01 Circuit breaker
+- [ ] 14-02 Token bucket rate limit
+

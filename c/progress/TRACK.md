@@ -74,6 +74,14 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 17-01 API versioning
 - [ ] 17-02 Header hygiene / ABI
 
+## 18 — Signals & Shutdown
+- [ ] 18-01 SIGTERM/SIGINT self-pipe
+- [ ] 18-02 Thread-pool graceful drain
+
+## 19 — Sockets & Backpressure
+- [ ] 19-01 TCP echo with read timeout
+- [ ] 19-02 Bounded accept / work queue
+
 ## Capstones
 - [ ] mini-shell
 - [ ] arena-allocator

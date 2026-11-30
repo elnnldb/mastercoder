@@ -2,7 +2,7 @@
     .name = .mastercoder_zig,
     .version = "0.0.1",
     .fingerprint = 0x1111111111111111,
-    .minimum_zig_version = "0.13.0",
+    .minimum_zig_version = "0.17.0",
     .dependencies = .{},
     .paths = .{""},
 }

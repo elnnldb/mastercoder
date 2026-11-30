@@ -7,7 +7,7 @@ const std = @import("std");
 const testing = std.testing;
 
 pub fn sumWithArena(allocator: std.mem.Allocator, n: usize) !usize {
-    var list: std.ArrayList(usize) = .{};
+    var list: std.ArrayList(usize) = .empty;
     defer list.deinit(allocator);
     var i: usize = 1;
     while (i <= n) : (i += 1) {

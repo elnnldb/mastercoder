@@ -62,3 +62,11 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 14-01 Minimal API Stats
 - [ ] 14-02 API compat check
 
+## 15 — Flow / Channel Backpressure
+- [ ] 15-01 Channel capacity / buffer
+- [ ] 15-02 Cancel propagation
+
+## 16 — Resilience
+- [ ] 16-01 Circuit breaker
+- [ ] 16-02 Timeout + cancel
+

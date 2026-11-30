@@ -42,7 +42,7 @@ make lab LAB=00-01
 00–05   language floor (values, RAII, OOP, templates, STL, smart ptrs)
 06–08   errors / threads / moves
 09–12   SOLID / patterns / ranges-FP / XP
-13–16   PRODUCTION HARDCORE ← failures, CMake, security, library delivery
+13–18   PRODUCTION HARDCORE ← failures, CMake, security, delivery, shutdown, resilience
 projects/  proof
 ```
 

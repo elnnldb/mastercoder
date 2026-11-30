@@ -8,7 +8,7 @@ const testing = std.testing;
 
 pub fn Stack(comptime T: type) type {
     return struct {
-        list: std.ArrayList(T) = .{},
+        list: std.ArrayList(T) = .empty,
         allocator: std.mem.Allocator,
 
         const Self = @This();

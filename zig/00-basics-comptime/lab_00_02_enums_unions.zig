@@ -23,5 +23,5 @@ pub const Token = union(enum) {
 test "token describe" {
     try testing.expectEqualStrings("number", (Token{ .number = 3 }).describe());
     try testing.expectEqualStrings("ident", (Token{ .ident = "x" }).describe());
-    try testing.expectEqualStrings("plus", Token.plus.describe());
+    try testing.expectEqualStrings("plus", (Token{ .plus = {} }).describe());
 }

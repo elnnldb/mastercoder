@@ -41,6 +41,8 @@ kotlinc -version
 | 12 | [Gradle Toolchain](./12-gradle-toolchain/) | classpath, semver |
 | 13 | [Security](./13-security/) | path jail, redact |
 | 14 | [Library Delivery](./14-library-delivery/) | API surface, compat |
+| 15 | [Flow Backpressure](./15-flow-backpressure/) | channel capacity, cancel |
+| 16 | [Resilience](./16-resilience/) | circuit breaker, timeout |
 
 ## Capstones
 

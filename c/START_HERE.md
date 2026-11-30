@@ -41,7 +41,7 @@ make lab ID=00-01
 00–07   language floor
 08–09   pthreads / undefined behavior
 10–13   SOLID / patterns / XP / errors
-14–17   PRODUCTION HARDCORE ← failures, cmake, security, delivery
+14–19   PRODUCTION HARDCORE ← failures, cmake, security, delivery, signals, sockets
 projects/  proof (briefs — you build)
 ```
 
