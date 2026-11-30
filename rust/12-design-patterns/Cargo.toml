@@ -1,0 +1,8 @@
+[package]
+name = "m12_design_patterns"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

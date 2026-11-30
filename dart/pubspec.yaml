@@ -1,0 +1,12 @@
+name: dartmaster
+description: Hardcore Dart programmer track — meta root (modules are independent packages).
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.3.0
+
+# Modules are standalone packages under 00-…/18-….
+# Run labs via ./scripts/run-lab.sh XX-YY (each module has its own pubspec).
+dev_dependencies:
+  lints: ^4.0.0

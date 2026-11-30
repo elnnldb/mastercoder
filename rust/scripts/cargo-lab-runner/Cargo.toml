@@ -1,0 +1,13 @@
+# Standalone helper (not a curriculum crate). Empty [workspace] keeps it
+# outside the rustmaster workspace while living under this tree.
+[workspace]
+
+[package]
+name = "cargo-lab-runner"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "cargo-lab-runner"
+path = "main.rs"

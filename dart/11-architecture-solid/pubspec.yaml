@@ -1,0 +1,11 @@
+name: m11_architecture_solid
+description: 'dartmaster module: Architecture & SOLID'
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.3.0
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.25.0

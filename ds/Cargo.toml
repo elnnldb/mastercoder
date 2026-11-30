@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-complexity",
+    "01-arrays-strings",
+    "02-linked-lists",
+    "03-stacks-queues",
+    "04-hashing",
+    "05-recursion-backtracking",
+    "06-sorting",
+    "07-binary-search",
+    "08-trees",
+    "09-heaps",
+    "10-graphs-bfs-dfs",
+    "11-shortest-paths-mst",
+    "12-dp-fundamentals",
+    "13-dp-advanced",
+    "14-greedy",
+    "15-advanced-ds",
+    "16-string-algorithms",
+    "17-math-bit",
+    "18-systems-dsa",
+    "scripts/cargo-lab",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"

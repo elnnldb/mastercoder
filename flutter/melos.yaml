@@ -1,0 +1,44 @@
+name: fluttermaster
+repository: https://example.local/fluttermaster
+
+packages:
+  - 00-*
+  - 01-*
+  - 02-*
+  - 03-*
+  - 04-*
+  - 05-*
+  - 06-*
+  - 07-*
+  - 08-*
+  - 09-*
+  - 10-*
+  - 11-*
+  - 12-*
+  - 13-*
+  - 14-*
+  - 15-*
+  - 16-*
+  - 17-*
+  - 18-*
+  - 19-*
+
+command:
+  bootstrap:
+    runPubGetInParallel: true
+
+scripts:
+  lab:
+    run: ./scripts/run-lab.sh
+    description: Run a single lab by XX-YY id
+  test:
+    run: |
+      for d in [0-9][0-9]-*; do
+        echo "== $d =="
+        if grep -q "sdk: flutter" "$d/pubspec.yaml"; then
+          (cd "$d" && flutter test) || true
+        else
+          (cd "$d" && dart test) || true
+        fi
+      done
+    description: Run all module tests (expected red until solved)

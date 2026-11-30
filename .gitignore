@@ -1,6 +1,28 @@
 .DS_Store
 *.log
+.env
+.idea/
+.vscode/
+
+# JS
 **/node_modules/
-**/target/
 **/dist/
 **/coverage/
+
+# Rust
+**/target/
+**/*.rs.bk
+
+# Dart / Flutter
+**/.dart_tool/
+**/build/
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/ios/Pods/
+**/ios/.symlinks/
+**/android/.gradle/
+**/android/local.properties
+**/macos/Flutter/ephemeral/

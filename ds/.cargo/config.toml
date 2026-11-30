@@ -1,0 +1,5 @@
+[alias]
+# cargo lab 00-01
+lab = ["run", "-p", "cargo-lab", "--"]
+# compile all labs (tests not executed)
+check-all = ["test", "--workspace", "--no-run"]

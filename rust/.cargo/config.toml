@@ -1,0 +1,4 @@
+[alias]
+# Run a single lab: cargo lab 00-01  (forwards to scripts/run-lab.sh)
+lab = "run --quiet --manifest-path scripts/cargo-lab-runner/Cargo.toml --"
+check-all = "test --workspace"

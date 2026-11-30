@@ -1,0 +1,17 @@
+# Dart
+.dart_tool/
+build/
+.packages
+.pub-cache/
+.pub/
+*.iml
+.idea/
+*.lock
+
+# Optional: keep locks if you prefer reproducible CI — default ignore for labs
+**/pubspec.lock
+
+# OS / editor
+.DS_Store
+*.swp
+*~

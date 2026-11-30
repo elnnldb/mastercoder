@@ -1,33 +1,44 @@
 # MasterCoder
 
-Multi-language **hardcore programmer** tracks — language mastery, production patterns, security, and delivery.
+Multi-language **hardcore programmer** tracks — language mastery, algorithms, production patterns, security, and delivery.
 
-| Track | Path | Status |
+| Track | Path | Focus |
 |-------|------|--------|
-| JavaScript / TypeScript / React | [`js/`](./js/) | Complete reference labs |
-| Rust | _(add as `rust/` later)_ | — |
-| Other languages | _(folders beside `js/`)_ | — |
+| JavaScript / TypeScript / React | [`js/`](./js/) | Language + React + production |
+| Rust | [`rust/`](./rust/) | Ownership → async → crates |
+| Data structures & algorithms | [`ds/`](./ds/) | Complexity → graphs → DP |
+| Dart | [`dart/`](./dart/) | Null safety → isolates → packages |
+| Flutter | [`flutter/`](./flutter/) | Widgets → architecture → plugins |
 
-## Quick start (JS)
+## Quick start
 
 ```bash
-cd js
-npm install
-npm test
-npm run lab -- 00-01
+# JS / TS / React
+cd js && npm install && npm test
+
+# Rust
+cd rust && cargo test --workspace
+
+# DSA (Rust-based)
+cd ds && cargo test --workspace
+
+# Dart
+cd dart && dart test   # or per-module pub get / test
+
+# Flutter
+cd flutter && flutter test   # or per-module
 ```
 
-Full guide: [`js/START_HERE.md`](./js/START_HERE.md)
+Each language folder is self-contained (own tooling, lessons, labs, projects).
 
 ## Layout
 
 ```
 mastercoder/
-  README.md          ← you are here
-  js/                ← JS/TS/React track
-  rust/              ← (future)
-  python/            ← (future)
-  …
+  README.md
+  js/
+  rust/
+  ds/
+  dart/
+  flutter/
 ```
-
-Each language folder is self-contained (its own tooling, lessons, labs, projects).

@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ownership",
+    "01-lifetimes",
+    "02-types-traits",
+    "03-smart-pointers",
+    "04-enums-patterns",
+    "05-collections-iterators",
+    "06-error-handling",
+    "07-macros",
+    "08-concurrency",
+    "09-async",
+    "10-unsafe-ffi",
+    "11-architecture-solid",
+    "12-design-patterns",
+    "13-functional-deep",
+    "14-xp-testing",
+    "15-production-issues",
+    "16-toolchain-cargo",
+    "17-security",
+    "18-crate-delivery",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+# Lab runner: scripts/cargo-lab-runner (used by `cargo lab` alias; not a curriculum crate).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.rustmaster]
+description = "Hardcore Rust programmer track"
