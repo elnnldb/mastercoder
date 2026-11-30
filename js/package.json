@@ -1,9 +1,9 @@
 {
-  "name": "jsmaster",
+  "name": "@mastercoder/js",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Expert JavaScript and React mastery track",
+  "description": "MasterCoder — JavaScript / TypeScript / React track",
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",

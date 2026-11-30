@@ -5,7 +5,7 @@
 ## Session 1
 
 ```bash
-cd jsmaster
+cd mastercoder/js   # or: cd js  if already in the repo root
 npm install
 npm run lab -- 00-01    # should pass
 npm run check           # tsc green

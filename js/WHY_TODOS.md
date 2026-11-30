@@ -1,6 +1,6 @@
 # Reference mode (complete samples)
 
-This track ships **complete, commented reference implementations** — not empty `TODO` stubs.
+This **JS** track (under `mastercoder/js/`) ships **complete, commented reference implementations** — not empty `TODO` stubs.
 
 ## How to learn from it
 
