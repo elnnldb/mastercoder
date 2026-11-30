@@ -24,6 +24,7 @@ const capDone = capstones.filter((c) => c.done).length
 console.log(`JS Master progress`)
 console.log(`  Labs:      ${labDone}/${labTotal}`)
 console.log(`  Capstones: ${capDone}/${capstones.length}`)
+console.log(`  Note: TODO throws in lab files are YOUR exercises (see WHY_TODOS.md)`)
 console.log(`  Remaining:`)
 for (const i of items.filter((x) => !x.done).slice(0, 12)) {
   console.log(`    - ${i.id} ${i.title}`)

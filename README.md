@@ -2,6 +2,8 @@
 
 Expert **production** programmer path for JavaScript, TypeScript, and React: language, SOLID/OOP, patterns, FP, XP, errors/logging, toolchain/WASM, production failures, security, npm delivery, and browser platform (Intl/IDB/hydration).
 
+**`TODO` / `throw new Error('TODO')` = your exercises** (not unfinished files). See [WHY_TODOS.md](./WHY_TODOS.md) — same as `todo!()` in rustmaster.
+
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
 

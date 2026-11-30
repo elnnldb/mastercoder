@@ -24,3 +24,7 @@ Colocate by feature: `archive/`, `scans/`, `settings/` — not by type (`compone
 ## State machines (lite)
 
 Model explicit statuses: `idle | loading | success | error` as a discriminated union. Illegal transitions become type errors.
+
+## External stores (05-03)
+
+`useSyncExternalStore` needs `subscribe` + `getSnapshot`. Practice that contract with a tiny store — avoids context re-render storms for high-churn data.

@@ -1,45 +1,49 @@
 # Start here
 
-Goal: **hardcore mastery** of JavaScript, TypeScript, and React as a programmer — including SOLID, OOP, patterns, FP, XP, errors/logging, and compilation/WASM.
+Goal: **hardcore mastery** of JavaScript, TypeScript, and React — learn the hard way.
 
-Alignment map: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
+## Why everything says `TODO`
+
+Read **[WHY_TODOS.md](./WHY_TODOS.md)** first.
+
+Those are **not** missing author work. Same idea as `todo!("…")` in `rustmaster`.  
+**You** replace them. Red tests = normal. Green = you earned it.
 
 ## Session 1 — ~60–90 min
 
 ```bash
 cd jsmaster
 npm install
-npm run lab -- 00-01
+npm run lab -- 00-01   # will FAIL until you implement
 ```
 
-1. Skim `HARDCORE_PROGRAMMER.md`
+1. Skim `WHY_TODOS.md` + `HARDCORE_PROGRAMMER.md`
 2. Read `00-js-core/LESSON.md`
-3. Implement `00-01` … `00-06` until green
-4. Check boxes in `progress/TRACK.md`
+3. Edit `00-js-core/labs/00-01-closures.ts` — remove every `TODO`
+4. `npm run lab -- 00-01` until green
+5. Check `progress/TRACK.md` only when you can teach it
 
 ## Path
 
 ```
-00–08   language + React floor (+ 04-04 portal/Suspense)
+00–08   language + React
 09–14   SOLID / patterns / FP / XP / errors / WASM
-15–19   PRODUCTION HARDCORE + platform (Intl/IDB/hydration)
-projects/  proof (incl. publish-kit) — see dependency table in projects/README.md
+15–19   production + security + platform
+projects/  capstones (after deps in projects/README.md)
 ```
 
-`npm run check` must stay typecheck-green. Labs fail until you solve them (`npm run lab -- XX-YY`).
+```bash
+npm run check      # tsc — must stay green
+npm run lab -- XX-YY
+npm run progress
+```
 
 ## Coach prompts
 
-- “I failed 09-01 — what SOLID smell is the test enforcing?”
-- “Map 15-01 stale guard onto ArchivePage / UserCard effects”
-- “Drill: throw vs Result for scan-not-found”
-- “Why is dual package hazard bad for a React component library?”
-- “Review my package.json exports before npm pack”
-- “Do I need WASM for HTML report parsing? Argue YAGNI”
-
-
-No full solutions until you have a failing attempt + hypothesis.
+- Failing assertion + your hypothesis (not “give solution”)
+- “What SOLID smell is 09-01 enforcing?”
+- “Map 15-01 onto my ArchivePage fetch”
 
 ## Next action
 
-Open `00-js-core/labs/00-01-closures.ts` and replace every `TODO`.
+Open `00-js-core/labs/00-01-closures.ts` and implement `makeCounter`.

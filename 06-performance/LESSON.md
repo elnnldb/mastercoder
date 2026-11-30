@@ -28,4 +28,4 @@ For thousands of rows: windowing (virtualize). Do not memo your way out of mount
 
 ## Lab ethos
 
-Implement a tiny virtualization sketch and a memo example where stability matters.
+Implement a tiny virtualization sketch, a memo example where stability matters, and **06-03** judgment calls (compiler vs stabilize props vs virtualize vs off-main).

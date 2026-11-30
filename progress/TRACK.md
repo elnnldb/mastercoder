@@ -36,10 +36,12 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 05 — State & Architecture
 - [ ] 05-01 context without re-render storms
 - [ ] 05-02 reducer + machine-ish state
+- [ ] 05-03 external store
 
 ## 06 — Performance
 - [ ] 06-01 when memo helps (and when it hurts)
 - [ ] 06-02 list virtualization sketch
+- [ ] 06-03 compiler / memo judgment
 
 ## 07 — Testing
 - [ ] 07-01 RTL user-event flows
@@ -85,6 +87,8 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 15-03 retry + backoff
 - [ ] 15-04 prod perf (batch + select)
 - [ ] 15-05 worker pool / offload
+- [ ] 15-06 HTTP cache / revalidate
+- [ ] 15-07 streaming line parse
 
 ## 16 — Toolchain & Build
 - [ ] 16-01 compile targets
@@ -97,6 +101,7 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 17-02 safe merge (anti-pollution)
 - [ ] 17-03 supply-chain policy
 - [ ] 17-04 CSP build & audit
+- [ ] 17-05 ReDoS bounds
 
 ## 18 — npm Delivery
 - [ ] 18-01 semver bump
