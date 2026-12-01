@@ -1,0 +1,8 @@
+[package]
+name = "m02_oauth_par_rar_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

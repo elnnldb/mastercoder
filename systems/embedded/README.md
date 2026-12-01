@@ -3,8 +3,9 @@
 Become an **expert embedded systems programmer** in portable C11: MMIO, GPIO,
 interrupts, timers, UART, SPI/I2C sketches, DMA patterns, RTOS basics, power /
 watchdog, faults, boot/OTA, driver architecture, host testing, production
-issues, security/safety, and toolchain delivery — all runnable on **host** via
-a simulated HAL (no MCU required for `make test`).
+issues, security/safety, toolchain delivery, clock tree, RTC, reset causes, and
+ground/EMC design-review sketches — all runnable on **host** via a simulated HAL
+(no MCU required for `make test`).
 
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
@@ -61,6 +62,15 @@ make test             # all labs
 | 14 | [Production issues](./14-production-issues/) | Bus retry, bounded queues, degrade |
 | 15 | [Security & safety](./15-security-safety/) | Const-time compare, secure boot hash |
 | 16 | [Toolchain & delivery](./16-toolchain-delivery/) | Map parse, checksums, versioning |
+
+### D — Platform bring-up & field physics
+
+| # | Module | Outcome |
+|---|--------|---------|
+| 17 | [Clock tree](./17-clock-tree/) | HSI/HSE/PLL mux, dividers, gate fail-closed |
+| 18 | [RTC calendar](./18-rtc-calendar/) | Counter + calendar, alarm, reject unset |
+| 19 | [Reset cause catalog](./19-reset-cause-catalog/) | POR/BOR/PIN/WDT/SOFT/LOW_POWER decode + clear |
+| 20 | [Ground return / EMC sketch](./20-ground-return-emc-sketch/) | Star-ground checklist, return-path bool gates |
 
 ## Capstones
 

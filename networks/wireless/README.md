@@ -49,3 +49,5 @@ make test
 - Host sim teaches framing and state — not RF compliance or crypto attacks.
 - Pairing/WPA labs are **concepts and headers only** — no cracking.
 - Security module is defensive awareness (relay/spoof detection sketches).
+
+Companion: [`../card-channels/`](../card-channels/) (ISO 7816/APDU/SWP/SPI/UART/GPI depth).

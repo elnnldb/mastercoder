@@ -42,6 +42,7 @@ make lab ID=00-01
 00–07   bare-metal floor (MMIO → DMA)
 08–11   systems behavior (RTOS → OTA)
 12–16   architecture / production / security / delivery
+17–20   clock tree / RTC / reset causes / ground-EMC review
 projects/  proof (briefs — you build)
 ```
 

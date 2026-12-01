@@ -21,3 +21,4 @@ Defensive security curricula only — no exploit development, unauthorized testi
 Hub: [`../README.md`](../README.md)
 | [`otp-captcha/`](./otp-captcha/) | HOTP/TOTP (RFC 4226/6238) + defensive CAPTCHA (SOLID) | [START_HERE](./otp-captcha/START_HERE.md) |
 | [`v2x-crypto/`](./v2x-crypto/) | IEEE 1609.2 / ETSI / SCMS / C-V2X crypto suite (SOLID) | [START_HERE](./v2x-crypto/START_HERE.md) |
+| [`api-oauth-jwt/`](./api-oauth-jwt/) | PKCE/PAR/RAR/DPoP → JWT HS/RS verify → mTLS bind → OWASP API gates (SOLID) | [START_HERE](./api-oauth-jwt/START_HERE.md) |

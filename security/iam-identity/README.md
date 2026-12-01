@@ -29,7 +29,7 @@ assurance levels, provision/deprovision cleanly, review access.
 - Start: [START_HERE.md](./START_HERE.md)
 - Standards: [REFERENCES.md](./REFERENCES.md)
 
-Companion: [`../crypto/`](../crypto/), [`../pki-v2x/`](../pki-v2x/),
+Companion: [`../crypto/`](../crypto/), [`../api-oauth-jwt/`](../api-oauth-jwt/), [`../pki-v2x/`](../pki-v2x/),
 [`../secrets-hsm/`](../secrets-hsm/),
 [`../../networks/api-gateway/`](../../networks/api-gateway/).
 

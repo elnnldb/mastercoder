@@ -21,5 +21,6 @@ WebRTC real-time media/data peer engineering, and authorized DPI pipeline
 | [`p2p/`](./p2p/) | Peer/gossip/DHT/bitfield/reputation (SOLID) | [START_HERE](./p2p/START_HERE.md) |
 | [`enterprise-wire/`](./enterprise-wire/) | P0–P2: RADIUS/SOCKS5/RESP/VXLAN/DoH/Syslog/ACME/LDAP/SMB2/NETCONF/Postgres | [START_HERE](./enterprise-wire/START_HERE.md) |
 | [`socket-programming/`](./socket-programming/) | Berkeley/POSIX sockets spine | [START_HERE](./socket-programming/START_HERE.md) |
+| [`card-channels/`](./card-channels/) | ISO 7816 ATR/APDU → T=0/T=1 → SWP/SPI/UART/GPI → GlobalPlatform (SOLID) | [START_HERE](./card-channels/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

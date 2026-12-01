@@ -4,7 +4,7 @@ Low-level systems programming, binaries, compute, and debug/RE (mostly portable 
 
 | Track | Focus | Start |
 |-------|-------|-------|
-| [`embedded/`](./embedded/) | MMIO → IRQ → OTA via host-sim HAL | [START_HERE](./embedded/START_HERE.md) |
+| [`embedded/`](./embedded/) | MMIO → IRQ → OTA → clock/RTC/reset/ground via host-sim HAL | [START_HERE](./embedded/START_HERE.md) |
 | [`sysprog/`](./sysprog/) | fork → IPC → portable reactor | [START_HERE](./sysprog/START_HERE.md) |
 | [`unix-programming/`](./unix-programming/) | APUE classic: FD/I/O/stat/dirs/fcntl/rlimit (portable C11) | [START_HERE](./unix-programming/START_HERE.md) |
 | [`assembly/`](./assembly/) | AArch64 + C harness → ABI delivery | [START_HERE](./assembly/START_HERE.md) |

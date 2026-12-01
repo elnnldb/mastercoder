@@ -62,3 +62,5 @@ cargo test --workspace --lib
 - Host-testable sketches — no real Vault/HSM/SE hardware.
 - Wrap/unwrap and APDUs are data/framing models, not attack tools.
 - Product names (Vault, etc.) are industry references, not lock-in.
+
+Companion: [`../../networks/card-channels/`](../../networks/card-channels/) (full ISO 7816 / SWP / SPI / UART / GPI channel spine).

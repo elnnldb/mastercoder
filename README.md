@@ -13,11 +13,11 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
 | [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`unix-programming`](./systems/unix-programming/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/), [`memory-management`](./systems/memory-management/), [`thread-safety`](./systems/thread-safety/), [`runtime-debug`](./systems/runtime-debug/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/), [`enterprise-wire`](./networks/enterprise-wire/), [`p2p`](./networks/p2p/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/), [`enterprise-wire`](./networks/enterprise-wire/), [`p2p`](./networks/p2p/), [`card-channels`](./networks/card-channels/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/), [`otp-captcha`](./security/otp-captcha/), [`v2x-crypto`](./security/v2x-crypto/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/), [`otp-captcha`](./security/otp-captcha/), [`v2x-crypto`](./security/v2x-crypto/), [`api-oauth-jwt`](./security/api-oauth-jwt/) |
 | [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/), [`bdd`](./engineering/bdd/), [`extreme-programming`](./engineering/extreme-programming/), [`async-parallel`](./engineering/async-parallel/), [`error-handling`](./engineering/error-handling/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
@@ -41,7 +41,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Shell (Bash/POSIX) | [`languages/shell/`](./languages/shell/) | Bash | Quoting → pipelines → ops → safe find |
 | Zig | [`languages/zig/`](./languages/zig/) | Zig | Comptime → allocators → build |
 | Swift | [`languages/swift/`](./languages/swift/) | Swift | Optionals → concurrency → SPM |
-| Embedded | [`systems/embedded/`](./systems/embedded/) | C | MMIO → IRQ → OTA → host-sim HAL |
+| Embedded | [`systems/embedded/`](./systems/embedded/) | C | MMIO → IRQ → OTA → clock/RTC/reset/ground → host-sim HAL |
 | Wireless (NFC/BLE/Wi-Fi) | [`networks/wireless/`](./networks/wireless/) | C | RF → NFC/SE → BLE → 802.11 → coex |
 | Binary | [`systems/binary/`](./systems/binary/) | C | Bitwise → ELF/PE/Mach-O → parsers |
 | Unix system programming | [`systems/sysprog/`](./systems/sysprog/) | C | fork → IPC → portable reactor |
@@ -108,6 +108,8 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | HOTP / TOTP / CAPTCHA | [`security/otp-captcha/`](./security/otp-captcha/) | Rust | HMAC-SHA1 → HOTP/TOTP RFC vectors → replay/skew → CAPTCHA bind/PoW/lockout |
 | V2X crypto suite | [`security/v2x-crypto/`](./security/v2x-crypto/) | Rust | AES-CCM/CMAC → ECIES → ECDSA P-256/Brainpool → ECQV/butterfly → SM2/SM3/SM4 |
 | Runtime debugging | [`systems/runtime-debug/`](./systems/runtime-debug/) | Rust | ptrace attach SM → unwind/symbolicate → core/minidump → Valgrind/ASan → dump redact |
+| API OAuth / JWT hardening | [`security/api-oauth-jwt/`](./security/api-oauth-jwt/) | Rust | PKCE/PAR/RAR/DPoP → JWT HS256/RS256 → mTLS bind → OWASP API gates |
+| Card data channels | [`networks/card-channels/`](./networks/card-channels/) | Rust | ISO 7816 ATR/APDU → T=0/T=1 → SWP/SPI/UART/GPI → GlobalPlatform SELECT |
 
 ## Quick start
 
@@ -200,6 +202,8 @@ cd engineering/error-handling && cargo test --workspace --lib
 cd security/otp-captcha && cargo test --workspace --lib
 cd security/v2x-crypto && cargo test --workspace --lib
 cd systems/runtime-debug && cargo test --workspace --lib
+cd security/api-oauth-jwt && cargo test --workspace --lib
+cd networks/card-channels && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

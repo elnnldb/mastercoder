@@ -70,6 +70,22 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 16-01 Map parse
 - [ ] 16-02 Artifact checksum / version
 
+## 17 — Clock tree
+- [ ] 17-01 Mux + dividers
+- [ ] 17-02 Gate fail-closed
+
+## 18 — RTC calendar
+- [ ] 18-01 Counter + calendar
+- [ ] 18-02 Alarm + reject unset
+
+## 19 — Reset cause catalog
+- [ ] 19-01 Decode cause flags
+- [ ] 19-02 Clear sticky bits
+
+## 20 — Ground return / EMC sketch
+- [ ] 20-01 Star-ground continuity checklist
+- [ ] 20-02 Return-path break detect
+
 ## Capstones
 - [ ] blink-scheduler
 - [ ] uart-cli

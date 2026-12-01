@@ -1,0 +1,13 @@
+[package]
+name = "m01_pkce_s256"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+sha2 = { workspace = true }
+base64 = { workspace = true }
+rand = { workspace = true }

@@ -235,3 +235,7 @@ Cleared remaining `lab_*.rs` &lt;25 LOC; +16 priority runnable capstones (crypto
 | [`systems/runtime-debug/`](./systems/runtime-debug/) | PID attach SM · stacktraces · dumps · Valgrind/ASan |
 
 - **`security/v2x-crypto`** (SOLID): AES-128-CCM, AES-CMAC, ECIES-1609 teaching, ECDSA P-256, BrainpoolP256r1 (OpenSSL), ECQV reconstruct, butterfly HKDF, SM2/SM3/SM4.
+
+- **`security/api-oauth-jwt`** (SOLID): PKCE/PAR/RAR/DPoP, JWT HS256/RS256 verify, mTLS client bind, OWASP API Top-10 gates.
+- **`networks/card-channels`** (SOLID): ISO 7816 ATR/APDU, T=0/T=1, SWP/SPI/UART/GPI, GlobalPlatform SELECT.
+- **`systems/embedded` 17–20**: clock tree, RTC calendar, reset-cause catalog, ground/return EMC design-review sketch.

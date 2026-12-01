@@ -1,0 +1,8 @@
+[package]
+name = "m08_token_sender_constrain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

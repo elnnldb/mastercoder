@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-api-oauth-mindset",
+    "01-pkce-s256",
+    "02-oauth-par-rar-sketch",
+    "03-dpop-proof-sketch",
+    "04-jwt-hs256-verify",
+    "05-jwt-rs256-verify",
+    "06-mtls-client-bind",
+    "07-owasp-api-top10-gates",
+    "08-token-sender-constrain",
+    "09-delivery-api-oauth-gate",
+    "projects/api-oauth-harness",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+jsonwebtoken = "9"
+sha2 = "0.10"
+base64 = "0.22"
+rand = "0.8"
+openssl = "0.10"
+hmac = "0.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"

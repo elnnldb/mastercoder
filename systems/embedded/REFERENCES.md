@@ -26,5 +26,9 @@ Links prefer public landing pages ([IETF Datatracker](https://datatracker.ietf.o
 | `14-production-issues` | Industry practice (brownout, EMI, ISR races) | Field failures |
 | `15-security-safety` | [IEC 61508](https://www.iec.ch/functional-safety); MISRA C (industry); PSA Certified (industry) | Safety + secure boot concepts |
 | `16-toolchain-delivery` | GNU Arm Embedded / LLVM; industry CI for firmware | Reproducible firmware builds |
+| `17-clock-tree` | Vendor RCC / clock-control TRM | Mux, dividers, peripheral gates |
+| `18-rtc-calendar` | Vendor RTC / calendar chapters | Counter, calendar, alarms |
+| `19-reset-cause-catalog` | Vendor RCC / RCM reset-status | Sticky cause flags |
+| `20-ground-return-emc-sketch` | Industry EMC / grounding practice (IPC, vendor HW notes) | Defensive design-review model only |
 
 When a row says **industry practice**, there is no single IETF/ISO document that fully specifies the lab—use the closest normative source and document assumptions.

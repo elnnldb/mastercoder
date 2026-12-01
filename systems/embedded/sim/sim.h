@@ -10,6 +10,9 @@
 #include "uart.h"
 #include "systick.h"
 #include "bus.h"
+#include "clock.h"
+#include "rtc.h"
+#include "reset.h"
 
 /* Reset every simulated peripheral to a known power-on state. */
 static inline void sim_reset_all(void) {
@@ -18,6 +21,9 @@ static inline void sim_reset_all(void) {
     sim_uart_reset();
     sim_systick_reset();
     sim_bus_reset();
+    sim_clock_reset();
+    sim_rtc_reset();
+    sim_rstc_reset();
 }
 
 #endif /* MASTERCODER_SIM_H */
