@@ -1,0 +1,6 @@
+[package]
+name = "m08_timeline_super_timeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

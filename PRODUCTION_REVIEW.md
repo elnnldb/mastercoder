@@ -175,6 +175,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Authorized VA (scanner workflow) | [`security/va-assessment/`](./security/va-assessment/) assets → scan IR → CVSS/SLA → FP → continuous VA |
 | PKI + V2X PKI | [`security/pki-v2x/`](./security/pki-v2x/) X.509/CRL/OCSP/CT → 1609.2/ETSI/SCMS → trust-store |
 | IAM / identity | [`security/iam-identity/`](./security/iam-identity/) OAuth/JWT/FIDO → KYC → BYOD → SCIM → access review |
+| Digital forensics | [`security/digital-forensics/`](./security/digital-forensics/) custody → FS/timeline → memory/PCAP → report/seal |
 
 ### Critical remaining gaps (ranked)
 

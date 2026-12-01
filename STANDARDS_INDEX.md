@@ -57,6 +57,7 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Messaging (ext) | RFC 5321 SMTP; 3501 IMAP; 2045/2046 MIME; STOMP; NATS; Kafka protocol; FIX; Matrix; ActivityPub; RFC 1459 IRC; RFC 8030 WebPush | [`networks/messaging-ext/REFERENCES.md`](./networks/messaging-ext/REFERENCES.md) |
 | IAM / identity | RFC 6749/6750 OAuth; RFC 7519 JWT; OIDC Core; WebAuthn/FIDO2; SAML 2.0; SCIM 7643/7644; NIST SP 800-63 | [`security/iam-identity/REFERENCES.md`](./security/iam-identity/REFERENCES.md) |
 | LLM / AI engineering | OWASP LLM Top 10; NIST AI RMF; JSON Schema; OpenTelemetry GenAI (industry); RAG practice | [`engineering/llm-ai/REFERENCES.md`](./engineering/llm-ai/REFERENCES.md) |
+| Digital forensics | NIST SP 800-86; ISO/IEC 27037; RFC 3227 (high-level); ACPO practice; FAT/NTFS/ext; PCAP; Volatility concepts | [`security/digital-forensics/REFERENCES.md`](./security/digital-forensics/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |

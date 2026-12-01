@@ -1,0 +1,6 @@
+[package]
+name = "m09_deleted_file_carving_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

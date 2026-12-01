@@ -1,0 +1,6 @@
+[package]
+name = "m05_filesystem_fat_dirent_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

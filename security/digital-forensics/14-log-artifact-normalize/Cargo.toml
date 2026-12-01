@@ -1,0 +1,6 @@
+[package]
+name = "m14_log_artifact_normalize"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

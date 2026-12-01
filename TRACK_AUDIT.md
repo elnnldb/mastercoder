@@ -66,11 +66,12 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `networks/messaging-ext/` | **NEW** Other messaging protocols (17 modules, Rust): SMTP/IMAP/MIME → STOMP/NATS/Kafka → RCS/MM4 → FIX → Matrix/AP → IRC → WebPush → JMS map. Companion to `messaging/`. Capstones BRIEF-only. |
 | `security/iam-identity/` | **NEW** IAM / identity (18 modules, Rust): principals → RBAC/ABAC → OAuth/OIDC/JWT → API tokens → FIDO/WebAuthn → MFA → KYC → BYOD → federation → SCIM → access review. **No bypass/fraud kits.** Capstones BRIEF-only. |
 | `engineering/llm-ai/` | **NEW** LLM / AI engineering (18 modules, Rust): tokens/context → prompts → structured output → tools → RAG → agents → eval → safety filters → cost/latency → tracing → routing → prompt versioning. Capstones BRIEF-only. |
+| `security/digital-forensics/` | **NEW** Authorized digital forensics (18 modules, Rust): ethics/RoE → custody → hash → image/MBR-GPT → FAT/NTFS/ext → timeline → carve → memory → PCAP → browser/logs → report/seal. **No malware samples / unauthorized acquisition.** Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **50/50** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes newest: `security/iam-identity/`, `engineering/llm-ai/`).
+- **51/51** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes newest: `security/digital-forensics/`).
 
 ## Remaining next-wave gaps
 
@@ -103,6 +104,7 @@ cd mastercoder/security/pki-v2x && cargo test --workspace --lib
 cd mastercoder/networks/messaging-ext && cargo test --workspace --lib
 cd mastercoder/security/iam-identity && cargo test --workspace --lib
 cd mastercoder/engineering/llm-ai && cargo test --workspace --lib
+cd mastercoder/security/digital-forensics && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

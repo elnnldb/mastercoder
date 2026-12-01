@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-forensics-ethics-authorization",
+    "01-chain-of-custody",
+    "02-evidence-bag-hash",
+    "03-disk-image-formats-sketch",
+    "04-partition-table-mbr-gpt-sketch",
+    "05-filesystem-fat-dirent-sketch",
+    "06-filesystem-ntfs-mft-sketch",
+    "07-filesystem-ext-inode-sketch",
+    "08-timeline-super-timeline",
+    "09-deleted-file-carving-sketch",
+    "10-memory-process-list-sketch",
+    "11-memory-network-connections-sketch",
+    "12-network-pcap-frame-extract",
+    "13-browser-artifact-catalog",
+    "14-log-artifact-normalize",
+    "15-volatility-plugin-mental-model",
+    "16-report-findings-structure",
+    "17-delivery-export-integrity"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.digitalforensics]
+description = "Hardcore AUTHORIZED digital forensics track (Rust) — synthetic fixtures only"

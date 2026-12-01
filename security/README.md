@@ -14,5 +14,6 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`pki-v2x/`](./pki-v2x/) | PKI + V2X: X.509/CRL/OCSP/CT → 1609.2/ETSI/SCMS → trust-store pin | [START_HERE](./pki-v2x/START_HERE.md) |
 | [`iam-identity/`](./iam-identity/) | IAM: principals → OAuth/OIDC/JWT → FIDO → MFA → KYC → BYOD → SCIM → access review | [START_HERE](./iam-identity/START_HERE.md) |
 | [`va-assessment/`](./va-assessment/) | Authorized VA: RoE → inventory → scan IR → CVSS/SLA → FP → report | [START_HERE](./va-assessment/START_HERE.md) |
+| [`digital-forensics/`](./digital-forensics/) | Authorized DF: custody → hash/image → FS/timeline → memory/PCAP → report/seal | [START_HERE](./digital-forensics/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

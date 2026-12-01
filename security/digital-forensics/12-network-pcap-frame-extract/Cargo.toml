@@ -1,0 +1,6 @@
+[package]
+name = "m12_network_pcap_frame_extract"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

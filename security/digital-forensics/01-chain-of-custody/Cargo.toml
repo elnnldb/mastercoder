@@ -1,0 +1,6 @@
+[package]
+name = "m01_chain_of_custody"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
