@@ -190,5 +190,6 @@ Each track folder is self-contained — see its `START_HERE.md`.
 | [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) | Hard-way / production gap history |
 | [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) | Full topic review: depth, diagrams, missing domains |
 | [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) | End-to-end hardcore bar scorecard (all tracks) |
+| [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md) | Advanced / real-world problem-solving depth audit |
 
 Standards & RFCs: every track has `REFERENCES.md`; every `LESSON.md` cites a PRIMARY standard.
