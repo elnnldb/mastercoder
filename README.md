@@ -18,6 +18,7 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Shell (Bash/POSIX) | [`shell/`](./shell/) | Quoting → pipelines → ops → safe find |
 | Zig | [`zig/`](./zig/) | Comptime → allocators → build |
 | Swift | [`swift/`](./swift/) | Optionals → concurrency → SPM |
+| Embedded C | [`embedded/`](./embedded/) | MMIO → IRQ → OTA → host-sim HAL |
 
 ## Quick start
 
@@ -26,6 +27,7 @@ cd js && npm test
 cd rust && cargo test --workspace
 cd ds && cargo test --workspace
 cd c && make test
+cd embedded && make test
 cd cpp && make test
 cd java && ./scripts/run-lab.sh 00-01
 cd kotlin && ./scripts/run-lab.sh 00-01

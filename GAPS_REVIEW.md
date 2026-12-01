@@ -14,6 +14,7 @@ ops-facing runtime (signals, drain, observability, resilience beyond retry, fuzz
 |-------|-------------|
 | `perl/` | Full track (15 modules) — new |
 | `shell/` | Full track (14 modules) — new |
+| `embedded/` | Full track (17 modules, host-sim HAL) — new |
 | `c/` | `18-signals-shutdown`, `19-sockets-backpressure` |
 | `cpp/` | `17-stop-token-shutdown`, `18-resilience` |
 | `zig/` | `13-io-evented-shutdown`, `14-resilience` |
