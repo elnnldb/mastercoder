@@ -2,24 +2,26 @@
 
 Catalog of **authoritative** RFCs, ISO/IEC, NIST, OASIS, language specs, and platform guidelines across **all** MasterCoder tracks. Each track has a full module → spec table in its `REFERENCES.md`; every `LESSON.md` ends with a **Standards** section.
 
+Paths use the topic-folder layout (`languages/`, `mobile/`, `systems/`, …). Old flat track root `security/` is now [`security/controls/`](./security/controls/).
+
 | Track | Path | Key standards / RFCs | PRIMARY |
 |-------|------|----------------------|---------|
-| JavaScript / TypeScript | [`js/`](./js/) | [ECMA-262](https://tc39.es/ecma262/), [WHATWG HTML](https://html.spec.whatwg.org/)/[DOM](https://dom.spec.whatwg.org/)/[Fetch](https://fetch.spec.whatwg.org/), [RFC 6455](https://www.rfc-editor.org/rfc/rfc6455) WebSocket, [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) HTTP, [WCAG 2.2](https://www.w3.org/TR/WCAG22/), npm `package.json` / Node package entry points | ECMA-262 → [`js/REFERENCES.md`](./js/REFERENCES.md) |
-| Rust | [`rust/`](./rust/) | [Rust Reference](https://doc.rust-lang.org/reference/), [Rustonomicon](https://doc.rust-lang.org/nomicon/), [rust-lang/rfcs](https://github.com/rust-lang/rfcs), Unicode, IEEE 754 | Rust Reference → [`rust/REFERENCES.md`](./rust/REFERENCES.md) |
-| C | [`c/`](./c/) | ISO/IEC 9899:2011 (C11), ISO/IEC 9899:2018 (C17), [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/), [CERT C](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) | C11/C17 + POSIX → [`c/REFERENCES.md`](./c/REFERENCES.md) |
-| C++ | [`cpp/`](./cpp/) | ISO/IEC 14882 (C++20), [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines), CERT C++ | C++20 + Core Guidelines → [`cpp/REFERENCES.md`](./cpp/REFERENCES.md) |
-| Java | [`java/`](./java/) | [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html), [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html), JSR/JEP as relevant | JLS + JVMS → [`java/REFERENCES.md`](./java/REFERENCES.md) |
-| Kotlin | [`kotlin/`](./kotlin/) | [Kotlin language specification](https://kotlinlang.org/spec/introduction.html), [KEEP](https://github.com/Kotlin/KEEP), coroutines KEEPs | Kotlin spec + KEEP → [`kotlin/REFERENCES.md`](./kotlin/REFERENCES.md) |
-| Python | [`python/`](./python/) | [Language Reference](https://docs.python.org/3/reference/), PEPs ([8](https://peps.python.org/pep-0008/), [484](https://peps.python.org/pep-0484/), [492](https://peps.python.org/pep-0492/), [572](https://peps.python.org/pep-0572/), packaging 517/518/621/440), [PyPA](https://packaging.python.org/) | Lang Ref + PEPs → [`python/REFERENCES.md`](./python/REFERENCES.md) |
-| Perl | [`perl/`](./perl/) | [perlpolicy](https://perldoc.perl.org/perlpolicy), [perldoc](https://perldoc.perl.org/) (`perlsyn`/`perlre`/…), CPAN/PAUSE, TAP | perlpolicy + perldoc → [`perl/REFERENCES.md`](./perl/REFERENCES.md) |
-| Shell | [`shell/`](./shell/) | [POSIX.1 Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html), [Bash Reference Manual](https://www.gnu.org/software/bash/manual/) | POSIX Shell + Bash → [`shell/REFERENCES.md`](./shell/REFERENCES.md) |
-| Zig | [`zig/`](./zig/) | [Zig Language Reference](https://ziglang.org/documentation/master/), Zig build system docs | Zig Language Reference → [`zig/REFERENCES.md`](./zig/REFERENCES.md) |
-| Swift | [`swift/`](./swift/) | [The Swift Programming Language](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/), [Swift Evolution](https://github.com/apple/swift-evolution), SPM docs | Swift book + Evolution → [`swift/REFERENCES.md`](./swift/REFERENCES.md) |
-| Dart | [`dart/`](./dart/) | [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf), [Effective Dart](https://dart.dev/effective-dart), pubspec / pub.dev | Dart spec + Effective Dart → [`dart/REFERENCES.md`](./dart/REFERENCES.md) |
-| Flutter | [`flutter/`](./flutter/) | Flutter API / embedding docs, [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo), Dart spec, Material / Apple HIG, WCAG | Flutter style + Dart → [`flutter/REFERENCES.md`](./flutter/REFERENCES.md) |
-| iOS | [`ios/`](./ios/) | [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/), [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), [ATS](https://developer.apple.com/documentation/security/preventing_insecure_network_connections), [RFC 8252](https://www.rfc-editor.org/rfc/rfc8252) OAuth native, RFC 9110 | HIG + App Store → [`ios/REFERENCES.md`](./ios/REFERENCES.md) |
-| Android | [`android/`](./android/) | [Android CDD](https://source.android.com/docs/compatibility/cdd), [Play policies](https://play.google.com/about/developer-content-policy/), Jetpack architecture / Compose guidelines, Keystore docs | CDD + Play + Jetpack → [`android/REFERENCES.md`](./android/REFERENCES.md) |
-| Data structures & algorithms | [`ds/`](./ds/) | CLRS (*Introduction to Algorithms*), classic algorithm papers (light citations), [IEEE 754](https://standards.ieee.org/ieee/754/6210/) | CLRS + IEEE 754 → [`ds/REFERENCES.md`](./ds/REFERENCES.md) |
+| JavaScript / TypeScript | [`languages/js/`](./languages/js/) | [ECMA-262](https://tc39.es/ecma262/), [WHATWG HTML](https://html.spec.whatwg.org/)/[DOM](https://dom.spec.whatwg.org/)/[Fetch](https://fetch.spec.whatwg.org/), [RFC 6455](https://www.rfc-editor.org/rfc/rfc6455) WebSocket, [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) HTTP, [WCAG 2.2](https://www.w3.org/TR/WCAG22/), npm `package.json` / Node package entry points | ECMA-262 → [`languages/js/REFERENCES.md`](./languages/js/REFERENCES.md) |
+| Rust | [`languages/rust/`](./languages/rust/) | [Rust Reference](https://doc.rust-lang.org/reference/), [Rustonomicon](https://doc.rust-lang.org/nomicon/), [rust-lang/rfcs](https://github.com/rust-lang/rfcs), Unicode, IEEE 754 | Rust Reference → [`languages/rust/REFERENCES.md`](./languages/rust/REFERENCES.md) |
+| C | [`languages/c/`](./languages/c/) | ISO/IEC 9899:2011 (C11), ISO/IEC 9899:2018 (C17), [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/), [CERT C](https://wiki.sei.cmu.edu/confluence/display/c/SEI+CERT+C+Coding+Standard) | C11/C17 + POSIX → [`languages/c/REFERENCES.md`](./languages/c/REFERENCES.md) |
+| C++ | [`languages/cpp/`](./languages/cpp/) | ISO/IEC 14882 (C++20), [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines), CERT C++ | C++20 + Core Guidelines → [`languages/cpp/REFERENCES.md`](./languages/cpp/REFERENCES.md) |
+| Java | [`languages/java/`](./languages/java/) | [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html), [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html), JSR/JEP as relevant | JLS + JVMS → [`languages/java/REFERENCES.md`](./languages/java/REFERENCES.md) |
+| Kotlin | [`languages/kotlin/`](./languages/kotlin/) | [Kotlin language specification](https://kotlinlang.org/spec/introduction.html), [KEEP](https://github.com/Kotlin/KEEP), coroutines KEEPs | Kotlin spec + KEEP → [`languages/kotlin/REFERENCES.md`](./languages/kotlin/REFERENCES.md) |
+| Python | [`languages/python/`](./languages/python/) | [Language Reference](https://docs.python.org/3/reference/), PEPs ([8](https://peps.python.org/pep-0008/), [484](https://peps.python.org/pep-0484/), [492](https://peps.python.org/pep-0492/), [572](https://peps.python.org/pep-0572/), packaging 517/518/621/440), [PyPA](https://packaging.python.org/) | Lang Ref + PEPs → [`languages/python/REFERENCES.md`](./languages/python/REFERENCES.md) |
+| Perl | [`languages/perl/`](./languages/perl/) | [perlpolicy](https://perldoc.perl.org/perlpolicy), [perldoc](https://perldoc.perl.org/) (`perlsyn`/`perlre`/…), CPAN/PAUSE, TAP | perlpolicy + perldoc → [`languages/perl/REFERENCES.md`](./languages/perl/REFERENCES.md) |
+| Shell | [`languages/shell/`](./languages/shell/) | [POSIX.1 Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html), [Bash Reference Manual](https://www.gnu.org/software/bash/manual/) | POSIX Shell + Bash → [`languages/shell/REFERENCES.md`](./languages/shell/REFERENCES.md) |
+| Zig | [`languages/zig/`](./languages/zig/) | [Zig Language Reference](https://ziglang.org/documentation/master/), Zig build system docs | Zig Language Reference → [`languages/zig/REFERENCES.md`](./languages/zig/REFERENCES.md) |
+| Swift | [`languages/swift/`](./languages/swift/) | [The Swift Programming Language](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/), [Swift Evolution](https://github.com/apple/swift-evolution), SPM docs | Swift book + Evolution → [`languages/swift/REFERENCES.md`](./languages/swift/REFERENCES.md) |
+| Dart | [`languages/dart/`](./languages/dart/) | [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf), [Effective Dart](https://dart.dev/effective-dart), pubspec / pub.dev | Dart spec + Effective Dart → [`languages/dart/REFERENCES.md`](./languages/dart/REFERENCES.md) |
+| Flutter | [`mobile/flutter/`](./mobile/flutter/) | Flutter API / embedding docs, [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo), Dart spec, Material / Apple HIG, WCAG | Flutter style + Dart → [`mobile/flutter/REFERENCES.md`](./mobile/flutter/REFERENCES.md) |
+| iOS | [`mobile/ios/`](./mobile/ios/) | [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/), [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), [ATS](https://developer.apple.com/documentation/security/preventing_insecure_network_connections), [RFC 8252](https://www.rfc-editor.org/rfc/rfc8252) OAuth native, RFC 9110 | HIG + App Store → [`mobile/ios/REFERENCES.md`](./mobile/ios/REFERENCES.md) |
+| Android | [`mobile/android/`](./mobile/android/) | [Android CDD](https://source.android.com/docs/compatibility/cdd), [Play policies](https://play.google.com/about/developer-content-policy/), Jetpack architecture / Compose guidelines, Keystore docs | CDD + Play + Jetpack → [`mobile/android/REFERENCES.md`](./mobile/android/REFERENCES.md) |
+| Data structures & algorithms | [`languages/ds/`](./languages/ds/) | CLRS (*Introduction to Algorithms*), classic algorithm papers (light citations), [IEEE 754](https://standards.ieee.org/ieee/754/6210/) | CLRS + IEEE 754 → [`languages/ds/REFERENCES.md`](./languages/ds/REFERENCES.md) |
 
 ## How modules cite standards
 
@@ -38,31 +40,31 @@ Every module `LESSON.md` in these tracks ends with a **Standards** section: a **
 
 ## Domain / systems tracks
 
-Every domain track also has [`REFERENCES.md`](./networking/REFERENCES.md) at its root (module → RFC/ISO/OASIS/NIST table) and `## Standards` on each LESSON.
+Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASIS/NIST table) and `## Standards` on each LESSON.
 
 | Track | Key standards / RFCs | Catalog |
 |-------|----------------------|---------|
-| Networking | RFC 791/8200 (IP), 768/9293 (UDP/TCP), 1035 DNS, 8446 TLS | [`networking/REFERENCES.md`](./networking/REFERENCES.md) |
-| Protocols | RFC 9110/9112/9113 HTTP, 6455 WS, 3261 SIP, 4253 SSH, 7252 CoAP; OASIS MQTT/AMQP | [`protocols/REFERENCES.md`](./protocols/REFERENCES.md) |
-| Wireless | ISO/IEC 14443, Bluetooth Core Spec, IEEE 802.11 | [`wireless/REFERENCES.md`](./wireless/REFERENCES.md) |
-| Binary | System V ELF, ITU-T X.690, protobuf encoding | [`binary/REFERENCES.md`](./binary/REFERENCES.md) |
-| Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`embedded/REFERENCES.md`](./embedded/REFERENCES.md) |
-| Sysprog | POSIX.1-2017, OCI Runtime Spec | [`sysprog/REFERENCES.md`](./sysprog/REFERENCES.md) |
-| Compute | IEEE 754, Khronos Vulkan/OpenCL | [`compute/REFERENCES.md`](./compute/REFERENCES.md) |
-| RE & debug | DWARF, System V AMD64 ABI | [`re-debug/REFERENCES.md`](./re-debug/REFERENCES.md) |
-| Data formats | RFC 8259 JSON, 4180 CSV; X.680/X.690 ASN.1 BER/CER/DER; X.691 PER; X.693 XER; X.696 OER/COER; X.697 JER — see also [`data-formats/ASN1_ENCODING.md`](./data-formats/ASN1_ENCODING.md) | [`data-formats/REFERENCES.md`](./data-formats/REFERENCES.md) |
-| Schema codegen | ITU-T X.680 (types) + X.690/X.691/X.696 encodings; industry asn1c / OSS / protoc / OpenAPI Generator / JSON Schema — pipeline mental model, not a toolchain replacement; cross-link [`data-formats/ASN1_ENCODING.md`](./data-formats/ASN1_ENCODING.md) | [`schema-codegen/REFERENCES.md`](./schema-codegen/REFERENCES.md) |
-| IoT + OT | OASIS MQTT; Modbus; OPC UA / IEC 62541; IEC 62443 | [`iot-ot/REFERENCES.md`](./iot-ot/REFERENCES.md) |
-| Crypto | FIPS 180-4/186-5/198-1; RFC 5869/7748/8032/8446; NIST SP 800-186 | [`crypto/REFERENCES.md`](./crypto/REFERENCES.md) |
-| Security | OWASP ASVS/Top 10; NIST SSDF SP 800-218; CWE | [`security/REFERENCES.md`](./security/REFERENCES.md) |
-| Secure SDLC | NIST SSDF; OWASP SAMM; ISO/IEC 27034 | [`secure-sdlc/REFERENCES.md`](./secure-sdlc/REFERENCES.md) |
-| AppSec assessment | PTES; OWASP WSTG; CVSS v3.1 | [`appsec-assessment/REFERENCES.md`](./appsec-assessment/REFERENCES.md) |
-| SE / Architecture | ISO/IEC/IEEE 42010; ISO 12207 | [`se-arch/REFERENCES.md`](./se-arch/REFERENCES.md) |
-| Data systems | RESP; Kafka protocol; OpenTelemetry; RFC 9111 | [`data-systems/REFERENCES.md`](./data-systems/REFERENCES.md) |
-| SDK / Libraries | SemVer 2.0; Cargo Book; OpenAPI; SPDX/REUSE; Keep a Changelog; RFC 9110/6750; JPMS/javadoc (light) | [`sdk-libraries/REFERENCES.md`](./sdk-libraries/REFERENCES.md) |
-| Assembly | AAPCS64; Apple ARM64 ABI; Arm ARM (A64/NEON); System V AMD64 ABI (mental); GCC/Clang extended asm | [`assembly/REFERENCES.md`](./assembly/REFERENCES.md) |
-| Compression | **RFC 1950** (zlib), **RFC 1951** (DEFLATE), **RFC 1952** (gzip); ISO 3309 CRC-32 | [`compression/REFERENCES.md`](./compression/REFERENCES.md) |
-| FFmpeg / media | **ISO/IEC 14496-12** (ISO BMFF); ITU-T H.264/H.265 NAL high-level; ISO/IEC 13818-1; ISO/IEC 14496-15; FFmpeg docs | [`ffmpeg/REFERENCES.md`](./ffmpeg/REFERENCES.md) |
-| Malware analysis (defensive) | NIST SP 800-61; PE/COFF; ELF; FIPS 180-4; ISO 32000 / MS-CFB triage; MITRE ATT&CK / Sigma (mapping) | [`malware-analysis/REFERENCES.md`](./malware-analysis/REFERENCES.md) |
+| Networking | RFC 791/8200 (IP), 768/9293 (UDP/TCP), 1035 DNS, 8446 TLS | [`networks/networking/REFERENCES.md`](./networks/networking/REFERENCES.md) |
+| Protocols | RFC 9110/9112/9113 HTTP, 6455 WS, 3261 SIP, 4253 SSH, 7252 CoAP; OASIS MQTT/AMQP | [`networks/protocols/REFERENCES.md`](./networks/protocols/REFERENCES.md) |
+| Wireless | ISO/IEC 14443, Bluetooth Core Spec, IEEE 802.11 | [`networks/wireless/REFERENCES.md`](./networks/wireless/REFERENCES.md) |
+| Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
+| Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
+| Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |
+| Compute | IEEE 754, Khronos Vulkan/OpenCL | [`systems/compute/REFERENCES.md`](./systems/compute/REFERENCES.md) |
+| RE & debug | DWARF, System V AMD64 ABI | [`systems/re-debug/REFERENCES.md`](./systems/re-debug/REFERENCES.md) |
+| Data formats | RFC 8259 JSON, 4180 CSV; X.680/X.690 ASN.1 BER/CER/DER; X.691 PER; X.693 XER; X.696 OER/COER; X.697 JER — see also [`data/data-formats/ASN1_ENCODING.md`](./data/data-formats/ASN1_ENCODING.md) | [`data/data-formats/REFERENCES.md`](./data/data-formats/REFERENCES.md) |
+| Schema codegen | ITU-T X.680 (types) + X.690/X.691/X.696 encodings; industry asn1c / OSS / protoc / OpenAPI Generator / JSON Schema — pipeline mental model, not a toolchain replacement; cross-link [`data/data-formats/ASN1_ENCODING.md`](./data/data-formats/ASN1_ENCODING.md) | [`data/schema-codegen/REFERENCES.md`](./data/schema-codegen/REFERENCES.md) |
+| IoT + OT | OASIS MQTT; Modbus; OPC UA / IEC 62541; IEC 62443 | [`iot/iot-ot/REFERENCES.md`](./iot/iot-ot/REFERENCES.md) |
+| Crypto | FIPS 180-4/186-5/198-1; RFC 5869/7748/8032/8446; NIST SP 800-186 | [`security/crypto/REFERENCES.md`](./security/crypto/REFERENCES.md) |
+| Security controls | OWASP ASVS/Top 10; NIST SSDF SP 800-218; CWE | [`security/controls/REFERENCES.md`](./security/controls/REFERENCES.md) |
+| Secure SDLC | NIST SSDF; OWASP SAMM; ISO/IEC 27034 | [`security/secure-sdlc/REFERENCES.md`](./security/secure-sdlc/REFERENCES.md) |
+| AppSec assessment | PTES; OWASP WSTG; CVSS v3.1 | [`security/appsec-assessment/REFERENCES.md`](./security/appsec-assessment/REFERENCES.md) |
+| SE / Architecture | ISO/IEC/IEEE 42010; ISO 12207 | [`engineering/se-arch/REFERENCES.md`](./engineering/se-arch/REFERENCES.md) |
+| Data systems | RESP; Kafka protocol; OpenTelemetry; RFC 9111 | [`data/data-systems/REFERENCES.md`](./data/data-systems/REFERENCES.md) |
+| SDK / Libraries | SemVer 2.0; Cargo Book; OpenAPI; SPDX/REUSE; Keep a Changelog; RFC 9110/6750; JPMS/javadoc (light) | [`engineering/sdk-libraries/REFERENCES.md`](./engineering/sdk-libraries/REFERENCES.md) |
+| Assembly | AAPCS64; Apple ARM64 ABI; Arm ARM (A64/NEON); System V AMD64 ABI (mental); GCC/Clang extended asm | [`systems/assembly/REFERENCES.md`](./systems/assembly/REFERENCES.md) |
+| Compression | **RFC 1950** (zlib), **RFC 1951** (DEFLATE), **RFC 1952** (gzip); ISO 3309 CRC-32 | [`data/compression/REFERENCES.md`](./data/compression/REFERENCES.md) |
+| FFmpeg / media | **ISO/IEC 14496-12** (ISO BMFF); ITU-T H.264/H.265 NAL high-level; ISO/IEC 13818-1; ISO/IEC 14496-15; FFmpeg docs | [`media/ffmpeg/REFERENCES.md`](./media/ffmpeg/REFERENCES.md) |
+| Malware analysis (defensive) | NIST SP 800-61; PE/COFF; ELF; FIPS 180-4; ISO 32000 / MS-CFB triage; MITRE ATT&CK / Sigma (mapping) | [`security/malware-analysis/REFERENCES.md`](./security/malware-analysis/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

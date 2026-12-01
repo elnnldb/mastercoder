@@ -1,0 +1,12 @@
+# Data
+
+Formats, codecs, messaging/cache systems, and schema→codegen (Rust).
+
+| Track | Focus | Start |
+|-------|-------|-------|
+| [`data-formats/`](./data-formats/) | Streams → JSON → protobuf → ASN.1 | [START_HERE](./data-formats/START_HERE.md) |
+| [`data-systems/`](./data-systems/) | Messaging → cache → vectors → HA | [START_HERE](./data-systems/START_HERE.md) |
+| [`compression/`](./compression/) | RLE → Huffman → LZ → zlib/gzip | [START_HERE](./compression/START_HERE.md) |
+| [`schema-codegen/`](./schema-codegen/) | Schemas → IR → Rust/Java emit | [START_HERE](./schema-codegen/START_HERE.md) |
+
+Hub: [`../README.md`](../README.md)

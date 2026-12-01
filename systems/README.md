@@ -1,0 +1,14 @@
+# Systems
+
+Low-level systems programming, binaries, compute, and debug/RE (mostly portable C11).
+
+| Track | Focus | Start |
+|-------|-------|-------|
+| [`embedded/`](./embedded/) | MMIO → IRQ → OTA via host-sim HAL | [START_HERE](./embedded/START_HERE.md) |
+| [`sysprog/`](./sysprog/) | fork → IPC → portable reactor | [START_HERE](./sysprog/START_HERE.md) |
+| [`assembly/`](./assembly/) | AArch64 + C harness → ABI delivery | [START_HERE](./assembly/START_HERE.md) |
+| [`binary/`](./binary/) | Bitwise → ELF/PE/Mach-O → parsers | [START_HERE](./binary/START_HERE.md) |
+| [`compute/`](./compute/) | Latency → caches → SIMD → GPU host sims | [START_HERE](./compute/START_HERE.md) |
+| [`re-debug/`](./re-debug/) | Debugger model → toy RE → safe scope | [START_HERE](./re-debug/START_HERE.md) |
+
+Hub: [`../README.md`](../README.md)

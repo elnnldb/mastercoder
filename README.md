@@ -2,97 +2,124 @@
 
 Multi-language **hardcore programmer** tracks — language mastery, algorithms, frameworks, production patterns, security, and delivery.
 
+Tracks are grouped by **topic folder** so related curricula sit together (languages, mobile, systems, networks, data, media, security, engineering, IoT). Each leaf folder is still a self-contained track with its own `START_HERE.md`.
+
 **Policy:** Language-specific tracks use that language. **Domain** tracks (architecture, security, networking, protocols, etc.) use **Rust, C, or C++** only — not Python.
+
+## Groups → tracks
+
+| Group | Tracks (new paths) |
+|-------|--------------------|
+| [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
+| [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
+| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`wireless`](./networks/wireless/) |
+| [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/) |
+| [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`crypto`](./security/crypto/), [`malware-analysis`](./security/malware-analysis/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/) |
+| [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
+
+### Track focus (at a glance)
 
 | Track | Path | Impl | Focus |
 |-------|------|------|--------|
-| JavaScript / TypeScript / React | [`js/`](./js/) | JS/TS | Language + React + production |
-| Rust | [`rust/`](./rust/) | Rust | Ownership → async → crates |
-| Data structures & algorithms | [`ds/`](./ds/) | Rust | Complexity → graphs → DP |
-| Dart | [`dart/`](./dart/) | Dart | Null safety → isolates → packages |
-| Flutter | [`flutter/`](./flutter/) | Dart | Widgets → architecture → plugins |
-| iOS (native platform) | [`ios/`](./ios/) | Swift | Lifecycle → nav → net → push → App Store |
-| Android (native platform) | [`android/`](./android/) | Kotlin | Lifecycle → Compose state → Play delivery |
-| C | [`c/`](./c/) | C | Pointers → UB → libraries |
-| C++ | [`cpp/`](./cpp/) | C++ | RAII → templates → STL |
-| Java | [`java/`](./java/) | Java | JVM → concurrency → delivery |
-| Kotlin | [`kotlin/`](./kotlin/) | Kotlin | Null safety → coroutines → Gradle |
-| Python | [`python/`](./python/) | Python | Data model → async → packaging |
-| Perl | [`perl/`](./perl/) | Perl | Context → regex → CPAN → taint |
-| Shell (Bash/POSIX) | [`shell/`](./shell/) | Bash | Quoting → pipelines → ops → safe find |
-| Zig | [`zig/`](./zig/) | Zig | Comptime → allocators → build |
-| Swift | [`swift/`](./swift/) | Swift | Optionals → concurrency → SPM |
-| Embedded | [`embedded/`](./embedded/) | C | MMIO → IRQ → OTA → host-sim HAL |
-| Wireless (NFC/BLE/Wi-Fi) | [`wireless/`](./wireless/) | C | RF → NFC/SE → BLE → 802.11 → coex |
-| Binary | [`binary/`](./binary/) | C | Bitwise → ELF/PE/Mach-O → parsers |
-| Unix system programming | [`sysprog/`](./sysprog/) | C | fork → IPC → portable reactor |
-| Applied cryptography | [`crypto/`](./crypto/) | Rust | Correct-use: KDF → AEAD → ECC (`ring`) → keys → KMS |
-| Data systems | [`data-systems/`](./data-systems/) | Rust | Messaging → cache → vectors → HA |
-| IoT + OT | [`iot-ot/`](./iot-ot/) | Rust | MQTT/edge → PLC/Modbus → safety → fleet |
-| Security (defensive) | [`security/`](./security/) | Rust | Threat model → SDL → auth → privacy → IR |
-| Secure SDLC (AppSec lifecycle) | [`secure-sdlc/`](./secure-sdlc/) | Rust | Requirements → gates → CI → attestation → vuln SLA |
-| AppSec assessment (authorized) | [`appsec-assessment/`](./appsec-assessment/) | Rust | RoE → PTES phases → OWASP map → report → retest |
-| Data formats | [`data-formats/`](./data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 |
-| Schema codegen | [`schema-codegen/`](./schema-codegen/) | Rust | ASN.1/schemas → IR → Rust/Java emit |
-| Networking | [`networking/`](./networking/) | C | Packets → routing → PCAP → defensive |
-| RE & debug | [`re-debug/`](./re-debug/) | C | Debugger model → toy RE → safe scope |
-| SE / Architecture | [`se-arch/`](./se-arch/) | Rust | ADRs → hexagonal/DDD → SRE → platforms |
-| Compute (mem/IO/CPU/GPU) | [`compute/`](./compute/) | C | Latency → caches → SIMD → GPU host sims |
-| Protocols (app-layer) | [`protocols/`](./protocols/) | C | HTTP/WS/MQTT/SIP/SSH → golden frames |
-| SDK / Libraries | [`sdk-libraries/`](./sdk-libraries/) | Rust | API surface → SemVer → HTTP SDK → FFI → publish |
-| Assembly (AArch64) | [`assembly/`](./assembly/) | C + `.S` | Registers → AAPCS64 → NEON → ABI delivery (darwin arm64) |
-| Compression | [`compression/`](./compression/) | Rust | RLE → Huffman → LZ → DEFLATE/zlib/gzip (RFC 1950–1952) |
-| FFmpeg / media pipeline | [`ffmpeg/`](./ffmpeg/) | C | Containers → NAL/BMFF → PTS/DTS → filters → parser caps (no ffmpeg binary required) |
-| Malware analysis (defensive) | [`malware-analysis/`](./malware-analysis/) | Rust | Safe handling → magic/PE/ELF triage → YARA-like → IR handoff (no malware) |
+| JavaScript / TypeScript / React | [`languages/js/`](./languages/js/) | JS/TS | Language + React + production |
+| Rust | [`languages/rust/`](./languages/rust/) | Rust | Ownership → async → crates |
+| Data structures & algorithms | [`languages/ds/`](./languages/ds/) | Rust | Complexity → graphs → DP |
+| Dart | [`languages/dart/`](./languages/dart/) | Dart | Null safety → isolates → packages |
+| Flutter | [`mobile/flutter/`](./mobile/flutter/) | Dart | Widgets → architecture → plugins |
+| iOS (native platform) | [`mobile/ios/`](./mobile/ios/) | Swift | Lifecycle → nav → net → push → App Store |
+| Android (native platform) | [`mobile/android/`](./mobile/android/) | Kotlin | Lifecycle → Compose state → Play delivery |
+| C | [`languages/c/`](./languages/c/) | C | Pointers → UB → libraries |
+| C++ | [`languages/cpp/`](./languages/cpp/) | C++ | RAII → templates → STL |
+| Java | [`languages/java/`](./languages/java/) | Java | JVM → concurrency → delivery |
+| Kotlin | [`languages/kotlin/`](./languages/kotlin/) | Kotlin | Null safety → coroutines → Gradle |
+| Python | [`languages/python/`](./languages/python/) | Python | Data model → async → packaging |
+| Perl | [`languages/perl/`](./languages/perl/) | Perl | Context → regex → CPAN → taint |
+| Shell (Bash/POSIX) | [`languages/shell/`](./languages/shell/) | Bash | Quoting → pipelines → ops → safe find |
+| Zig | [`languages/zig/`](./languages/zig/) | Zig | Comptime → allocators → build |
+| Swift | [`languages/swift/`](./languages/swift/) | Swift | Optionals → concurrency → SPM |
+| Embedded | [`systems/embedded/`](./systems/embedded/) | C | MMIO → IRQ → OTA → host-sim HAL |
+| Wireless (NFC/BLE/Wi-Fi) | [`networks/wireless/`](./networks/wireless/) | C | RF → NFC/SE → BLE → 802.11 → coex |
+| Binary | [`systems/binary/`](./systems/binary/) | C | Bitwise → ELF/PE/Mach-O → parsers |
+| Unix system programming | [`systems/sysprog/`](./systems/sysprog/) | C | fork → IPC → portable reactor |
+| Applied cryptography | [`security/crypto/`](./security/crypto/) | Rust | Correct-use: KDF → AEAD → ECC (`ring`) → keys → KMS |
+| Data systems | [`data/data-systems/`](./data/data-systems/) | Rust | Messaging → cache → vectors → HA |
+| IoT + OT | [`iot/iot-ot/`](./iot/iot-ot/) | Rust | MQTT/edge → PLC/Modbus → safety → fleet |
+| Security (defensive controls) | [`security/controls/`](./security/controls/) | Rust | Threat model → SDL → auth → privacy → IR |
+| Secure SDLC (AppSec lifecycle) | [`security/secure-sdlc/`](./security/secure-sdlc/) | Rust | Requirements → gates → CI → attestation → vuln SLA |
+| AppSec assessment (authorized) | [`security/appsec-assessment/`](./security/appsec-assessment/) | Rust | RoE → PTES phases → OWASP map → report → retest |
+| Data formats | [`data/data-formats/`](./data/data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 |
+| Schema codegen | [`data/schema-codegen/`](./data/schema-codegen/) | Rust | ASN.1/schemas → IR → Rust/Java emit |
+| Networking | [`networks/networking/`](./networks/networking/) | C | Packets → routing → PCAP → defensive |
+| RE & debug | [`systems/re-debug/`](./systems/re-debug/) | C | Debugger model → toy RE → safe scope |
+| SE / Architecture | [`engineering/se-arch/`](./engineering/se-arch/) | Rust | ADRs → hexagonal/DDD → SRE → platforms |
+| Compute (mem/IO/CPU/GPU) | [`systems/compute/`](./systems/compute/) | C | Latency → caches → SIMD → GPU host sims |
+| Protocols (app-layer) | [`networks/protocols/`](./networks/protocols/) | C | HTTP/WS/MQTT/SIP/SSH → golden frames |
+| SDK / Libraries | [`engineering/sdk-libraries/`](./engineering/sdk-libraries/) | Rust | API surface → SemVer → HTTP SDK → FFI → publish |
+| Assembly (AArch64) | [`systems/assembly/`](./systems/assembly/) | C + `.S` | Registers → AAPCS64 → NEON → ABI delivery (darwin arm64) |
+| Compression | [`data/compression/`](./data/compression/) | Rust | RLE → Huffman → LZ → DEFLATE/zlib/gzip (RFC 1950–1952) |
+| FFmpeg / media pipeline | [`media/ffmpeg/`](./media/ffmpeg/) | C | Containers → NAL/BMFF → PTS/DTS → filters → parser caps |
+| Malware analysis (defensive) | [`security/malware-analysis/`](./security/malware-analysis/) | Rust | Safe handling → magic/PE/ELF triage → YARA-like → IR handoff |
 
 ## Quick start
 
 ```bash
 # Language tracks
-cd js && npm test
-cd rust && cargo test --workspace
-cd ds && cargo test --workspace
-cd c && make test
-cd cpp && make test
-cd java && ./scripts/run-lab.sh 00-01
-cd kotlin && ./scripts/run-lab.sh 00-01
-cd python && python3 -m pytest
-cd perl && make test
-cd shell && make test    # Bash 4+ (brew install bash on macOS)
-cd zig && zig test 00-basics-comptime/lab_00_01_*.zig
-cd swift && swift test
-cd dart && dart test
-cd flutter && flutter test
-cd ios && make test          # SPM; no device
-cd android && make test      # kotlinc; no emulator
+cd languages/js && npm test
+cd languages/rust && cargo test --workspace
+cd languages/ds && cargo test --workspace
+cd languages/c && make test
+cd languages/cpp && make test
+cd languages/java && ./scripts/run-lab.sh 00-01
+cd languages/kotlin && ./scripts/run-lab.sh 00-01
+cd languages/python && python3 -m pytest
+cd languages/perl && make test
+cd languages/shell && make test    # Bash 4+ (brew install bash on macOS)
+cd languages/zig && zig test 00-basics-comptime/lab_00_01_*.zig
+cd languages/swift && swift test
+cd languages/dart && dart test
 
-# Domain tracks (Rust / C)
-cd embedded && make test
-cd wireless && make test
-cd binary && make test
-cd sysprog && make test
-cd crypto && cargo test --workspace --lib
-cd data-systems && cargo test --workspace --lib
-cd iot-ot && cargo test --workspace --lib
-cd networking && make test
-cd re-debug && make test
-cd se-arch && cargo test --workspace --lib
-cd compute && make test
-cd protocols && make test
-cd security && cargo test --workspace --lib
-cd secure-sdlc && cargo test --workspace --lib
-cd appsec-assessment && cargo test --workspace --lib
-cd data-formats && cargo test --workspace --lib
-cd schema-codegen && cargo test --workspace --lib
-cd sdk-libraries && cargo test --workspace --lib
-cd assembly && make test                 # darwin arm64; C harness + .S
-cd compression && cargo test --workspace --lib
-cd ffmpeg && make test
-cd malware-analysis && cargo test --workspace --lib
+# Mobile
+cd mobile/flutter && flutter test
+cd mobile/ios && make test          # SPM; no device
+cd mobile/android && make test      # kotlinc; no emulator
+
+# Domain tracks (Rust / C) — new topic paths
+cd systems/embedded && make test
+cd networks/wireless && make test
+cd systems/binary && make test
+cd systems/sysprog && make test
+cd security/crypto && cargo test --workspace --lib
+cd data/data-systems && cargo test --workspace --lib
+cd iot/iot-ot && cargo test --workspace --lib
+cd networks/networking && make test
+cd systems/re-debug && make test
+cd engineering/se-arch && cargo test --workspace --lib
+cd systems/compute && make test
+cd networks/protocols && make test
+cd security/controls && cargo test --workspace --lib
+cd security/secure-sdlc && cargo test --workspace --lib
+cd security/appsec-assessment && cargo test --workspace --lib
+cd data/data-formats && cargo test --workspace --lib
+cd data/schema-codegen && cargo test --workspace --lib
+cd engineering/sdk-libraries && cargo test --workspace --lib
+cd systems/assembly && make test                 # darwin arm64; C harness + .S
+cd data/compression && cargo test --workspace --lib
+cd media/ffmpeg && make test
+cd security/malware-analysis && cargo test --workspace --lib
 ```
 
-Each folder is self-contained — see its `START_HERE.md`.
+Each track folder is self-contained — see its `START_HERE.md`.
 
-Standards & RFCs (all tracks — IETF / ISO / NIST / OASIS / language specs): [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track also has `REFERENCES.md`; every `LESSON.md` cites a PRIMARY standard.
+## Hub docs
 
-Gap review: [`GAPS_REVIEW.md`](./GAPS_REVIEW.md). Track audit: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md).
+| Doc | Purpose |
+|-----|---------|
+| [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) | Standards & RFCs across all tracks |
+| [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) | Per-track status audit |
+| [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) | Production coverage & gaps by topic group |
+| [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) | Hard-way / production gap history |
+
+Standards & RFCs: every track has `REFERENCES.md`; every `LESSON.md` cites a PRIMARY standard.
