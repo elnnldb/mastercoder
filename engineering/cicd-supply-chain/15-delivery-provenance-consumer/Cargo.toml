@@ -1,0 +1,9 @@
+[package]
+name = "m15_delivery_provenance_consumer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

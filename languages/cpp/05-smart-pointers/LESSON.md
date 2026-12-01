@@ -10,6 +10,16 @@ shared_ptr  → refcounted; cycles leak
 weak_ptr    → break cycles; lock() upgrades if alive
 ```
 
+
+## Diagram
+
+```text
+unique_ptr<T> ── exclusive owner ──▶ delete
+shared_ptr<T> ── refcount ──▶ delete at 0
+weak_ptr<T>   ── observe without owning
+  prefer unique_ptr; shared only for shared ownership
+```
+
 ## Labs
 
 - `05-01` — unique_ptr + custom deleter

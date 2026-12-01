@@ -6,6 +6,18 @@
 
 Inject synthetic fixtures; detectors fire; then IR. No real attacks.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `11-01` — Synthetic attack fixture injector (`lab_11_01_fixture_injector`)

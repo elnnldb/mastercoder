@@ -1,10 +1,25 @@
 # 09 — Deleted-file carving sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 **AUTHORIZED FORENSICS / DEFENSE ONLY — synthetic fixtures; no live unauthorized acquisition; no malware samples; no exploit PoCs.**
 
 ## Mental model
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
+
+## Diagram
+
+```text
+  acquire image
+       │
+       ▼
+  verify hash
+       │
+       ▼
+  parse / carve / timeline
+```
 
 ## Labs
 

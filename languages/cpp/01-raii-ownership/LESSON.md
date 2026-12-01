@@ -16,6 +16,16 @@ Scope exit (return / throw / fallthrough) always runs dtors for fully constructe
 3. **ScopeGuard** patterns encode “do this on the way out” without `goto cleanup`.
 4. Naked `new`/`fopen` without an owner is a bug waiting for an early return.
 
+
+## Diagram
+
+```text
+{  Resource r;  // acquire in ctor
+   use(r);
+}  // release in dtor — even on exception
+  ownership = who destroys · RAII = scope owns lifetime
+```
+
 ## Labs
 
 - `01-01` — ScopeGuard RAII

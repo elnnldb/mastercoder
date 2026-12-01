@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+@given(strategies) ──▶ many examples
+  shrink failing input → minimal repro
+  properties over examples
+```
+
 ## Labs
 
 - `lab_17_01_property_helpers` — Pure-Python property helpers (strategies + forall)

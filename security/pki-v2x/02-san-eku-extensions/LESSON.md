@@ -6,6 +6,21 @@
 
 SAN DNS/URI names and EKU OID gates for serverAuth / clientAuth.
 
+## Diagram
+
+```text
+  Root CA (trust anchor)
+       │ signs
+       ▼
+  Intermediate CA
+       │ signs
+       ▼
+  End-entity cert (SAN / EKU)
+       │
+       ▼
+  Verifier: path build + revoke check + purpose
+```
+
 ## Labs
 
 - `02-01` — SAN DNS/URI (`lab_02_01_san_dns_uri`)

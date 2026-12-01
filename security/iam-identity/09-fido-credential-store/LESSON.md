@@ -6,6 +6,19 @@
 
 Store credential_id → public_key_handle; advance sign_count only when strictly greater — replay fails closed.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `09-01` — Credential id → pubkey map (`lab_09_01_credential_map`)

@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `15-01` — AAR structure (`lab_15_01_aar_struct`)

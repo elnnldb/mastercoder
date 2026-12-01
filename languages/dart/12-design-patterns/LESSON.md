@@ -62,6 +62,17 @@ compose call site — order bugs are silent.
 2. Why does middleware compose outside-in or inside-out matter?
 3. When is Command better than a plain function call?
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `12-01` — Factory + adapter

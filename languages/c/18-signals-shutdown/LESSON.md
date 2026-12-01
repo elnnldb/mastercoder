@@ -5,6 +5,16 @@ Linux) so the main loop wakes with `poll`/`select` instead of racing on a flag
 alone. Thread pools need a drain protocol: stop accepting work, finish in-flight
 jobs, then join.
 
+
+## Diagram
+
+```text
+signal (SIGINT/TERM) ──▶ handler (async-signal-safe)
+                              │
+                         set flag / write pipe
+main loop ──▶ see flag ──▶ drain ──▶ cleanup ──▶ exit
+```
+
 ## Labs
 
 - `18-01` — SIGTERM/SIGINT via self-pipe (+ flag)

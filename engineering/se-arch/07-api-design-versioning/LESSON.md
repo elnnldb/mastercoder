@@ -12,6 +12,18 @@ Architecture is reversible decisions + feedback loops, not framework fashion.
 2. Boundaries beat cleverness; measure coupling.
 3. Production feedback (SLOs, incidents) closes the loop.
 
+## Diagram
+
+```text
+  MAJOR.MINOR.PATCH
+       │
+       ├── MAJOR: breaking
+       ├── MINOR: additive compat
+       └── PATCH: fix compat
+
+  public surface ⊆ semver contract
+```
+
 ## Labs
 
 - `07-01 Semver compat`

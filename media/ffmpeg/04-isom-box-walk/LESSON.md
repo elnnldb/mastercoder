@@ -2,6 +2,18 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  [ftyp][moov][mdat]...
+     │     │
+     │     ├── [trak][trak]...
+     │     └── [mvhd]
+     └── brand / compatible brands
+
+  box = | size | type | payload... |
+```
+
 ## Labs
 
 - `04-01` — ISO BMFF box header

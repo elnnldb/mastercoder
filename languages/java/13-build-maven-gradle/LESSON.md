@@ -49,6 +49,16 @@ Build tools own the classpath. Understand compile/runtime/test scopes. Lock vers
 2. compile vs runtime vs test scope?
 3. What does a BOM solve?
 
+
+## Diagram
+
+```text
+build.gradle / pom.xml
+       │
+  resolve deps ──▶ compile ──▶ test ──▶ package
+  plugins · multi-module · publish
+```
+
 ## Labs
 
 - `13-01` — Classpath mental model

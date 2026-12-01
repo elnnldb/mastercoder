@@ -6,6 +6,14 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  message ──► H ──► digest
+                 │
+                 └── integrity / fingerprint (not encryption)
+```
+
 ## Labs
 
 - `17-01` — Export package hash manifest (`lab_17_01_hash_manifest`)

@@ -15,6 +15,7 @@
 | 13 Security / Keystore | [Android Keystore](https://developer.android.com/privacy-and-security/keystore); Security best practices | Hardware-backed keys when available |
 | 14 ANR / crash | StrictMode / vitals docs | Play vitals thresholds |
 | 15 Play delivery | [Google Play policies](https://play.google.com/about/developer-content-policy/); Play Console delivery docs | Staged rollouts |
+| 16 Crash symbolicate | R8/ProGuard mapping docs (industry) | Mapping parse + retrace façade |
 | Accessibility | [Android accessibility](https://developer.android.com/guide/topics/ui/accessibility); WCAG cross-ref | |
 | Language floor | Sibling [`kotlin/REFERENCES.md`](../../languages/kotlin/REFERENCES.md) | |
 

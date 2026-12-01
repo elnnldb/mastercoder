@@ -18,6 +18,16 @@ histogram → record(value) → buckets / count / sum
 - Histograms store observations; buckets are for latency percentiles later.
 - Keep façades sync and testable — no network in unit tests.
 
+
+## Diagram
+
+```text
+span.start ──▶ work ──▶ span.end
+       │                    │
+    attributes           status/events
+  counter.inc · histogram.record · gauge.set
+```
+
 ## Labs
 
 - `19-01` — Span façade (enter / attribute / end)

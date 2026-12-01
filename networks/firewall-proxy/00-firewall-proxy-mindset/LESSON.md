@@ -6,6 +6,13 @@
 
 perimeter vs host vs app; fail-closed.
 
+## Diagram
+
+```text
+  untrusted net ──► perimeter filter ──► host filter ──► app allowlist
+                         │ fail-closed default deny
+```
+
 ## Labs
 
 - `00-01` — Perimeter vs host vs app firewall roles (`lab_00_01_perimeter_vs_host`)

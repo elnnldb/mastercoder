@@ -2,9 +2,37 @@
 
 **DEFENSIVE / VALIDATE / FAIL-CLOSED ONLY — no private-key extraction, CA compromise, cert forgery, or V2X misbehavior attacks.**
 
+SCMS separates enrollment, authorization, and privacy so vehicles get short-lived credentials without a single CA minting everything. Collapsing RA/CA/PCA/LA into one role breaks unlinkability and audit boundaries—the failure mode real deployments design against.
+
 ## Mental model
 
 SCMS role map: RA / CA / PCA / LA as catalog.
+
+## Diagram
+
+```text
+  Vehicle / EE
+       │
+       │ enrollment request
+       ▼
+  ┌─────────┐     approve / forward      ┌─────────┐
+  │   RA    │───────────────────────────►│   CA    │  (enrollment CA)
+  └─────────┘                            └────┬────┘
+                                              │ enrollment cert
+                                              ▼
+                                         ┌─────────┐
+                                         │   PCA   │  issues pseudonym
+                                         └────┬────┘  cert batches
+                                              │
+                                              ▼
+                                           Vehicle
+                                              │
+                                    misbehavior report
+                                              ▼
+                                         ┌─────────┐
+                                         │   LA    │  linkage / revoke
+                                         └─────────┘
+```
 
 ## Labs
 

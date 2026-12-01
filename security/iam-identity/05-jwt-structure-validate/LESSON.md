@@ -6,6 +6,21 @@
 
 JWTs are header.payload.signature; validate shape and alg allowlist before trusting claims. Optional HMAC sketch uses a test secret only.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `05-01` — Parts + alg allowlist (`lab_05_01_parts_alg_allowlist`)

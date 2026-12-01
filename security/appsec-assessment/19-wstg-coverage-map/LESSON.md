@@ -11,6 +11,18 @@ This track is **authorized assessment methodology for defenders** — never an e
 
 Map high-level OWASP WSTG categories to catalog entries and earlier modules. Compute coverage % and list intentional gaps (areas not yet covered by this track's catalogs).
 
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
+
 ## Labs
 
 - `lab_19_01_wstg_category_map` — WSTG categories → catalog/module coverage

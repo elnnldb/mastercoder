@@ -47,6 +47,17 @@ Every parser needs **limits** — format rejection and cardinality caps stop amp
 2. Is logging a password hash OK? Why or why not?
 3. Why redact by key name rather than by “looks secret” value heuristics alone?
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `17-01` — Untrusted parse

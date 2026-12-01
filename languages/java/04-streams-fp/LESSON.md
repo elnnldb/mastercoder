@@ -49,6 +49,15 @@ Streams are lazy until a terminal op. Prefer clear collectors over mutable accum
 2. Why is Optional not for fields?
 3. When is parallelStream justified?
 
+
+## Diagram
+
+```text
+source.stream()
+  .filter · map · flatMap · reduce/collect
+  lazy until terminal · parallel caution
+```
+
 ## Labs
 
 - `04-01` — Stream pipeline

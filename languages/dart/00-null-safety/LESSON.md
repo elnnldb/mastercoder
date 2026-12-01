@@ -67,6 +67,15 @@ Answer aloud (no peeking):
 3. What does a record type `(int, String)` buy you over a `List`?
 4. Why is `!` a cast, not a proof?
 
+
+## Diagram
+
+```text
+T? maybe ──▶ null check / ! / ?? ──▶ T
+  sound null safety: nullable vs non-nullable
+  promote after is-check · late for deferred init
+```
+
 ## Labs
 
 - `00-01` — Sound null safety & promotion

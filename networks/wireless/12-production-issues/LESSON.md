@@ -2,6 +2,18 @@
 
 Retries and bounded queue drops under radio load.
 
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
+
 ## Labs
 
 - `12-01` — Scan retry

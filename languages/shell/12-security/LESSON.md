@@ -48,6 +48,17 @@ Never build shell strings from input. Null-delimited pipelines for filenames.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `12-01` — Injection\n- `12-02` — find/xargs

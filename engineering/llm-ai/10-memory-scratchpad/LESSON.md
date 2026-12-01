@@ -7,6 +7,18 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Memory scratchpad.
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Labs
 
 - `10-01` — Short-term turns (`lab_10_01_short_term_turns`)

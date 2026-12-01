@@ -6,6 +6,17 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `Lab1201BoundedParse` — Bounded untrusted parse

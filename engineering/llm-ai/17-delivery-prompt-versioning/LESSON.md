@@ -7,6 +7,18 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Prompt versioning & canary.
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Labs
 
 - `17-01` — Prompt id + semver (`lab_17_01_prompt_semver`)

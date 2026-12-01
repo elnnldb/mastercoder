@@ -48,6 +48,15 @@ Perl's fundamental foot-gun is **context**. The same expression returns differen
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+$_ @ARGV %ENV
+  scalars $  arrays @  hashes %
+  context: scalar vs list changes operators
+```
+
 ## Labs
 
 - `00-01` — Scalars & context\n- `00-02` — Lists & wantarray

@@ -48,6 +48,17 @@ Shell is testable. Deterministic clocks and temp fixtures are required.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `10-01` — TDD\n- `10-02` — Fixtures

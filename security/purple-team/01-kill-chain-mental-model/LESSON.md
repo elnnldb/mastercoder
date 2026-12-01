@@ -6,6 +6,14 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  Recon → Weaponize → Deliver → Exploit → Install → C2 → Actions
+
+  (teaching sketch — map each stage to ATT&CK + detection opportunity)
+```
+
 ## Labs
 
 - `01-01` — Kill-chain phase order (`lab_01_01_phase_order`)

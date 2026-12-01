@@ -12,6 +12,15 @@ Warps are lockstep; divergence serializes lanes. Grids cover N with blocks.
 2. Batch, coalesce, and keep critical sections short.
 3. Budgets and benches gate delivery (host sims — no CUDA required).
 
+## Diagram
+
+```text
+  L1 → L2 → L3 → DRAM → disk / net
+   │     (latency grows ~10× each hop)
+
+  VA ──► page tables / TLB ──► PA
+```
+
 ## Labs
 
 - `09-01 Warp sim`

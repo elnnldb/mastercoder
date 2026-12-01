@@ -43,6 +43,14 @@ Ship three mental compile graphs, not one.
 3. Why is the renderer bundle 4MB? (who imported what)
 4. Why do stack traces say `index-abc123.js:1`? (missing source maps)
 
+
+## Diagram
+
+```text
+source ──▶ parse/typecheck ──▶ transform ──▶ emit
+  bundler/compiler · sourcemaps · tree-shake
+```
+
 ## Labs
 
 Model target negotiation, tree-shake reachability, dual `exports`, and an **Electron three-graph audit** (16-04): main / preload / renderer API allowlists + bridge uniqueness.

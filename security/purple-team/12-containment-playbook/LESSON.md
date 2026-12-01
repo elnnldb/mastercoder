@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `12-01` — Isolate / disable / revoke steps as data (`lab_12_01_isolate_disable_revoke`)

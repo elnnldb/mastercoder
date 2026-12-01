@@ -48,6 +48,14 @@ Relocatable prefix. Version pin. Checksum verify before activate.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+source ──▶ package ──▶ install/deploy
+              version · deps · entrypoints
+```
+
 ## Labs
 
 - `13-01` — Install layout\n- `13-02` — Version & checksum

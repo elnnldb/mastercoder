@@ -7,6 +7,18 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Tool-calling contract.
 
+## Diagram
+
+```text
+  caller                    callee
+    │  args in regs / stack   │
+    │────────────────────────►│
+    │  save FP/LR, locals     │
+    │  compute                │
+    │◄────────────────────────│
+    │  return value in reg    │
+```
+
 ## Labs
 
 - `05-01` — Function name/args schema (`lab_05_01_fn_args_schema`)

@@ -6,6 +6,18 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 Upstream cluster load balancing.
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Labs
 
 - `03-01` — Round-robin (`lab_03_01_round_robin`)

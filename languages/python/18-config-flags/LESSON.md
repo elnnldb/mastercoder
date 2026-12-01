@@ -6,6 +6,16 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+env/file/flags ──▶ schema validate ──▶ typed Config
+                              │
+                         feature flags
+                         on/off · rollout %
+```
+
 ## Labs
 
 - `lab_18_01_typed_env_schema` — Typed env schema, fail-fast on boot

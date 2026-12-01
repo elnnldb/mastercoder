@@ -10,6 +10,18 @@ EventChannel cancel
 FFI free tracking
 ```
 
+## Diagram
+
+```text
+  MAJOR.MINOR.PATCH
+       │
+       ├── MAJOR: breaking
+       ├── MINOR: additive compat
+       └── PATCH: fix compat
+
+  public surface ⊆ semver contract
+```
+
 ## Do This
 
 Study 13-01…13-03. sum invoke; cancel flag; safestrlen after free throws.

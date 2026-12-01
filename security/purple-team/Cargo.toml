@@ -16,7 +16,8 @@ members = [
     "12-containment-playbook",
     "13-tabletop-exercise-runner",
     "14-metrics-mttDetect-mttContain",
-    "15-delivery-after-action-report"
+    "15-delivery-after-action-report",
+    "16-detection-promote-fp-loop",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

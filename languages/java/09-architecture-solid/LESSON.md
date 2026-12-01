@@ -49,6 +49,18 @@ SOLID is about change control. SRP: one reason to change. DIP: depend on ports (
 2. Give an OCP example with Strategy.
 3. How does ISP reduce mock pain?
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `09-01` — DIP ports

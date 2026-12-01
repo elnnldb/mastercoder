@@ -2,9 +2,36 @@
 
 **AUTHORIZED FORENSICS / DEFENSE ONLY — synthetic fixtures; no live unauthorized acquisition; no malware samples; no exploit PoCs.**
 
+Custody logs prove who held evidence, when, and why—courts and IR playbooks treat gaps as integrity failures. An append-only transfer gate blocks silent reassignment; without it, “someone had the disk” becomes an admissibility and trust collapse.
+
 ## Mental model
 
-Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
+Append-only custody log with gated transfers between custodians.
+
+## Diagram
+
+```text
+  SEIZE / CREATE
+       │
+       ▼
+  ┌─────────────────┐
+  │ custody record  │  hash, actor, ts, reason
+  │ (append-only)   │
+  └────────┬────────┘
+           │
+           ▼
+  TRANSFER request (from → to)
+           │
+           ├── gate fail ──► REJECT (log stays put)
+           │
+           └── gate ok ──► APPEND transfer entry
+                              │
+                              ▼
+                         new custodian
+                              │
+                              ▼
+                         RELEASE / ARCHIVE
+```
 
 ## Labs
 

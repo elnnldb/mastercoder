@@ -14,6 +14,15 @@ Deterministic signing (no external nonce) → fewer footguns than ECDSA.
 3. Public key is 32 bytes; signature is 64 bytes.
 4. Persist private material as PKCS#8; never log seeds.
 
+## Diagram
+
+```text
+  Ed25519 keygen + public-key export
+       │
+       ▼
+  sign / verify + tamper reject
+```
+
 ## Labs
 
 - `17-01` — Ed25519 keygen + public-key export

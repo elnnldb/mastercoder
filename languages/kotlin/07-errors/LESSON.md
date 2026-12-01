@@ -49,6 +49,15 @@ Prefer `Result` / sealed types for expected failure in libraries; throw for true
 2. Why rethrow CancellationException?
 3. What is a boundary mapping?
 
+
+## Diagram
+
+```text
+Result<T> / sealed failure
+  runCatching · fold · getOrElse
+  exceptions for unexpected; Result for expected
+```
+
 ## Labs
 
 - `07-01` — runCatching boundary

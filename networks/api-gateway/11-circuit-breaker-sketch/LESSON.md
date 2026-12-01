@@ -1,10 +1,25 @@
 # 11 — Circuit breaker sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are industry references only.
 
 ## Mental model
 
 Circuit breaker sketch.
+
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
 
 ## Labs
 

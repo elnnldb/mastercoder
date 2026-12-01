@@ -48,6 +48,18 @@ Ports enable fakes. Strategy maps extend behavior without editing core switches.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `08-01` — DIP ports\n- `08-02` — OCP strategies

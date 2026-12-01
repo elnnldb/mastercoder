@@ -1,0 +1,10 @@
+[package]
+name = "acl-compiler"
+version = "0.1.0"
+edition = "2021"
+description = "Ordered ACL compile/eval with default deny (authorized lab)"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

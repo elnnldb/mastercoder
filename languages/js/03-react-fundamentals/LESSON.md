@@ -40,6 +40,14 @@ Always clean up subscriptions and abort in-flight work.
 
 One source of truth. Prefer controlled for complex forms; uncontrolled + refs for simple “read on submit.”
 
+
+## Diagram
+
+```text
+props/state ──▶ render ──▶ VDOM reconcile ──▶ DOM
+  components · hooks order · one-way data
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

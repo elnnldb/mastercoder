@@ -12,6 +12,18 @@ C calls into .S under AAPCS64; registers and stack are the ABI contract.
 2. AT&T puts destination last; Intel puts destination first.
 3. Roles (arg/return/callee-saved) beat mnemonic trivia.
 
+## Diagram
+
+```text
+  source / IR
+       │
+       ▼
+  isa instructions
+       │
+       ▼
+  CPU pipeline / regs
+```
+
 ## Labs
 
 - `00-01` — Register roles

@@ -65,3 +65,7 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 15 — delivery: secret zeroize
 - [ ] 15-01 Zeroize-on-drop pattern
 - [ ] 15-02 CI secret-scan gate sketch
+
+## 16 — dual-reader brownout
+- [ ] 16-01 Dual-write active keys
+- [ ] 16-02 Stale reader / revoke

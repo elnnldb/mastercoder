@@ -1,11 +1,23 @@
 # 15 — XP testing & load sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
 
 ## Mental model
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
+
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
 
 ## Labs
 

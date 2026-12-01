@@ -6,6 +6,18 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 Receipt status matrix; final vs intermediate.
 
+## Diagram
+
+```text
+  bitstream / boxes
+       │
+       ▼
+  parse headers
+       │
+       ▼
+  access units / frames
+```
+
 ## Labs
 
 - `15-01` — Receipt status matrix (`lab_15_01_receipt_status_matrix`)

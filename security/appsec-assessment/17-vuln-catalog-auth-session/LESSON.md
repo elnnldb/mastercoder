@@ -11,6 +11,21 @@ This track is **authorized assessment methodology for defenders** — never an e
 
 Focus: authentication failures, session hygiene *checks*, credential-stuffing *awareness* (rate limits / detection presence — not how to stuff), MFA bypass *classes* as checklist items, and password-storage failures (link conceptually to crypto tracks).
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `lab_17_01_authn_mfa_password` — Authn failures, MFA bypass classes, password storage

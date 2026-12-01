@@ -48,6 +48,15 @@ Reap children. Decode $? >> 8. Never shell-interpolate; use list-form open/pipe.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+fork ──▶ child / parent
+  pipe · waitpid · IPC
+  threads.pm (limited) · prefer processes
+```
+
 ## Labs
 
 - `07-01` — Fork & wait\n- `07-02` — Safe IPC

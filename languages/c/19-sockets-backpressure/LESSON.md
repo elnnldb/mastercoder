@@ -5,6 +5,16 @@ time (`SO_RCVTIMEO` / `select`). Under load, an unbounded accept→work path OOM
 a **bounded work queue** applies backpressure (block or refuse) before the
 kernel backlog is the only limit.
 
+
+## Diagram
+
+```text
+client ──▶ socket ──▶ kernel buffers ──▶ server
+                 │
+            full buffer → block / EAGAIN
+  apply backpressure: stop read · slow producer
+```
+
 ## Labs
 
 - `19-01` — TCP echo with read timeout

@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — secure coding, detection, hardening.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `lab_08_01_acl_evaluate` — ACL allow/deny evaluate

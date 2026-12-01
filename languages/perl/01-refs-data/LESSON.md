@@ -48,6 +48,15 @@ Nested data is all references. Shallow copies share children; production caches 
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+\$s \@a \%h ──▶ $ref
+  $$ref  @$ref  %$ref  or $ref->[...]
+  nested structures via references
+```
+
 ## Labs
 
 - `01-01` — References & anon\n- `01-02` — Deep copy

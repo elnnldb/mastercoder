@@ -6,6 +6,18 @@
 
 HTTP method/path allowlist.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `06-01` — HTTP method allowlist (`lab_06_01_http_method_allow`)

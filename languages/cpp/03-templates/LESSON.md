@@ -10,6 +10,15 @@ concept C             → constrain early with readable errors
 specialization        → replace the primary for a specific T
 ```
 
+
+## Diagram
+
+```text
+template<typename T> ──▶ instantiate per T
+  overload resolution · SFINAE/concepts · constexpr
+  header-visible definitions (usually)
+```
+
 ## Labs
 
 - `03-01` — Function & class templates

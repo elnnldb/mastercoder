@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-webrtc-mindset",
+    "01-sdp-offer-answer-sketch",
+    "02-ice-candidate-gather-sketch",
+    "03-ice-connectivity-check-sketch",
+    "04-dtls-srtp-policy-sketch",
+    "05-rtp-header-parse-sketch",
+    "06-rtcp-rr-sketch",
+    "07-jitter-buffer-sketch",
+    "08-nack-rtx-sketch",
+    "09-simulcast-rid-sketch",
+    "10-sfu-forward-sketch",
+    "11-datachannel-sctp-sketch",
+    "12-bandwidth-estimate-sketch",
+    "13-turn-allocate-sketch",
+    "14-security-consent-freshness",
+    "15-delivery-call-quality-metrics",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.webrtc]
+description = "Hardcore WebRTC track (Rust) — SDP/ICE/RTP/SFU/BWE sketches; defensive/interop only"

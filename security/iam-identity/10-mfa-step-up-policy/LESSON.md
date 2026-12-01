@@ -6,6 +6,21 @@
 
 Sensitive actions declare required ACR/amr; session assurance must meet or exceed — else step up.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `10-01` — ACR requirement table (`lab_10_01_acr_requirements`)

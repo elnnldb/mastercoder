@@ -7,6 +7,19 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — Secure SDLC gates, reviews, and response — never exploit kits.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `lab_14_01_artifact_checksum` — Artifact checksum

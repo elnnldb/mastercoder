@@ -10,6 +10,21 @@ exports, FP workflow, remediation, compliance map, reports, continuous cadence.
 Vendor vocabulary (e.g. scanner repository / export job) is **industry workflow**,
 not product lock-in. Synthetic fixtures only.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `03-01` — Discovery / vuln / compliance kinds (`lab_03_01_policy_kinds`)

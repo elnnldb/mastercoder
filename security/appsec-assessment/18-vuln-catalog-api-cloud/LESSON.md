@@ -11,6 +11,21 @@ This track is **authorized assessment methodology for defenders** — never an e
 
 Focus: broken object/function-level authorization, excessive data exposure, rate-limit gaps, JWT misconfig *checklists* (including `alg:none` as a *detect* item — not a forge tutorial), SSRF toward cloud metadata, and CORS misconfig checklists.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `lab_18_01_bola_bfla_exposure_rate` — BOLA/BFLA, excessive exposure, rate limiting

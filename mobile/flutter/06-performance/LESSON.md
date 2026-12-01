@@ -10,6 +10,18 @@ RepaintBoundary isolates paint
 ListView.builder virtualizes
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 06-01…06-03. Tick must not rebuild TitleView; list builds << 1000.

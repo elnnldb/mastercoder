@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+value ──▶ map ──▶ filter ──▶ fold → result
+  pure f(x) · compose g∘f · immutable data
+  effects at the edges, not in the core
+```
+
 ## Labs
 
 - `lab_10_01_option_result` — Option/Result ADTs

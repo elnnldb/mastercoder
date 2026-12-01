@@ -85,6 +85,18 @@ Same abstract value, different legal BER octets — why PKI uses DER:
 
 If two BER encodings of the same cert TBS hash differently, signature verification breaks. That is why X.509 / CMS mandate DER (RFC 5280).
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_06_01_parse_tlv` — Definite-form TLV parse (tag + length + value slice)

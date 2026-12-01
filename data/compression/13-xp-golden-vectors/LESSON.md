@@ -12,6 +12,13 @@ Compressors trade CPU + memory for fewer bits; wrappers add integrity + metadata
 2. Cite the RFC section when parsing wire bytes.
 3. Cap expansion on untrusted input.
 
+## Diagram
+
+```text
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
+
 ## Labs
 
 - `13-01` — Table vectors

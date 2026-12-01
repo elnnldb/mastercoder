@@ -49,6 +49,17 @@ Threads share heap; without synchronization you get stale reads and lost updates
 2. Why bound thread pools?
 3. How do you restore an interrupt?
 
+
+## Diagram
+
+```text
+Thread/Task A ──┐
+Thread/Task B ──┼──▶ shared state?
+Thread/Task C ──┘         │
+                    mutex / channel / atomic
+  prefer message passing over shared mut
+```
+
 ## Labs
 
 - `05-01` — Atomic counter

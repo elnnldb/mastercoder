@@ -1,0 +1,9 @@
+[package]
+name = "m12_connection_pool_timeouts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

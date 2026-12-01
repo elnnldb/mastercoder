@@ -1,10 +1,25 @@
 # 14 — AI behavior tree sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal) is out of scope for labs.
 
 ## Mental model
 
 Sequence / selector nodes.
+
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
 
 ## Labs
 

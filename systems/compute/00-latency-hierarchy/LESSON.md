@@ -12,6 +12,15 @@ Performance is hierarchy + locality + contention — measure before guessing.
 2. Batch, coalesce, and keep critical sections short.
 3. Budgets and benches gate delivery (C11 host self-tests).
 
+## Diagram
+
+```text
+  register < L1 < L2 < L3 < DRAM < SSD < net
+     ~1ns    ~ns   ~10ns ~40ns  ~100ns  ~µs   ~ms
+
+  closer / smaller / faster ←――――――――――→ farther / larger / slower
+```
+
 ## Labs
 
 - `00-01 Latency table`

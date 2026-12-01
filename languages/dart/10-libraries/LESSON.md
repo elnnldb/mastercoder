@@ -64,6 +64,15 @@ true single-library split demands parts.
 2. When is `part` justified vs a separate library under `lib/src/`?
 3. Why does `export … show betaPublic` matter for SemVer?
 
+
+## Diagram
+
+```text
+lib/
+  src/ (private)   export barrel
+package:foo ──▶ import ──▶ public API only
+```
+
 ## Labs
 
 - `10-01` — Library privacy (_)

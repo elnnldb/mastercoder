@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+Allocator interface
+  page · arena · fixed buffer · GPA
+  alloc ──▶ use ──▶ free (or arena reset)
+```
+
 ## Labs
 
 - `lab_01_01_arena_list` — ArenaAllocator + ArrayList

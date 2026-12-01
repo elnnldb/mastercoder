@@ -6,6 +6,14 @@
 
 State machine: enroll → active → renew → revoke.
 
+## Diagram
+
+```text
+  enroll → issued → renew? → revoke / expire
+              │                  │
+              └── OCSP/CRL status ──► verifiers
+```
+
 ## Labs
 
 - `07-01` — Lifecycle states (`lab_07_01_lifecycle_states`)

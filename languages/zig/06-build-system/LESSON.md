@@ -6,6 +6,16 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+build.zig
+       │
+  resolve ──▶ compile ──▶ link ──▶ install
+  steps · options · cross-target
+```
+
 ## Labs
 
 - `lab_06_01_build_options` — build options sketch (pure fn)

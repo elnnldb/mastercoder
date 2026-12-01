@@ -7,6 +7,21 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — Secure SDLC gates, reviews, and response — never exploit kits.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `lab_08_01_rbac_matrix` — RBAC matrix checks

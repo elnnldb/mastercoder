@@ -48,6 +48,15 @@ Dispatch + layered config keep ops scripts maintainable as they grow.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+bin/entry ──▶ lib/*.sh (sourced)
+  config · logging · dry-run flag
+  small composable scripts > monoliths
+```
+
 ## Labs
 
 - `09-01` — CLI\n- `09-02` — Config

@@ -60,6 +60,18 @@ Keep pure domain free of `dart:io`. One adapter per effect (DB, HTTP, clock).
 2. Give an ISP violation in a "Repository" interface.
 3. Why is editing `Cart` for every discount an OCP smell?
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `11-01` — SRP + DIP ports

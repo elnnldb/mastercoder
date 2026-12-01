@@ -50,6 +50,18 @@ stays under threshold; halt early or eat a bad release.
 2. When shouldHalt fire at 10%?
 3. What is nextStage after 10%?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `15-01` — Version codes / bundle

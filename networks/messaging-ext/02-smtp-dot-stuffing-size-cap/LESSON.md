@@ -6,6 +6,22 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 Message size / line caps.
 
+## Diagram
+
+```text
+  Client                              MTA
+  │                                   │
+  │  EHLO / MAIL / RCPT
+  │──────────────────────────►│
+  │                                   │
+  │  DATA … <CRLF>.<CRLF>
+  │──────────────────────────►│
+  │                                   │
+  │  2xx / 5xx
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `02-01` — Dot stuffing (`lab_02_01_dot_stuffing`)

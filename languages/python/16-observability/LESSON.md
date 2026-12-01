@@ -6,6 +6,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+request
+    │
+    ├─▶ trace/span (context)
+    ├─▶ metrics (counters/histograms)
+    └─▶ logs (structured + corr id)
+         └─▶ backend / dashboard
+```
+
 ## Labs
 
 - `lab_16_01_contextvars_correlation` — Request-scoped correlation via contextvars

@@ -6,6 +6,18 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 FETCH / FLAGS sketch.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
+
 ## Labs
 
 - `03-01` — FETCH items (`lab_03_01_fetch_items`)

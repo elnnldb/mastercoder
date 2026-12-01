@@ -17,6 +17,15 @@ forward = preserve lvalue/rvalue-ness into the next call
 3. **`std::forward<T>(t)`** only on forwarding references (`T&&` in a deduced context).
 4. Moved-from: assignable + destructible; do not assume other invariants unless documented.
 
+
+## Diagram
+
+```text
+T a = std::move(b);  // steal resources from b
+  lvalue & · rvalue && · move ctor/assign
+  after move: b valid but unspecified
+```
+
 ## Labs
 
 - `08-01` — Move ctor / assign / Rule of Five

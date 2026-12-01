@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Circuit breakers stop retry storms when a dependency is sick. Token buckets
 shape outbound rate — burst up to capacity, then refill over time.
 
+
+## Diagram
+
+```text
+call downstream
+       │
+       ├─ success ──▶ ok
+       ├─ timeout ──▶ fail fast
+       ├─ errors  ──▶ circuit: closed→open→half-open
+       └─ overload──▶ bulkhead / rate limit
+```
+
 ## Labs
 
 - `lab_14_01_circuit_breaker` — Closed / Open / HalfOpen

@@ -49,6 +49,18 @@ Same SOLID truths as JVM-wide: ports in domain, adapters outside. Kotlin's inter
 2. How does Strategy enable OCP?
 3. Why fake ports beat mocks?
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `08-01` — DIP transfer

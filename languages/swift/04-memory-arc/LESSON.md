@@ -6,6 +6,16 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+strong refs keep alive
+  weak / unowned break cycles
+  A ──strong──▶ B
+  A ◀──weak─── B   (avoid retain cycle)
+```
+
 ## Labs
 
 - `Lab0401RetainCycle` — weak/unowned break cycles

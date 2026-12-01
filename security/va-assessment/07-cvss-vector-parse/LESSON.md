@@ -10,6 +10,18 @@ exports, FP workflow, remediation, compliance map, reports, continuous cadence.
 Vendor vocabulary (e.g. scanner repository / export job) is **industry workflow**,
 not product lock-in. Synthetic fixtures only.
 
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
+
 ## Labs
 
 - `07-01` — CVSS v3.1 vector → metrics map (`lab_07_01_vector_parse`)

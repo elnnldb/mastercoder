@@ -1,6 +1,21 @@
 # 06 — ADTS AAC sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
+
+## Diagram
+
+```text
+  ADTS frame
+  | sync 0xFFF | profile | freq | channels | frame_length | AAC payload |
+
+  frame_length covers header + payload
+       │
+       ▼
+  next ADTS sync…
+```
 
 ## Labs
 

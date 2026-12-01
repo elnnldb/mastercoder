@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Labs
 
 - `15-01` — Plugin name catalog (`lab_15_01_plugin_catalog`)

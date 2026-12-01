@@ -10,6 +10,18 @@ OCP: new Discount strategy, not another switch case
 ISP: Reader vs Writer, not GodIO
 ```
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `09-01` — SRP + DIP with abstract ports

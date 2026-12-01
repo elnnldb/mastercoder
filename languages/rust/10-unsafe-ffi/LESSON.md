@@ -20,6 +20,15 @@ Safe wrappers should make misuse *impossible* from outside (types, lifetimes, vi
 
 Most code never needs `unsafe`. Prefer safe abstractions. Reach for it for: FFI, performance niches, building safe primitives.
 
+
+## Diagram
+
+```text
+safe Rust ──▶ unsafe { ... } ──▶ invariants
+  raw ptr · transmute · FFI extern "C"
+  document safety contracts
+```
+
 ## Labs
 
 - `10-01` safe buffer wrapper  

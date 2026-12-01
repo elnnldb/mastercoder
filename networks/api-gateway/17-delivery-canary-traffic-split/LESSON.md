@@ -6,6 +6,18 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 Canary traffic split.
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Labs
 
 - `17-01` — Weight split (`lab_17_01_weight_split`)

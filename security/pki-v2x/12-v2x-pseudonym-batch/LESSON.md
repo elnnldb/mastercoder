@@ -6,6 +6,15 @@
 
 PSE/authorization ticket batch issue + linkage seed as opaque ids.
 
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
+
 ## Labs
 
 - `12-01` — PSE batch issue (`lab_12_01_pse_batch_issue`)

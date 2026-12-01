@@ -2,6 +2,18 @@
 
 Disasm toy ISA.
 
+## Diagram
+
+```text
+  caller                    callee
+    │  args in regs / stack   │
+    │────────────────────────►│
+    │  save FP/LR, locals     │
+    │  compute                │
+    │◄────────────────────────│
+    │  return value in reg    │
+```
+
 ## Labs
 
 - `06-01` — Toy ISA decode

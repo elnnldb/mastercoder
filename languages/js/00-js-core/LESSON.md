@@ -55,6 +55,16 @@ Proxy intercepts fundamental operations (get/set/apply/…). Reflect mirrors tho
 
 Use cases at expert level: observability, validation wrappers, immutable facades — not everyday UI glue.
 
+
+## Diagram
+
+```text
+scope chain:  local → outer → ... → global
+  closures keep env alive
+  this: new > bind/call > method > default
+  proto: obj → [[Prototype]] → ... → null
+```
+
 ## Lab protocol
 
 Implement the `TODO` bodies in each lab file under `00-js-core/labs/`. Tests define the contract. Do not change tests unless a test is wrong (flag it).

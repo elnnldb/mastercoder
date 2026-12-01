@@ -20,6 +20,16 @@ undefined         →  anything (nasal demons)
 - Shift by ≥ width / negative shift
 - Data races
 
+
+## Diagram
+
+```text
+defined behavior ←── C abstract machine ──▶ UB
+                         │
+              signed overflow · dangling · OOB
+  compilers may delete / reorder "impossible" paths
+```
+
 ## Labs
 
 - `09-01` — Safe arithmetic

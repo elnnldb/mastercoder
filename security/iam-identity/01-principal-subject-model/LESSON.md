@@ -6,6 +6,21 @@
 
 Every access decision needs a typed principal: user, service, or device — not a free-form string.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `01-01` — Principal kinds + ids (`lab_01_01_principal_kinds`)

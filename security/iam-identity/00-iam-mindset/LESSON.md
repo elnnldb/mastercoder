@@ -6,6 +6,21 @@
 
 Identity names who; authentication proves who; authorization decides what. Least privilege + fail-closed.
 
+## Diagram
+
+```text
+  identity proof
+       │
+       ▼
+  token / session
+       │
+       ▼
+  policy decision
+       │
+       ▼
+  resource access
+```
+
 ## Labs
 
 - `00-01` — Identity vs authn vs authz (`lab_00_01_identity_authn_authz`)

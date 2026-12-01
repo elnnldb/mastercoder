@@ -10,6 +10,15 @@ parent Task.cancel() → children see Task.isCancelled / CancellationError
 AsyncSequence next() pulls → producer waits until pull (backpressure)
 ```
 
+
+## Diagram
+
+```text
+AsyncSequence ──▶ for await
+  cancellation ──▶ throws CancellationError
+  backpressure via await pacing
+```
+
 ## Labs
 
 - `Lab1401CancelTree` — Cancel parent cancels child work

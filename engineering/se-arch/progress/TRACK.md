@@ -67,6 +67,10 @@ Mark `[x]` when green (`cargo test`) **and** you can explain without looking.
 - [ ] 15-01 Platform capability
 - [ ] 15-02 Self-service catalog
 
+## 16 — OTLP exporter façade
+- [ ] 16-01 Batch → export request + retry/backoff
+- [ ] 16-02 Fail-closed missing endpoint
+
 ## Capstones
 - [ ] order-hexagonal-service
 - [ ] adr-pack

@@ -6,6 +6,18 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 Gateway mindset.
 
+## Diagram
+
+```text
+  client
+       │
+       ▼
+  edge gateway (auth / route / limit)
+       │
+       ▼
+  upstream service
+```
+
 ## Labs
 
 - `00-01` — Edge vs mesh vs BFF (`lab_00_01_edge_mesh_bff`)

@@ -48,6 +48,17 @@ Prove is the gate. Fakes record interactions; prefer them over fragile mocks.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `10-01` — TDD FizzBuzz\n- `10-02` — Fake mailer

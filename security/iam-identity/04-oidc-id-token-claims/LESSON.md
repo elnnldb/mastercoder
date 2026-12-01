@@ -6,6 +6,21 @@
 
 An ID token is only useful after iss, aud, exp, and sub pass fail-closed checks.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `04-01` — iss + aud validate (`lab_04_01_iss_aud_validate`)

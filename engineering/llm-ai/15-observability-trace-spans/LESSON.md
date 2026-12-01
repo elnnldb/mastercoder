@@ -7,6 +7,18 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Observability trace spans.
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Labs
 
 - `15-01` — Prompt/completion span fields (`lab_15_01_span_fields`)

@@ -1,10 +1,22 @@
 # 09 — BGP UPDATE NLRI
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable IP services sketches (golden bytes; no live network). Defensive parse only.
 
 ## Mental model
 
 BGP UPDATE NLRI.
+
+## Diagram
+
+```text
+  Prefix length encode
+       │
+       ▼
+  NLRI parse sketch
+```
 
 ## Labs
 

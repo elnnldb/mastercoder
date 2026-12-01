@@ -51,6 +51,13 @@ Treat lifecycle as data you can unit-test, then wire observers on device.
 2. What does ON_PAUSE do to the phase?
 3. How does popBackStack restore resumed state?
 
+## Diagram
+
+```text
+  Activity lifecycle (sketch)
+  onCreate → onStart → onResume → onPause → onStop → onDestroy
+```
+
 ## Labs
 
 - `01-01` — Activity lifecycle SM

@@ -6,6 +6,12 @@
 
 Issue once, store a hash, rotate by issuing a new secret, revoke by tombstone — never store plaintext secrets at rest.
 
+## Diagram
+
+```text
+  mint → active (TTL) → refresh? → revoke / expire
+```
+
 ## Labs
 
 - `06-01` — Issue + hash-at-rest (`lab_06_01_issue_hash_at_rest`)

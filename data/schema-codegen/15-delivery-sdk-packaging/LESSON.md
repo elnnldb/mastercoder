@@ -12,6 +12,18 @@ These labs teach the **compiler pipeline mental model** — they do not replace 
 Cross-link encodings: [`../../data-formats/ASN1_ENCODING.md`](../../data-formats/ASN1_ENCODING.md),
 [`../../data-formats/REFERENCES.md`](../../data-formats/REFERENCES.md).
 
+## Diagram
+
+```text
+  schema source
+       │ parse
+       ▼
+  AST / IR
+       │ type map
+       ▼
+  generated encode / decode / types
+```
+
 ## Labs
 
 - `lab_15_01_crate_layout` — Crate layout

@@ -49,6 +49,18 @@ Breadcrumb rings explain crashes without full logs. Perf needs percentiles
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `14-01` — Breadcrumb ring

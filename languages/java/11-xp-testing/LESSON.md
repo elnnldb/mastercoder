@@ -49,6 +49,17 @@ XP testing is a design tool. Write the failing assertion first. Prefer fakes (in
 2. When characterization tests?
 3. State YAGNI in one line.
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `11-01` — TDD kata (complete)

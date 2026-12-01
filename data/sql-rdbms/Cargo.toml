@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-sql-mindset",
+    "01-relational-algebra-sketch",
+    "02-sql-select-where-order",
+    "03-joins-nested-loop-hash-sketch",
+    "04-indexes-btree-mental",
+    "05-transactions-isolation",
+    "06-mvcc-visibility-sketch",
+    "07-locks-deadlock-detect",
+    "08-wal-redo-sketch",
+    "09-checkpoint-recovery-sketch",
+    "10-online-ddl-expand-contract",
+    "11-migrations-version-gate",
+    "12-connection-pool-timeouts",
+    "13-prepared-statements-inject-safe",
+    "14-explain-cost-sketch",
+    "15-delivery-backup-pitr-sketch",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.sql_rdbms]
+description = "Hardcore SQL / RDBMS mental-model track (Rust) — relational algebra, joins, indexes, isolation, MVCC, WAL, recovery, online DDL, pools, prepared statements (defense), EXPLAIN cost, backup/PITR sketches; host-testable — no live Postgres"

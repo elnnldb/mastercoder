@@ -16,6 +16,16 @@ Shipping a library is part of the product: **semver, `pub` surface, docs, manife
 - `cargo publish --dry-run`  
 - docs.rs builds with default features  
 
+
+## Diagram
+
+```text
+src ──▶ cargo package ──▶ crates.io
+                 │              │
+              version         features
+              semver          (default / optional)
+```
+
 ## Labs
 
 - `18-01` semver classify + bump  

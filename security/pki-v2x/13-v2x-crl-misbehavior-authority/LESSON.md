@@ -6,6 +6,21 @@
 
 CRL and Misbehavior Authority report structures — defensive catalog.
 
+## Diagram
+
+```text
+  Root CA (trust anchor)
+       │ signs
+       ▼
+  Intermediate CA
+       │ signs
+       ▼
+  End-entity cert (SAN / EKU)
+       │
+       ▼
+  Verifier: path build + revoke check + purpose
+```
+
 ## Labs
 
 - `13-01` — V2X CRL structure (`lab_13_01_v2x_crl_structure`)

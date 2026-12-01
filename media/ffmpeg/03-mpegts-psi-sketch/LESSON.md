@@ -1,6 +1,20 @@
 # 03 — MPEG-TS PSI sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
+
+## Diagram
+
+```text
+  TS packet (188 B)  sync=0x47
+       │
+       ├── PID ──► PAT ──► program map PIDs
+       │                      │
+       │                      ▼
+       └── PID ──► PMT ──► elementary stream PIDs
+```
 
 ## Labs
 

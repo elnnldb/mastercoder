@@ -18,6 +18,18 @@ counters.inc(name, labels?) → monotonic series
 - Counters only increase; label cardinality must stay bounded.
 - Keep façades sync and testable with no exporter.
 
+
+## Diagram
+
+```text
+request
+    │
+    ├─▶ trace/span (context)
+    ├─▶ metrics (counters/histograms)
+    └─▶ logs (structured + corr id)
+         └─▶ backend / dashboard
+```
+
 ## Labs
 
 - `21-01` — Correlation id context

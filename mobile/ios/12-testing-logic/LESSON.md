@@ -49,6 +49,14 @@ Digest view-state fields; lock formatter output. Host-only, fast, deterministic.
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  message ──► H ──► digest
+                 │
+                 └── integrity / fingerprint (not encryption)
+```
+
 ## Labs
 
 - `12-01` — Snapshot hash

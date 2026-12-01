@@ -1,0 +1,9 @@
+[package]
+name = "m03_sbom_generate_consume_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

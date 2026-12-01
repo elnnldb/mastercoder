@@ -12,6 +12,18 @@ fork duplicates address space + FD table; exec replaces image; wait reaps zombie
 2. Always wait/reap — zombies leak process table slots.
 3. Check WIFEXITED / WIFSIGNALED before trusting exit codes.
 
+## Diagram
+
+```text
+  parent
+    │ fork
+    ├── child ── execve(path, argv, envp)
+    │              │
+    │              ▼
+    │           new image
+    └── waitpid ──► reap status
+```
+
 ## Labs
 
 - `00-01` — Fork + waitpid status

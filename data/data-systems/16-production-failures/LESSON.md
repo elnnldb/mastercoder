@@ -7,6 +7,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
 
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
+
 ## Labs
 
 - `lab_16_01_poison_dlq` — Poison message → DLQ

@@ -1,0 +1,10 @@
+[package]
+name = "jwt-validator"
+version = "0.1.0"
+edition = "2021"
+description = "JWT structure + alg allowlist + claim gates + HMAC sketch (host-testable)"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

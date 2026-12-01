@@ -39,6 +39,7 @@ make lab 00                    # whole module
 | 13 | [Incidents / postmortem](./13-production-incidents-postmortem/) | Timeline + blameless actions |
 | 14 | [Team XP](./14-team-practices-xp/) | Pairing + estimates |
 | 15 | [Platform think](./15-delivery-platform-think/) | Capabilities + catalog |
+| 16 | [OTLP exporter façade](./16-otlp-exporter-facade/) | Batch export + fail-closed endpoint |
 
 ## Capstones
 

@@ -6,6 +6,15 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 queue/topic abstract → broker destination.
 
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
+
 ## Labs
 
 - `14-01` — Queue/topic map (`lab_14_01_queue_topic_map`)

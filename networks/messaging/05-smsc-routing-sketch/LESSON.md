@@ -1,10 +1,25 @@
 # 05 — SMSC routing sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 MSISDN prefix → SMSC route table.
+
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
 
 ## Labs
 

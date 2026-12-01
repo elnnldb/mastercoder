@@ -6,6 +6,18 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Frame timer budget assert.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `15-01` — Frame timer (`lab_15_01_frame_timer`)

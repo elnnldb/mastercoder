@@ -50,6 +50,18 @@ at the capability boundary, not at compile time.
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  OS / framework event
+       │
+       ▼
+  app state
+       │
+       ▼
+  UI tree render
+```
+
 ## Labs
 
 - `00-01` — Sandbox path classifier

@@ -6,6 +6,19 @@
 
 Wrap produces opaque bytes; unwrap returns a handle, not clear key bytes.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `09-01` — Wrap key to opaque blob (`lab_09_01_wrap_opaque_blob`)

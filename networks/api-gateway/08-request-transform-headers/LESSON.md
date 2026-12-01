@@ -6,6 +6,18 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 Request transform headers.
 
+## Diagram
+
+```text
+  inbound request
+       │
+       ▼
+  header / path rewrite plugins
+       │  add / drop / rename
+       ▼
+  upstream request
+```
+
 ## Labs
 
 - `08-01` — Add/strip headers (`lab_08_01_add_strip`)

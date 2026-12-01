@@ -12,6 +12,15 @@ Macros write code you would rather not. Prefer functions first; macros when you 
 
 Derive / attribute / function-like — separate crates, `syn`/`quote`. This module only **sketches** the expansion mindset (manual trait impls).
 
+
+## Diagram
+
+```text
+macro_rules!  (MRT)     proc macros
+  match tokens           derive / attr / function
+  hygiene · tt munchers
+```
+
 ## Labs
 
 - `07-01` — `hashmap!` → helper

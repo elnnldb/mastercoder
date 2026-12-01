@@ -6,6 +6,14 @@
 
 KYC is a state machine: collect → review → verified/rejected, with PII minimization flags on stored fields.
 
+## Diagram
+
+```text
+  collected → under_review → verified | rejected
+                 │
+                 └── resubmit ──► under_review
+```
+
 ## Labs
 
 - `12-01` — Collect → review → verdict SM (`lab_12_01_kyc_state_machine`)

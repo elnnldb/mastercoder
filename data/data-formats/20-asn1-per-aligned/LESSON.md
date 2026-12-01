@@ -31,6 +31,18 @@ ALIGNED PER may insert pad bits to reach octet boundaries between certain fields
 | Alignment | Bit / optional pad | Octet | Octet TLV |
 | ITU | X.691 | X.696 | X.690 |
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_20_01_optional_bitmap` — Pack OPTIONAL presence bits (PER preamble sketch)

@@ -6,6 +6,19 @@
 
 Narrative + detections + controls. Never phishing-kit construction.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `05-01` — Structured narrative + detection opportunities (`lab_05_01_scenario_narrative`)

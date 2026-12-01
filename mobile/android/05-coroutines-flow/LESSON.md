@@ -50,6 +50,18 @@ and structured concurrency still apply; Android scopes come later as adapters.
 2. Why replay=0 for UI events?
 3. Why is runBlocking OK in host labs?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `05-01` — Flow collect/reduce

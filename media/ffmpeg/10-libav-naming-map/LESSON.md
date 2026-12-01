@@ -2,6 +2,15 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  libav* naming map
+       │
+       ▼
+  format vs codec roles
+```
+
 ## Labs
 
 - `10-01` — libav* naming map

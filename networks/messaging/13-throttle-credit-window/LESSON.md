@@ -6,6 +6,18 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 SMPP outstanding PDU windowing / rate credit.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
+
 ## Labs
 
 - `13-01` — Outstanding PDU window (`lab_13_01_outstanding_window`)

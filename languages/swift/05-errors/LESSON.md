@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+throws ──▶ try / try? / try!
+  Result · do/catch
+  Error protocol types
+```
+
 ## Labs
 
 - `Lab0501TypedThrows` — Typed errors & throwing

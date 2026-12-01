@@ -6,6 +6,19 @@
 
 Emergency access is gated and always emits a mandatory audit event.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `14-01` — Emergency access gate (`lab_14_01_emergency_access_gate`)

@@ -6,6 +6,14 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+pyproject.toml ──▶ build ──▶ wheel/sdist
+  venv · pip/uv · ruff/mypy · pytest
+```
+
 ## Labs
 
 - `lab_13_01_semver_parse` — Semver parsing & bump

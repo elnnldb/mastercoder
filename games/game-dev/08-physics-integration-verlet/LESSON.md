@@ -6,6 +6,18 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Integrate positions with gravity (Verlet).
 
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
+
 ## Labs
 
 - `08-01` — Verlet position step (`lab_08_01_verlet_step`)

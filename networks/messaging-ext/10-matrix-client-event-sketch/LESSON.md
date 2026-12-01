@@ -1,10 +1,20 @@
 # 10 — Matrix client event
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging-ext **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 Room event type/body JSON-ish fields.
+
+## Diagram
+
+```text
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
 
 ## Labs
 

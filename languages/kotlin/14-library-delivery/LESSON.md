@@ -49,6 +49,16 @@ Ship a tiny public API. Prefer `internal`/`private`. Binary compatibility matter
 2. When major bump?
 3. Why internal?
 
+
+## Diagram
+
+```text
+src ──▶ build ──▶ package ──▶ registry
+                 │         │
+              version    API surface
+              semver     (public vs internal)
+```
+
 ## Labs
 
 - `14-01` — Minimal API Stats

@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-containers-mindset",
+    "01-oci-image-config-sketch",
+    "02-cgroup-limit-sketch",
+    "03-pod-spec-ir",
+    "04-probes-liveness-readiness",
+    "05-resources-requests-limits",
+    "06-service-clusterip-sketch",
+    "07-ingress-path-route-sketch",
+    "08-configmap-secret-mount-sketch",
+    "09-network-policy-allow-sketch",
+    "10-hpa-replica-compute-sketch",
+    "11-rolling-update-surge-unavailable",
+    "12-pdb-disruption-gate",
+    "13-rbac-rolebinding-sketch",
+    "14-scheduler-predicates-sketch",
+    "15-delivery-rollout-status-gate"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.containers_k8s]
+description = "Hardcore containers/Kubernetes core track (Rust) — OCI, PodSpec, probes, Services, NetPol, HPA, RBAC; host-testable without cluster/Docker"

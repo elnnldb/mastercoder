@@ -48,6 +48,7 @@ make test
 | 13 | [Security ATS/Keychain](./13-security-ats-keychain/) | ATS policy, jailbreak risk signals |
 | 14 | [Production Crash/Perf](./14-production-crash-perf/) | breadcrumbs, p50/p95 |
 | 15 | [App Store Delivery](./15-appstore-delivery/) | version compare, privacy/TF |
+| 16 | [Crash symbolicate façade](./16-crash-symbolicate-facade/) | dSYM-like address→symbol |
 
 ## Capstones
 

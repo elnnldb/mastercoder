@@ -2,6 +2,15 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
+
 ## Labs
 
 - `08-01` — BSF name map

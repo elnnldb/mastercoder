@@ -12,6 +12,18 @@ C calls into .S under AAPCS64; registers and stack are the ABI contract.
 2. Enforce length caps before copies.
 3. Treat smashed frames as abort, not recover-and-continue.
 
+## Diagram
+
+```text
+  caller                    callee
+    │  args in regs / stack   │
+    │────────────────────────►│
+    │  save FP/LR, locals     │
+    │  compute                │
+    │◄────────────────────────│
+    │  return value in reg    │
+```
+
 ## Labs
 
 - `13-01` — Canary slot model

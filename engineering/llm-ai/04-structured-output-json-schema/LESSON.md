@@ -7,6 +7,18 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Structured output / JSON Schema.
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Labs
 
 - `04-01` — Validate model JSON types (`lab_04_01_type_validate`)

@@ -6,6 +6,19 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 ICMP echo parse.
 
+## Diagram
+
+```text
+  Client                              Service
+  │                                   │
+  │  query / request
+  │──────────────────────────►│
+  │                                   │
+  │  reply / response
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `01-01` — Type/code parse (`lab_01_01_type_code`)

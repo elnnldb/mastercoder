@@ -6,6 +6,19 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 DNS question/answer.
 
+## Diagram
+
+```text
+  Client                              Service
+  │                                   │
+  │  query / request
+  │──────────────────────────►│
+  │                                   │
+  │  reply / response
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `03-01` — QNAME + compression pointer sketch (`lab_03_01_qname_compress_sketch`)

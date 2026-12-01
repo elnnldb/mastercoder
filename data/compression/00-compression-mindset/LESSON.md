@@ -12,6 +12,18 @@ Compressors trade CPU + memory for fewer bits; wrappers add integrity + metadata
 2. Cite the RFC section when parsing wire bytes.
 3. Cap expansion on untrusted input.
 
+## Diagram
+
+```text
+  raw bytes
+       │
+       ▼
+  model / entropy code
+       │
+       ▼
+  bitstream
+```
+
 ## Labs
 
 - `00-01` — Ratio metrics

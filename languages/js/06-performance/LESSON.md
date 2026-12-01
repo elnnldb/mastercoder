@@ -30,6 +30,15 @@ For thousands of rows: windowing (virtualize). Do not memo your way out of mount
 
 Implement a tiny virtualization sketch, a memo example where stability matters, and **06-03** judgment calls (compiler vs stabilize props vs virtualize vs off-main).
 
+
+## Diagram
+
+```text
+measure first (profiler)
+  reduce renders · memoize carefully
+  bundle size · lazy load · virtualize lists
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

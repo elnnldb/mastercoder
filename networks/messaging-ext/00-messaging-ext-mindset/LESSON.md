@@ -6,6 +6,18 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 Email vs broker vs social vs push vs financial.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  protocol gateway
+       │
+       ▼
+  consumer
+```
+
 ## Labs
 
 - `00-01` — Family classify (`lab_00_01_family_classify`)

@@ -16,6 +16,17 @@ Gang-of-Four patterns map differently when you have ownership, traits, and types
 
 Name the smell → pick the lightest pattern → stop. Typestate > runtime boolean flags when transitions matter.
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `12-01` — Newtype + builder

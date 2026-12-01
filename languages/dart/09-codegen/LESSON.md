@@ -64,6 +64,14 @@ or build-time generators. Reserve mirrors for JIT-only internal tools.
 2. What belongs in an annotation vs a config file?
 3. Commit `*.g.dart` or generate in CI — which did you pick and why?
 
+
+## Diagram
+
+```text
+annotations ──▶ build_runner ──▶ generated *.g.dart
+  part files · serializers · freezed unions
+```
+
 ## Labs
 
 - `09-01` — Annotations

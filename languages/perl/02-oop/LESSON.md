@@ -48,6 +48,15 @@ Classic Perl OOP is bless + calling convention. Prefer composition (inject deps)
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+bless $href, 'Class'
+  $obj->method ──▶ Class::method($obj, ...)
+  @ISA inheritance · Moo/Moose optional
+```
+
 ## Labs
 
 - `02-01` — Bless & constructors\n- `02-02` — Inherit & compose

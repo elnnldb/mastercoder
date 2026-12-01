@@ -10,6 +10,18 @@ Layer DAG
 Locator at main
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 10-01…10-03. Greeter via MemoryUserAdapter; import rules; Locator.

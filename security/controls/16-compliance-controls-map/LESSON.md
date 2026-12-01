@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — secure coding, detection, hardening.
 
+## Diagram
+
+```text
+  acquire image
+       │
+       ▼
+  verify hash
+       │
+       ▼
+  parse / carve / timeline
+```
+
 ## Labs
 
 - `lab_16_01_control_map` — Control → evidence map

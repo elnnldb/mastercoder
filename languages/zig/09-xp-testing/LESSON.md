@@ -6,6 +6,17 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `lab_09_01_invariants` — Idempotent normalize

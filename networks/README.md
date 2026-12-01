@@ -1,7 +1,8 @@
 # Networks
 
 Packets, app-layer protocols, classic IP services, messaging/SMSC, wireless
-(NFC/BLE/Wi-Fi), API gateway core, and defensive firewall/proxy control-plane sketches.
+(NFC/BLE/Wi-Fi), API gateway core, defensive firewall/proxy control-plane sketches,
+and WebRTC real-time media/data peer engineering.
 
 | Track | Focus | Start |
 |-------|-------|-------|
@@ -13,5 +14,6 @@ Packets, app-layer protocols, classic IP services, messaging/SMSC, wireless
 | [`wireless/`](./wireless/) | RF → NFC/SE → BLE → 802.11 → coex | [START_HERE](./wireless/START_HERE.md) |
 | [`api-gateway/`](./api-gateway/) | Gateway core: route/auth/limit/breaker (Rust) | [START_HERE](./api-gateway/START_HERE.md) |
 | [`firewall-proxy/`](./firewall-proxy/) | ACL/stateful/NAT/zones → proxy/WAF policy sketches (Rust) | [START_HERE](./firewall-proxy/START_HERE.md) |
+| [`webrtc/`](./webrtc/) | SDP/ICE → RTP/RTCP → jitter/NACK → SFU → BWE → call QoS | [START_HERE](./webrtc/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

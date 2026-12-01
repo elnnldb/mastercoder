@@ -6,6 +6,18 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 PUB/SUB/MSG/PING lines.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
+
 ## Labs
 
 - `06-01` — PUB/SUB lines (`lab_06_01_pub_sub_lines`)

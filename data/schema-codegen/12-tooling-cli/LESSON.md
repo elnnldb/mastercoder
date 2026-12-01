@@ -12,6 +12,18 @@ These labs teach the **compiler pipeline mental model** — they do not replace 
 Cross-link encodings: [`../../data-formats/ASN1_ENCODING.md`](../../data-formats/ASN1_ENCODING.md),
 [`../../data-formats/REFERENCES.md`](../../data-formats/REFERENCES.md).
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Labs
 
 - `lab_12_01_argv_parse` — Argv parse

@@ -1,5 +1,8 @@
 # 08 — Capabilities / sandbox sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,21 @@ Least privilege: drop rights early; close FDs; restrict filesystem.
 1. Linux caps ≠ macOS sandbox — learn the *model*.
 2. CLOEXEC prevents FD leaks across exec.
 3. Checklists beat ad-hoc drops.
+
+## Diagram
+
+```text
+  Root CA (trust anchor)
+       │ signs
+       ▼
+  Intermediate CA
+       │ signs
+       ▼
+  End-entity cert (SAN / EKU)
+       │
+       ▼
+  Verifier: path build + revoke check + purpose
+```
 
 ## Labs
 

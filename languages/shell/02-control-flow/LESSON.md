@@ -48,6 +48,15 @@ case for dispatch. Quote loop variables. Know when to break vs continue in batch
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+if/then/elif/else/fi
+  case ... esac
+  for/while/until · && || !
+```
+
 ## Labs
 
 - `02-01` — if & case\n- `02-02` — Loops

@@ -49,6 +49,16 @@ Shipping a library means owning a public API forever (semver). Prefer package-pr
 2. When is a major bump required?
 3. Why hide constructors behind factories?
 
+
+## Diagram
+
+```text
+src ──▶ build ──▶ package ──▶ registry
+                 │         │
+              version    API surface
+              semver     (public vs internal)
+```
+
 ## Labs
 
 - `15-01` — Minimal API surface

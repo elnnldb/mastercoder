@@ -4,14 +4,23 @@
 
 Chunk → embed mock → cosine top-k → answer fixture
 
+## Run
+
+```bash
+cd projects/rag-pipeline-sim
+cargo test
+```
+
+Host-only fixtures/mocks — no model download / GPU training.
+
 ## Acceptance
 
-- [ ] Tests with `cargo test`
-- [ ] Fixed + overlap chunking
-- [ ] Fixture embedder with dim check
-- [ ] Cosine top-k retrieve
-- [ ] Host-only fixtures/mocks — no model download
-- [ ] Host-testable sketches — fixtures/mocks only; no GPU training
+- [x] Tests with `cargo test`
+- [x] Fixed + overlap chunking
+- [x] Fixture embedder with dim check
+- [x] Cosine top-k retrieve
+- [x] Host-only fixtures/mocks — no model download
+- [x] Host-testable sketches — fixtures/mocks only; no GPU training
 
 ## Depends
 

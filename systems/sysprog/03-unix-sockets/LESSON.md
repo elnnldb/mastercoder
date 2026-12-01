@@ -12,6 +12,18 @@ AF_UNIX connects processes on one host via pathname (or abstract on Linux).
 2. SOCK_STREAM = reliable bytes; framing is your job.
 3. credentials can be passed (SCM_CREDENTIALS) — advanced.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `03-01` — AF_UNIX echo

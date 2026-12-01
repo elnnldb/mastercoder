@@ -1,5 +1,8 @@
 # 03 — UIKit Interop Sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 If you cannot teach this module aloud without scrolling, you do not own it yet.
 
 ## Mental model
@@ -48,6 +51,18 @@ Coordinators own routes; VCs stay dumb. First accepting responder wins the event
 1. What is host-testable vs device-only here?
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
+
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
 
 ## Labs
 

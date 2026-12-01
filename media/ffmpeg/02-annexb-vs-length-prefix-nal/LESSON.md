@@ -2,6 +2,17 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  Annex-B:  ... 00 00 01 | NAL | 00 00 01 | NAL ...
+  AVCC:     | len(N) | NAL-bytes | len(M) | NAL-bytes ...
+
+  start-code framing          length-prefix framing
+         │                            │
+         └──────── demuxer chooses ───┘
+```
+
 ## Labs
 
 - `02-01` — Annex-B start codes

@@ -2,6 +2,18 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  bitstream / boxes
+       │
+       ▼
+  parse headers
+       │
+       ▼
+  access units / frames
+```
+
 ## Labs
 
 - `13-01` — golden ADTS frame

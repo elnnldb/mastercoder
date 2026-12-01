@@ -1,5 +1,8 @@
 # 06 — Multiplatform Sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 If you cannot teach this module aloud without scrolling, you do not own it yet.
 
 ## Mental model
@@ -48,6 +51,15 @@ KMP shares pure Kotlin in `commonMain` and provides `expect` declarations fulfil
 1. What belongs in common vs actual?
 2. Why keep expect minimal?
 3. How do you test common logic?
+
+
+## Diagram
+
+```text
+commonMain ──▶ expect
+     │
+  androidMain / iosMain / jvmMain → actual
+```
 
 ## Labs
 

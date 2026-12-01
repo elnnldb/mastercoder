@@ -1,10 +1,26 @@
 # 13 — WebPush/VAPID envelope
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging-ext **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 Authorization + endpoint fields — no crypto forge.
+
+## Diagram
+
+```text
+  sample (quarantine)
+       │
+       ├── magic / headers / strings
+       ├── yara-like rules
+       └── behavioral sketch
+              │
+              ▼
+         IOC + report (no execution of live malware here)
+```
 
 ## Labs
 

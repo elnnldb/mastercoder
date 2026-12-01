@@ -1,10 +1,24 @@
 # 10 — Secure Element APDU sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 **DEFENSIVE / CORRECT-USE ONLY — no key extraction, side-channel exploits, or HSM/SE bypass.**
 
 ## Mental model
 
 SELECT/VERIFY APDU framing as synthetic byte catalogs — not attack sequences.
+
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
 
 ## Labs
 

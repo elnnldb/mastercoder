@@ -6,6 +6,19 @@
 
 Zeroize-on-drop for secret buffers; CI gate fails on high-entropy secret-like strings.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `15-01` — Zeroize-on-drop pattern (`lab_15_01_zeroize_on_drop`)

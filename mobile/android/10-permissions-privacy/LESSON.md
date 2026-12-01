@@ -50,6 +50,18 @@ deny/rationale as a state machine you can test without ActivityResult APIs.
 2. Why store purpose strings next to the permission?
 3. What fails Play review if purpose is empty?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `10-01` — Permission gate

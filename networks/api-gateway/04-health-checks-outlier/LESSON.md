@@ -6,6 +6,18 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 Health checks / outlier.
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Labs
 
 - `04-01` — Healthy set (`lab_04_01_healthy_set`)

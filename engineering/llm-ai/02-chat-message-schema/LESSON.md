@@ -7,6 +7,15 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Chat message schema.
 
+## Diagram
+
+```text
+  messages[]: system / user / assistant / tool
+       │ validate roles + length
+       ▼
+  model completion ──► append assistant
+```
+
 ## Labs
 
 - `02-01` — System/user/assistant/tool roles (`lab_02_01_roles`)

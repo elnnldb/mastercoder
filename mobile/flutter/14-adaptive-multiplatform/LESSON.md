@@ -10,6 +10,18 @@ Material vs Cupertino
 Desktop Shortcuts/Actions
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 14-01…14-03. Pump widths; Cupertino vs Elevated; meta+N.

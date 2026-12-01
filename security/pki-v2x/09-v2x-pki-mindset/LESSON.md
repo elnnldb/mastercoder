@@ -6,6 +6,18 @@
 
 ITS station identity; enrollment cert vs authorization cert.
 
+## Diagram
+
+```text
+  engagement request
+       │
+       ▼
+  written authorization + scope / RoE
+       │
+       ├── in-scope  → proceed (logging / evidence)
+       └── out-of-scope → STOP
+```
+
 ## Labs
 
 - `09-01` — ITS station (`lab_09_01_its_station`)

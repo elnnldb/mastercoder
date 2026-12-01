@@ -1,10 +1,25 @@
 # 11 — ActivityPub inbox
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging-ext **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 Create/Note addressing.
+
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
 
 ## Labs
 

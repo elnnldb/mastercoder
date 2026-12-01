@@ -6,6 +6,22 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 EHLO/MAIL/RCPT/DATA reply codes.
 
+## Diagram
+
+```text
+  Client                              MTA
+  │                                   │
+  │  EHLO / MAIL / RCPT
+  │──────────────────────────►│
+  │                                   │
+  │  DATA … <CRLF>.<CRLF>
+  │──────────────────────────►│
+  │                                   │
+  │  2xx / 5xx
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `01-01` — Reply code parse (`lab_01_01_reply_code_parse`)

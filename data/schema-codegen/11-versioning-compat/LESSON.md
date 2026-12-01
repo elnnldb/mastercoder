@@ -12,6 +12,18 @@ These labs teach the **compiler pipeline mental model** — they do not replace 
 Cross-link encodings: [`../../data-formats/ASN1_ENCODING.md`](../../data-formats/ASN1_ENCODING.md),
 [`../../data-formats/REFERENCES.md`](../../data-formats/REFERENCES.md).
 
+## Diagram
+
+```text
+  MAJOR.MINOR.PATCH
+       │
+       ├── MAJOR: breaking
+       ├── MINOR: additive compat
+       └── PATCH: fix compat
+
+  public surface ⊆ semver contract
+```
+
 ## Labs
 
 - `lab_11_01_additive_fields` — Additive fields

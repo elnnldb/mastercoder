@@ -17,6 +17,15 @@ CounterRegistry.inc(name, labels) → monotonic series
 3. `./scripts/run-lab.sh 19-01` then `19-02` — expect green.
 4. **HARD MODE:** wipe bodies; rebuild blind.
 
+
+## Diagram
+
+```text
+Zone / runZonedGuarded
+  error zone ──▶ corr id in zone values
+  counters · timers · export
+```
+
 ## Labs
 
 - `19-01` — Zone correlation id

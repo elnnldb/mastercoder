@@ -64,6 +64,15 @@ once at the edge. Putting `status` fields on domain types couples you to HTTP fo
 2. Where should HTTP status mapping live?
 3. What does `mapOk` do to an `Err`?
 
+
+## Diagram
+
+```text
+Ok(value) ──▶ continue
+  Err(e)   ──▶ match / recover / bubble
+  panic/throw only for bugs, not expected paths
+```
+
 ## Labs
 
 - `07-01` — Exception vs Error

@@ -6,6 +6,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_03_01_sax_events` — SAX-style event stream

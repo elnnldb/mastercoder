@@ -6,6 +6,18 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 need-more-bytes framing by command_length.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
+
 ## Labs
 
 - `14-01` — Need-more-bytes (`lab_14_01_need_more_bytes`)

@@ -12,6 +12,18 @@ These labs teach the **compiler pipeline mental model** — they do not replace 
 Cross-link encodings: [`../../data-formats/ASN1_ENCODING.md`](../../data-formats/ASN1_ENCODING.md),
 [`../../data-formats/REFERENCES.md`](../../data-formats/REFERENCES.md).
 
+## Diagram
+
+```text
+  schema AST
+       │
+       ▼
+  type map / IR
+       │
+       ▼
+  generated codecs
+```
+
 ## Labs
 
 - `lab_00_01_pipeline_stages` — Pipeline stages

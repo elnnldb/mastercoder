@@ -65,6 +65,16 @@ Answer aloud:
 3. When should you use Completer vs just `async`/`await`?
 4. Why must cancel be cooperative in Dart?
 
+
+## Diagram
+
+```text
+Future<T>
+  pending ──▶ complete(value) or completeError
+await f;  ·  then / catchError / whenComplete
+  microtask vs event queue
+```
+
 ## Labs
 
 - `04-01` — Future combinators

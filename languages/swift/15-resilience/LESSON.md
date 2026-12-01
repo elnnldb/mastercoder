@@ -10,6 +10,18 @@ Circuit: closed → (failures) → open → (cooldown) → half-open → closed|
 Rate limit: allow N per window (or token bucket); reject excess
 ```
 
+
+## Diagram
+
+```text
+call downstream
+       │
+       ├─ success ──▶ ok
+       ├─ timeout ──▶ fail fast
+       ├─ errors  ──▶ circuit: closed→open→half-open
+       └─ overload──▶ bulkhead / rate limit
+```
+
 ## Labs
 
 - `Lab1501CircuitBreaker` — Closed / open / half-open

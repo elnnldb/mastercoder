@@ -49,6 +49,18 @@ defensively; route taps to typed destinations without escalating privilege.
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `09-01` — APS payload parse

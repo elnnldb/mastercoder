@@ -52,6 +52,17 @@ In Electron: main-process logger → file; renderer → IPC to main or a sink. C
 - Async errors in effects → local state + logger, not only `console.log`
 - Do not swallow: `catch (e) {}`
 
+
+## Diagram
+
+```text
+Error → classify → handle or propagate
+  ┌────────┐   ┌──────────┐   ┌───────┐
+  │ domain │ → │ log+ctx  │ → │ sink  │
+  └────────┘   └──────────┘   └───────┘
+  structured fields · correlation id · levels
+```
+
 ## Checkpoint
 
 1. Is “scan not found” an exception or a Result?

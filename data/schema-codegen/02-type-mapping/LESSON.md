@@ -12,6 +12,19 @@ These labs teach the **compiler pipeline mental model** — they do not replace 
 Cross-link encodings: [`../../data-formats/ASN1_ENCODING.md`](../../data-formats/ASN1_ENCODING.md),
 [`../../data-formats/REFERENCES.md`](../../data-formats/REFERENCES.md).
 
+## Diagram
+
+```text
+  sample (quarantine)
+       │
+       ├── magic / headers / strings
+       ├── yara-like rules
+       └── behavioral sketch
+              │
+              ▼
+         IOC + report (no execution of live malware here)
+```
+
 ## Labs
 
 - `lab_02_01_asn1_to_rust` — ASN.1 → Rust

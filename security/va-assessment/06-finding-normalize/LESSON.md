@@ -10,6 +10,18 @@ exports, FP workflow, remediation, compliance map, reports, continuous cadence.
 Vendor vocabulary (e.g. scanner repository / export job) is **industry workflow**,
 not product lock-in. Synthetic fixtures only.
 
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
+
 ## Labs
 
 - `06-01` — Raw scanner finding fixture (`lab_06_01_raw_finding`)

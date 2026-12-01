@@ -6,6 +6,14 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+*T single · [*]T many · []T slice (ptr+len)
+  [*]align(N)T · optional ?*T
+```
+
 ## Labs
 
 - `lab_04_01_slice_ops` — Slice views and mutation

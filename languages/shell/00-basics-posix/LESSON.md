@@ -48,6 +48,15 @@ Exit codes compose pipelines and CI. Quote expansions. Prefer `(( ))` for arithm
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+#!/bin/sh
+  commands · args · exit status $?
+  PATH lookup · builtins vs externals
+```
+
 ## Labs
 
 - `00-01` — Vars & exit\n- `00-02` — Test & arithmetic

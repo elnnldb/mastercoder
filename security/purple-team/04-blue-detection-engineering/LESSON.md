@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `04-01` — Parse synthetic telemetry lines (`lab_04_01_synthetic_log_parse`)

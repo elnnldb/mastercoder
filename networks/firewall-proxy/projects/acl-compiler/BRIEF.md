@@ -4,12 +4,21 @@
 
 Compile YAML-like policy IR into an ordered first-match ACL table with default deny
 
+## Run
+
+```bash
+cd projects/acl-compiler
+cargo test
+```
+
+Authorized lab / defensive config only — synthetic fixtures; no live firewall mutation.
+
 ## Acceptance
 
-- [ ] Tests with `cargo test`
-- [ ] Fail-closed / default-deny respected where applicable
-- [ ] Synthetic fixtures / policy data only — no bypass or live firewall mutation
-- [ ] Ethics: authorized lab / defensive config only
+- [x] Tests with `cargo test`
+- [x] Fail-closed / default-deny respected where applicable
+- [x] Synthetic fixtures / policy data only — no bypass or live firewall mutation
+- [x] Ethics: authorized lab / defensive config only
 
 ## Depends
 

@@ -1,0 +1,9 @@
+[package]
+name = "m15_delivery_call_quality_metrics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

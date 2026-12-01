@@ -7,6 +7,15 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 RAG chunking.
 
+## Diagram
+
+```text
+  query ──► embed ──► retrieve chunks
+                           │
+                           ▼
+                    prompt + context ──► model ──► answer
+```
+
 ## Labs
 
 - `06-01` — Fixed-size chunker (`lab_06_01_fixed_size_chunks`)

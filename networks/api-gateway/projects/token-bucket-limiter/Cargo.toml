@@ -1,0 +1,10 @@
+[package]
+name = "token-bucket-limiter"
+version = "0.1.0"
+edition = "2021"
+description = "Per-key token bucket rate limiter with refill and deny metrics"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

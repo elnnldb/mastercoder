@@ -1,0 +1,10 @@
+[package]
+name = "custody-ledger"
+version = "0.1.0"
+edition = "2021"
+description = "Append-only custody ledger with hash chain verify and transfer gate"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

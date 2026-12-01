@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — secure coding, detection, hardening.
 
+## Diagram
+
+```text
+  asset / DFD
+       │
+       ▼
+  STRIDE / abuse cases
+       │
+       ▼
+  controls → verify in CI / review
+```
+
 ## Labs
 
 - `lab_12_01_mask_pii` — Mask PII fields

@@ -58,6 +58,10 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | IAM / identity | RFC 6749/6750 OAuth; RFC 7519 JWT; OIDC Core; WebAuthn/FIDO2; SAML 2.0; SCIM 7643/7644; NIST SP 800-63 | [`security/iam-identity/REFERENCES.md`](./security/iam-identity/REFERENCES.md) |
 | LLM / AI engineering | OWASP LLM Top 10; NIST AI RMF; JSON Schema; OpenTelemetry GenAI (industry); RAG practice | [`engineering/llm-ai/REFERENCES.md`](./engineering/llm-ai/REFERENCES.md) |
 | Digital forensics | NIST SP 800-86; ISO/IEC 27037; RFC 3227 (high-level); ACPO practice; FAT/NTFS/ext; PCAP; Volatility concepts | [`security/digital-forensics/REFERENCES.md`](./security/digital-forensics/REFERENCES.md) |
+| SQL / RDBMS | SQL standard (high-level); Postgres concepts; ANSI isolation; OWASP SQLi defensive | [`data/sql-rdbms/REFERENCES.md`](./data/sql-rdbms/REFERENCES.md) |
+| Containers / Kubernetes | OCI Image Spec; Kubernetes API; CRI; RBAC | [`systems/containers-k8s/REFERENCES.md`](./systems/containers-k8s/REFERENCES.md) |
+| CI/CD supply chain | SLSA; in-toto; SPDX/CycloneDX; Sigstore; NIST SSDF | [`engineering/cicd-supply-chain/REFERENCES.md`](./engineering/cicd-supply-chain/REFERENCES.md) |
+| WebRTC | RFC 8829 JSEP; RFC 8445 ICE; RFC 3550 RTP; RFC 3711 SRTP; WebRTC W3C | [`networks/webrtc/REFERENCES.md`](./networks/webrtc/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |

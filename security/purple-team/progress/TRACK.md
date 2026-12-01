@@ -65,3 +65,7 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 15 — delivery: after-action report
 - [ ] 15-01 AAR structure
 - [ ] 15-02 AAR completeness gate
+
+## 16 — detection promote / FP loop
+- [ ] 16-01 Staging → prod promote gate
+- [ ] 16-02 FP rate threshold blocks promote

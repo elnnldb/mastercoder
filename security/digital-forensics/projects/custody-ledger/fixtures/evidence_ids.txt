@@ -1,0 +1,4 @@
+# Labeled synthetic evidence IDs only — not real case data.
+EV-SYN-1
+EV-SYN-2
+EV-LAB-DEMO

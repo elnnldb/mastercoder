@@ -48,6 +48,15 @@ Bash arrays need careful expansion. Assoc arrays need Bash 4+.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+arr=(a b c)     ${arr[i]}  "${arr[@]}"
+declare -A map  ${map[key]}
+  (bash/zsh; not POSIX)
+```
+
 ## Labs
 
 - `04-01` — Indexed\n- `04-02` — Associative

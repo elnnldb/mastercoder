@@ -48,6 +48,15 @@ PIPESTATUS diagnoses multi-stage failure. Quote heredoc EOF to freeze expansion.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+cmd1 | cmd2 | cmd3
+  < in   > out   2> err   2>&1
+  tee · here-doc <<EOF
+```
+
 ## Labs
 
 - `05-01` — Pipes\n- `05-02` — Redirects

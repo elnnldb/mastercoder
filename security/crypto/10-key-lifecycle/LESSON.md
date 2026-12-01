@@ -12,6 +12,14 @@ Dual-key verify window during rotation; revoke old.
 2. Drop previous after grace period.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  generate → wrap/store → use → rotate → revoke/destroy
+       │                              │
+       └──── compromise → emergency revoke
+```
+
 ## Labs
 
 - `10-01` / `10-02` — see `src/lab_*.rs`

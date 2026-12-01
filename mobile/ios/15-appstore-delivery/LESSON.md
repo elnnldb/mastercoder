@@ -49,6 +49,18 @@ TestFlight stages are release data — model them before App Review.
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `15-01` — Version/build compare

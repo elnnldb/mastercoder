@@ -14,6 +14,18 @@ Keygen → PKCS#8 persist → sign with CSPRNG nonce → verify with UnparsedPub
 3. Prefer Ed25519 when you control both ends and want simpler misuse resistance.
 4. Teaching stubs that invent ECC arithmetic are **NOT FOR PROD**.
 
+## Diagram
+
+```text
+  inputs (key, msg, nonce)
+       │
+       ▼
+  primitive
+       │
+       ▼
+  tag / ciphertext / shared secret
+```
+
 ## Labs
 
 - `16-01` — P-256 keygen + public-key export

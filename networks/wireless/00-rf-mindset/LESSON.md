@@ -2,6 +2,18 @@
 
 Spectrum, range, and duty cycle are data — not vibes.
 
+## Diagram
+
+```text
+  RF PHY
+       │
+       ▼
+  link / MAC
+       │
+       ▼
+  secure element / app
+```
+
 ## Labs
 
 - `00-01` — Spectrum bins

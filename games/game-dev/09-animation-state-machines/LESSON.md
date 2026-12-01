@@ -6,6 +6,17 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Clip states + transitions.
 
+## Diagram
+
+```text
+  Idle ──► Walk ──► Run
+    ▲        │       │
+    └────────┴───────┘  (transitions on input / events)
+           │
+           ▼
+         Attack / Hit
+```
+
 ## Labs
 
 - `09-01` — Clip states (`lab_09_01_clip_states`)

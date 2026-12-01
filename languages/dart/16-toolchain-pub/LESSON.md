@@ -47,6 +47,14 @@ Pub is a graph solver: fictional SDK lower bounds and sloppy constraints break t
 2. When is JIT preferred over AOT?
 3. Why immutable `LintSet.enable` instead of mutating a shared set?
 
+
+## Diagram
+
+```text
+pubspec.yaml ──▶ pub get ──▶ .dart_tool
+  analyze · format · test · compile
+```
+
 ## Labs
 
 - `16-01` — pubspec deps / SDK

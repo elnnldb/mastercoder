@@ -1,5 +1,8 @@
 # 08 — Background Work Sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 If you cannot teach this module aloud without scrolling, you do not own it yet.
 
 ## Mental model
@@ -49,6 +52,18 @@ cap — battery abuse starts when you ignore both.
 1. What happens on second enqueueUnique with the same name?
 2. When does nextBackoff hit the cap?
 3. Which constraints fail if wifi is down?
+
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
 
 ## Labs
 

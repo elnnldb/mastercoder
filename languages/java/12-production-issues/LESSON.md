@@ -49,6 +49,18 @@ Production fails partially. Bound every remote call with timeouts. Retries need 
 2. What is a bulkhead?
 3. How do you settle a batch with mixed success?
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Labs
 
 - `12-01` — Retry with budget

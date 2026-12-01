@@ -2,6 +2,18 @@
 
 XP bisect harness.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `12-01` — Bisect sim

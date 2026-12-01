@@ -50,6 +50,18 @@ state as a pure function — easy to host-test. Side effects live outside reduce
 2. Is reduce allowed to call the network?
 3. How does Loading become Success?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `11-01` — Clean layers

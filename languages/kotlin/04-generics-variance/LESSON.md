@@ -49,6 +49,15 @@ Kotlin has declaration-site variance: `out T` producers, `in T` consumers. Use `
 2. out vs in in one sentence?
 3. What is Nothing for?
 
+
+## Diagram
+
+```text
+out T (producer/covariant)   in T (consumer/contravariant)
+  List<out T> · Comparator<in T>
+  star projections · reified inline
+```
+
 ## Labs
 
 - `04-01` — Producer out Box

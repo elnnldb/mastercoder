@@ -50,6 +50,18 @@ sketch it as a map, not AndroidX SavedStateHandle, for host tests.
 2. Why is FakeUserRepo enough for lab 04-01?
 3. What survives process death vs config change?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `04-01` — ViewModel + UseCase

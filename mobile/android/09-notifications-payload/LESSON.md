@@ -50,6 +50,18 @@ shows the message — wrong channel means silent or spammy UX.
 2. How do you pick a channel for a given payload?
 3. Why keep parse pure (no Context)?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `09-01` — FCM payload parse

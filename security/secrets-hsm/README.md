@@ -54,6 +54,7 @@ cargo test --workspace --lib
 | 13 | [Rotation dual-write](./13-rotation-dual-write/) | Old+new active window |
 | 14 | [Break-glass audit](./14-break-glass-audit/) | Emergency + mandatory audit |
 | 15 | [Delivery zeroize](./15-delivery-secret-zeroize/) | Zeroize-on-drop + CI scan |
+| 16 | [Dual-reader brownout](./16-dual-reader-brownout/) | Dual-write + stale reader revoke |
 
 ## Rules
 

@@ -10,6 +10,14 @@ Know your standard, feature-test macros, and warning hygiene.
 CMake: cxx_std_20, -Wall -Wextra, optional sanitizers
 ```
 
+
+## Diagram
+
+```text
+CMakeLists ──▶ configure ──▶ generate ──▶ build
+  toolchain file · presets · sanitizers · install
+```
+
 ## Labs
 
 - `14-01` — Feature detection helpers

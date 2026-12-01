@@ -6,6 +6,18 @@
 
 Fail closed: no purple work without written auth + RoE + scope.
 
+## Diagram
+
+```text
+  engagement request
+       │
+       ▼
+  written authorization + scope / RoE
+       │
+       ├── in-scope  → proceed (logging / evidence)
+       └── out-of-scope → STOP
+```
+
 ## Labs
 
 - `00-01` — RoE + written-auth gate (`lab_00_01_roe_gate`)

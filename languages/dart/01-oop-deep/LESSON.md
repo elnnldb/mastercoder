@@ -66,6 +66,15 @@ Answer aloud:
 3. Are extension methods dynamically dispatched?
 4. What breaks if you add a sealed subtype and keep a `_` default arm?
 
+
+## Diagram
+
+```text
+class A extends B implements I with M
+  single inheritance · mixins · interfaces
+  constructors · factories · const
+```
+
 ## Labs
 
 - `01-01` — Constructors & factories

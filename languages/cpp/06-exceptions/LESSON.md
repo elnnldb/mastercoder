@@ -10,6 +10,15 @@ strong: build side state, commit with noexcept swap
 boundary: Result/expected for recoverable parse/domain errors
 ```
 
+
+## Diagram
+
+```text
+throw ──▶ unwind stack (dtors run) ──▶ catch
+  RAII keeps cleanup correct
+  noexcept · exception safety levels (basic/strong)
+```
+
 ## Labs
 
 - `06-01` — Basic / strong exception safety

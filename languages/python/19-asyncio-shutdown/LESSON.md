@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+signal ──▶ loop.stop / cancel tasks
+  TaskGroup shutdown ──▶ await cleanup
+  close transports · flush · exit
+```
+
 ## Labs
 
 - `lab_19_01_cancelled_drain` — CancelledError-aware drain of pending work

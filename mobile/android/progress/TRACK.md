@@ -65,3 +65,7 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 15 — Play Delivery
 - [ ] 15-01 Version codes / bundle
 - [ ] 15-02 Staged rollout
+
+## 16 — Crash symbolicate façade
+- [ ] 16-01 ProGuard/R8 mapping parse
+- [ ] 16-02 Retrace frame / stack

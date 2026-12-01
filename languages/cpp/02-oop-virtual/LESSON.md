@@ -16,6 +16,15 @@ Animal by value    → slice: only base subobject survives
 3. Pure interfaces (`= 0`) are ports — inject fakes in tests (DIP).
 4. `override` catches signature drift at compile time.
 
+
+## Diagram
+
+```text
+Base* p = &Derived{};
+p->f();  ──▶ vptr ──▶ vtable ──▶ Derived::f
+  static type vs dynamic type · override · final
+```
+
 ## Labs
 
 - `02-01` — Virtual dispatch vs slicing

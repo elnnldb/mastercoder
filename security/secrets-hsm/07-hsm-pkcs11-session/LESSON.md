@@ -6,6 +6,19 @@
 
 Open session → login → find key by label (mental model API).
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `07-01` — Open + login session (`lab_07_01_open_login`)

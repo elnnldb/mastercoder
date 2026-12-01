@@ -6,6 +6,15 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 Validation caps / bombs.
 
+## Diagram
+
+```text
+  Max QDCOUNT cap
+       │
+       ▼
+  Option length caps
+```
+
 ## Labs
 
 - `13-01` — Max QDCOUNT cap (`lab_13_01_max_qdcount_cap`)

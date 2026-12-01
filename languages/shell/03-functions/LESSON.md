@@ -48,6 +48,15 @@ Always local. Libraries must be source-safe. Side effects only behind main.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+name() { ...; }
+  $1..$n · "$@" · return / exit
+  local (bash) · subshell ( )
+```
+
 ## Labs
 
 - `03-01` — Functions & locals\n- `03-02` — Source libraries

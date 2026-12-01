@@ -11,6 +11,17 @@ Red → green → refactor. Tests encode the contract; refactor under that safet
 | YAGNI | Second real use before abstraction |
 | Properties | Invariants hold for many inputs (proptest later) |
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `14-01` — TDD fizzbuzz

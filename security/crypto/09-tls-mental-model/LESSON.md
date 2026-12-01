@@ -12,6 +12,18 @@ State machine + transcript; do not invent TLS.
 2. Use rustls / OS TLS — never roll your own handshake.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  Client                         Server
+    │  ClientHello                  │
+    │──────────────────────────────►│
+    │  ServerHello + Cert + Done │
+    │◄──────────────────────────────│
+    │  Finished / app keys          │
+    │◄─────────────────────────────►│
+```
+
 ## Labs
 
 - `09-01` / `09-02` — see `src/lab_*.rs`

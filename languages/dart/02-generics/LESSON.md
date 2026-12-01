@@ -63,6 +63,16 @@ Answer aloud:
 2. When do you put the type parameter on the method vs the class?
 3. Why can you pass `void Function(Animal)` where `void Function(Dog)` is expected?
 
+
+## Diagram
+
+```text
+fn/type <T: Bound>
+       │
+  caller supplies T ──▶ monomorphize / erase
+  variance: producer (out) vs consumer (in)
+```
+
 ## Labs
 
 - `02-01` — Bounds & type params

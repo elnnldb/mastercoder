@@ -6,6 +6,18 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 Content-Type boundary + bomb cap.
 
+## Diagram
+
+```text
+  requirement / problem
+       │
+       ▼
+  ADR (context → decision → consequences)
+       │
+       ▼
+  module boundaries + quality gates
+```
+
 ## Labs
 
 - `04-01` — Boundary parse (`lab_04_01_boundary_parse`)

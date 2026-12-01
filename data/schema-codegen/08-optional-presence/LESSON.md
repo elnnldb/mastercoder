@@ -12,6 +12,18 @@ These labs teach the **compiler pipeline mental model** — they do not replace 
 Cross-link encodings: [`../../data-formats/ASN1_ENCODING.md`](../../data-formats/ASN1_ENCODING.md),
 [`../../data-formats/REFERENCES.md`](../../data-formats/REFERENCES.md).
 
+## Diagram
+
+```text
+  bitstream / boxes
+       │
+       ▼
+  parse headers
+       │
+       ▼
+  access units / frames
+```
+
 ## Labs
 
 - `lab_08_01_optional_to_option` — OPTIONAL → Option

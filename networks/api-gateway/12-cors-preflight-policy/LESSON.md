@@ -6,6 +6,21 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 CORS preflight policy.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `12-01` — Allow origin (`lab_12_01_allow_origin`)

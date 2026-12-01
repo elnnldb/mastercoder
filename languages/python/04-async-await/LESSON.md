@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+async def ──▶ coroutine
+  await ──▶ event loop schedules
+  Task group · gather · cancellation
+```
+
 ## Labs
 
 - `lab_04_01_gather_cancel` — gather, TaskGroup, cancellation

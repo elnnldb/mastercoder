@@ -10,6 +10,18 @@ Adapter per platform
 Command = execute/undo
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 11-01…11-03. InMemory notes; io/web paths; append undo.

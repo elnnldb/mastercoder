@@ -10,6 +10,18 @@ exports, FP workflow, remediation, compliance map, reports, continuous cadence.
 Vendor vocabulary (e.g. scanner repository / export job) is **industry workflow**,
 not product lock-in. Synthetic fixtures only.
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Labs
 
 - `14-01` — Plugin → control id map (`lab_14_01_plugin_control`)

@@ -10,6 +10,15 @@ GlobalKey reaches FormState
 Dispose controllers/focus you own
 ```
 
+## Diagram
+
+```text
+  Element tree
+       │ update with Key
+       ├── same Key → reuse element/state
+       └── new Key → drop old, inflate new
+```
+
 ## Do This
 
 Study 05-01…05-03. Preserve text on swap; validate form; disposedCleanly.

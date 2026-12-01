@@ -11,6 +11,16 @@ realloc(p, n) → may move; old pointer invalid on success
 free(p) → p becomes dangling — do not use
 ```
 
+
+## Diagram
+
+```text
+malloc(n) ──▶ heap block ──▶ use ──▶ free(p)
+                 │
+              realloc / calloc
+  own every block · one free · no use-after-free
+```
+
 ## Labs
 
 - `05-01` — malloc / free ownership

@@ -2,10 +2,30 @@
 
 Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
 
+Producers that outrun consumers fill topics until latency, OOM, or silent drop appears. Backpressure (bounded queues, credits) and a DLQ path keep overload observable instead of melting the broker path under “just retry forever.”
+
 ## Mental model
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
+
+## Diagram
+
+```text
+  producer
+     │  publish (credit / bounded buffer)
+     ▼
+  ┌───────┐
+  │ topic │──► consumer ──► process OK ──► ack / commit
+  └───┬───┘        │
+      │            │ fail / poison / timeout
+      │            ▼
+      │         ┌─────┐
+      │         │ DLQ │  (dead-letter; inspect, don't hot-loop)
+      │         └─────┘
+      │
+      └── when full: drop-oldest / withhold credit  ◄── backpressure
+```
 
 ## Labs
 

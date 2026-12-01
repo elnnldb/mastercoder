@@ -6,6 +6,21 @@
 
 Classify secret vs key vs cert; never log secrets.
 
+## Diagram
+
+```text
+  secret request
+       │
+       ▼
+  HSM / vault seal
+       │
+       ▼
+  short-lived lease
+       │
+       ▼
+  use + renew / revoke
+```
+
 ## Labs
 
 - `00-01` — Secret vs key vs cert (`lab_00_01_secret_vs_key_vs_cert`)

@@ -6,6 +6,19 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Local→world via parent chain.
 
+## Diagram
+
+```text
+           Root
+          /    \
+       ChildA  ChildB
+         │
+       Grandchild
+
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
+
 ## Labs
 
 - `03-01` — Local to world matrix (`lab_03_01_local_world`)

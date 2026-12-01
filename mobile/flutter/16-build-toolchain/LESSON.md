@@ -10,6 +10,18 @@ CI matrix per target
 Size/tree-shake discipline
 ```
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Do This
 
 Study 16-01/16-02; complete 16-03 Answers. Wipe flavorFrom and rebuild.

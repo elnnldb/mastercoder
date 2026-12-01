@@ -2,6 +2,18 @@
 
 Heap corruption detect.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `09-01` — Heap canary detect

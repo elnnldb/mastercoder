@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+threads (shared mem, GIL) │ processes (IPC)
+  concurrent.futures · multiprocessing
+  asyncio for I/O-bound concurrency
+```
+
 ## Labs
 
 - `lab_05_01_thread_safe_counter` — Locks, atomics discipline

@@ -1,6 +1,23 @@
 # 05 — AVCC / HVCC sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
+
+## Diagram
+
+```text
+  sample entry
+       │
+       ▼
+  AVCC / HVCC extradata
+       ├── lengthSizeMinusOne
+       └── NAL arrays (SPS / PPS / VPS…)
+              │
+              ▼
+         length-prefixed NALs in mdat
+```
 
 ## Labs
 

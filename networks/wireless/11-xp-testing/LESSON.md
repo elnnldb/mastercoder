@@ -2,6 +2,15 @@
 
 Golden PDUs and APDUs freeze contracts.
 
+## Diagram
+
+```text
+  Golden ADV
+       │
+       ▼
+  Golden APDU
+```
+
 ## Labs
 
 - `11-01` — Golden ADV

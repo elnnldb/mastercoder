@@ -1,5 +1,8 @@
 # 12 — Profiling counters
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,15 @@ Performance is hierarchy + locality + contention — measure before guessing.
 1. Know the latency ladder before optimizing code.
 2. Batch, coalesce, and keep critical sections short.
 3. Budgets and benches gate delivery (C11 host self-tests).
+
+## Diagram
+
+```text
+  L1 → L2 → L3 → DRAM → disk / net
+   │     (latency grows ~10× each hop)
+
+  VA ──► page tables / TLB ──► PA
+```
 
 ## Labs
 

@@ -12,6 +12,18 @@ Nonce reuse under the same key destroys security for many modes.
 2. Prefer random 96–128-bit nonces or careful counters.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  inputs (key, msg, nonce)
+       │
+       ▼
+  primitive
+       │
+       ▼
+  tag / ciphertext / shared secret
+```
+
 ## Labs
 
 - `06-01` / `06-02` — see `src/lab_*.rs`

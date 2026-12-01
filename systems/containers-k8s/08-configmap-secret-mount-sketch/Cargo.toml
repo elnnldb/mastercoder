@@ -1,0 +1,9 @@
+[package]
+name = "m08_configmap_secret_mount"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

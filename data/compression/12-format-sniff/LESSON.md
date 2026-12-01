@@ -12,6 +12,18 @@ Compressors trade CPU + memory for fewer bits; wrappers add integrity + metadata
 2. Cite the RFC section when parsing wire bytes.
 3. Cap expansion on untrusted input.
 
+## Diagram
+
+```text
+  input symbols
+       │ model (freq / dict / matches)
+       ▼
+  entropy / LZ coder ──► compact bitstream
+       │
+       ▼
+  decoder reconstructs (lossless sketch)
+```
+
 ## Labs
 
 - `12-01` — Magic detect

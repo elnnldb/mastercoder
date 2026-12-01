@@ -13,6 +13,7 @@
 | 10 a11y / l10n | HIG Accessibility; [WCAG 2.2](https://www.w3.org/TR/WCAG22/) as cross-ref | VoiceOver expectations |
 | 13 Security | ATS docs; Keychain; Local Authentication | |
 | 15 App Store | [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/) | Shipping gate |
+| 16 Crash symbolicate | Apple crash / dSYM docs (industry) | Address→symbol façade (sketch) |
 | Privacy | App Privacy Details / Nutrition Labels docs; [GDPR](https://gdpr.eu/) when applicable | Policy + engineering |
 | Language floor | Sibling [`swift/REFERENCES.md`](../../languages/swift/REFERENCES.md) | |
 

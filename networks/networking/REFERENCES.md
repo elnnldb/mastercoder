@@ -26,5 +26,6 @@ Links prefer public landing pages ([IETF Datatracker](https://datatracker.ietf.o
 | `14-production-partial-fail` | Industry practice; TCP reassembly concepts in [RFC 9293](https://datatracker.ietf.org/doc/html/rfc9293) | Budgets and partial assembly |
 | `15-security-spoof-detect` | [BCP 38 / RFC 2827](https://datatracker.ietf.org/doc/html/rfc2827); [RFC 3704](https://datatracker.ietf.org/doc/html/rfc3704) | Ingress filtering / anti-spoof guidance |
 | `16-delivery-observability` | [RFC 5424](https://datatracker.ietf.org/doc/html/rfc5424) (syslog); OpenTelemetry (industry) | Metrics/spans often industry specs |
+| `17-tls-pin-rotation-drill` | [RFC 7469](https://datatracker.ietf.org/doc/html/rfc7469) (pin concepts); [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) TLS 1.3 | SPKI allowlist + rotation window (sketch) |
 
 When a row says **industry practice**, there is no single IETF/ISO document that fully specifies the lab—use the closest normative source and document assumptions.

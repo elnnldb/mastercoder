@@ -2,6 +2,17 @@
 
 Parse beacons/probes; detect RSN headers only.
 
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
+
 ## Labs
 
 - `05-01` — Beacon parse

@@ -31,6 +31,15 @@ Name hooks after **behavior**, return stable APIs, document cleanup semantics.
 
 Practice `createPortal` + `Suspense`/`use(promise)` with a deferred resource — the loading fallback must appear while the promise is pending.
 
+
+## Diagram
+
+```text
+Context · memo · Suspense · portals
+  render phase vs commit phase
+  concurrent features · transitions
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

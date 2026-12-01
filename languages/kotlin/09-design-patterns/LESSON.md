@@ -49,6 +49,17 @@ Patterns are shared vocabulary. Use factories for construction seams, observers 
 2. When Command?
 3. Observer leak mode?
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `09-01` — Factory parsers

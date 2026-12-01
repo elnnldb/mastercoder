@@ -6,6 +6,18 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Prefab template → spawn entities.
 
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
+
 ## Labs
 
 - `12-01` — Prefab template (`lab_12_01_prefab_template`)

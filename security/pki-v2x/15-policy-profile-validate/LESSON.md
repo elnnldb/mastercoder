@@ -6,6 +6,21 @@
 
 Profile gate: keyUsage + EKU + validity window.
 
+## Diagram
+
+```text
+  Root CA (trust anchor)
+       │ signs
+       ▼
+  Intermediate CA
+       │ signs
+       ▼
+  End-entity cert (SAN / EKU)
+       │
+       ▼
+  Verifier: path build + revoke check + purpose
+```
+
 ## Labs
 
 - `15-01` — keyUsage + EKU gate (`lab_15_01_key_usage_eku_gate`)

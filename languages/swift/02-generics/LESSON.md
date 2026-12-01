@@ -6,6 +6,16 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+fn/type <T: Bound>
+       │
+  caller supplies T ──▶ monomorphize / erase
+  variance: producer (out) vs consumer (in)
+```
+
 ## Labs
 
 - `Lab0201GenericStack` — Generic Stack

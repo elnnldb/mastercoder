@@ -49,6 +49,15 @@ Kotlin blends OOP and FP: data classes for values, sealed hierarchies for algebr
 2. When extension over member?
 3. let vs also?
 
+
+## Diagram
+
+```text
+data class · sealed · object
+  higher-order functions · extension functions
+  OOP structure + FP transforms
+```
+
 ## Labs
 
 - `01-01` — Sealed result + when

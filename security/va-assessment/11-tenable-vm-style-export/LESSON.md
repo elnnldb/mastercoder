@@ -10,6 +10,17 @@ exports, FP workflow, remediation, compliance map, reports, continuous cadence.
 Vendor vocabulary (e.g. scanner repository / export job) is **industry workflow**,
 not product lock-in. Synthetic fixtures only.
 
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
+
 ## Labs
 
 - `11-01` — UUID export job sketch (`lab_11_01_export_job`)

@@ -1,10 +1,25 @@
 # 10 — Audio bus sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal) is out of scope for labs.
 
 ## Mental model
 
 Gain + priority ducking as data.
+
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
 
 ## Labs
 

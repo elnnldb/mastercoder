@@ -6,6 +6,19 @@
 
 Sensitive and extractable flags gate what operations are allowed.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `08-01` — Sensitive flag gate (`lab_08_01_sensitive_flag`)

@@ -6,6 +6,18 @@
 
 Stage labels + backups/IR. Never ransomware source or encryptors.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `06-01` — Ransomware-like stage model (no malware) (`lab_06_01_stage_model`)

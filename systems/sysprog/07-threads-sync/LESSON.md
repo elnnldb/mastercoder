@@ -12,6 +12,18 @@ Mutex exclusive; condvar wait/signal; atomics for lock-free counters.
 2. Condvar: wait in a while loop (spurious wakeups).
 3. Memory order matters for atomics.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `07-01` — Mutex counter

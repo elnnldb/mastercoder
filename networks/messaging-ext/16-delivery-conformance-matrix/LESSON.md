@@ -6,6 +6,13 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 Protocol coverage checklist gate.
 
+## Diagram
+
+```text
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
+
 ## Labs
 
 - `16-01` — Coverage checklist (`lab_16_01_coverage_checklist`)

@@ -6,6 +6,18 @@ Host-testable messaging-ext **core** (authorized lab / interop only). Specs are 
 
 need-more-bytes across protocols.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
+
 ## Labs
 
 - `15-01` — Need-more-bytes (`lab_15_01_need_more_bytes`)

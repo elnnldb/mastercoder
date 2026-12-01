@@ -1,5 +1,8 @@
 # 13 — Security Keystore Sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 If you cannot teach this module aloud without scrolling, you do not own it yet.
 
 ## Mental model
@@ -49,6 +52,17 @@ bytes. Never commit real key material; never skip the port.
 1. What does seal/unseal round-trip prove?
 2. Why is Keystore behind SecureStore?
 3. What do you do when integrity fails?
+
+## Diagram
+
+```text
+  kernel / peer ── signal ──► process
+                                 │
+                    blocked? ──yes──► pending queue
+                       │ no
+                       ▼
+                    handler / default / ignore
+```
 
 ## Labs
 

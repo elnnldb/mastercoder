@@ -1,5 +1,8 @@
 # 10 — Observability & SRE sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,18 @@ Architecture is reversible decisions + feedback loops, not framework fashion.
 1. Write acceptance criteria before code.
 2. Boundaries beat cleverness; measure coupling.
 3. Production feedback (SLOs, incidents) closes the loop.
+
+## Diagram
+
+```text
+  MAJOR.MINOR.PATCH
+       │
+       ├── MAJOR: breaking
+       ├── MINOR: additive compat
+       └── PATCH: fix compat
+
+  public surface ⊆ semver contract
+```
 
 ## Labs
 

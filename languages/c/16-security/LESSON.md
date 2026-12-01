@@ -3,6 +3,17 @@
 Treat all external input as hostile. Bounds-check copies. Cap lengths. Never trust
 NUL-terminated attacker data.
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `16-01` — Bounds-checked copy

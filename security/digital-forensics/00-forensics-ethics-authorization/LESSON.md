@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  engagement request
+       │
+       ▼
+  written authorization + scope / RoE
+       │
+       ├── in-scope  → proceed (logging / evidence)
+       └── out-of-scope → STOP
+```
+
 ## Labs
 
 - `00-01` — Legal authority gate (`lab_00_01_legal_authority_gate`)

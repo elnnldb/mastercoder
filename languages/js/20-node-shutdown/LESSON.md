@@ -18,6 +18,15 @@ reject new work while draining
 - Unit tests inject abort — do not rely on real SIGTERM in vitest.
 - Always remove signal listeners in tests to avoid process listener leaks.
 
+
+## Diagram
+
+```text
+SIGINT/SIGTERM ──▶ stop accepting
+       │
+  drain in-flight ──▶ close servers/DB ──▶ exit
+```
+
 ## Labs
 
 - `20-01` — Process-signal → AbortSignal façade

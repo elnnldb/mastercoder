@@ -1,10 +1,25 @@
 # 10 — XMPP stanza sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 message / presence / iq stanza classify + attrs.
+
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
 
 ## Labs
 

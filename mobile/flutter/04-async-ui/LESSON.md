@@ -10,6 +10,15 @@ StreamBuilder owns subscription UI
 Cancel timers/subs in dispose
 ```
 
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
+
 ## Do This
 
 Study 04-01…04-03. Prove createCount stays 1; stream ticks; timer cancels.

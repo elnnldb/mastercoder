@@ -49,6 +49,15 @@ bounded wildcards · capture helpers
 2. State PECS in one sentence.
 3. What does erasure erase?
 
+
+## Diagram
+
+```text
+List<? extends T>  // producer → get T
+List<? super T>    // consumer → add T
+  PECS · erasure at runtime · bridges
+```
+
 ## Labs
 
 - `02-01` — PECS copy

@@ -50,6 +50,13 @@ with the process.
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  UIApplication states
+  NotRunning → Inactive → Active → Background → Suspended
+```
+
 ## Labs
 
 - `01-01` — Scene phase state machine

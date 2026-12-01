@@ -48,6 +48,18 @@ Retries need caps. Batches must settle partial success and report failures.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Labs
 
 - `11-01` — Retry backoff\n- `11-02` — Partial settle

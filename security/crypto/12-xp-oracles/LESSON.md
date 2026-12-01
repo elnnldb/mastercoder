@@ -12,6 +12,12 @@ Property: open(seal(m))==m; tamper fails.
 2. Prefer property checks on AEAD contracts.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  see `src/lab_*.rs`
+```
+
 ## Labs
 
 - `12-01` / `12-02` — see `src/lab_*.rs`

@@ -1,6 +1,21 @@
 # 11 — Time-travel journal
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Time-travel journal.
+
+## Diagram
+
+```text
+  bitstream / boxes
+       │
+       ▼
+  parse headers
+       │
+       ▼
+  access units / frames
+```
 
 ## Labs
 

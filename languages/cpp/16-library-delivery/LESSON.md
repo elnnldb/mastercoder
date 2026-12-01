@@ -10,6 +10,16 @@ major bump on break; minor on additive; patch on fix
 ABI: layout/calling convention — version shared libs deliberately
 ```
 
+
+## Diagram
+
+```text
+src ──▶ build ──▶ package ──▶ registry
+                 │         │
+              version    API surface
+              semver     (public vs internal)
+```
+
 ## Labs
 
 - `16-01` — Minimal public surface

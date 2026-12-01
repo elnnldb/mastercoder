@@ -24,6 +24,7 @@ Primary portals: [ISO](https://www.iso.org/), [IEEE Standards](https://standards
 | 13-production-incidents-postmortem | [ITIL](https://www.axelos.com/certifications/itil-service-management) Incident Management (light); SRE postmortems (Google, industry) | Incident process; blameless learning |
 | 14-team-practices-xp | Extreme Programming Explained (Beck, industry) | Pairing, feedback loops, sustainable pace |
 | 15-delivery-platform-think | [ITIL](https://www.axelos.com/certifications/itil-service-management) (light); Team Topologies (Skelton/Pais, industry) | Service catalog / platform-as-product thinking |
+| 16-otlp-exporter-facade | [OpenTelemetry Specification](https://opentelemetry.io/docs/specs/otel/) / OTLP exporter concepts | Batch export + retry; fail-closed endpoint (sketch) |
 
 ## Cross-cutting
 

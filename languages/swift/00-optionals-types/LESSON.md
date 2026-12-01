@@ -6,6 +6,14 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+T? ──▶ if let / guard let / ?? / ! ──▶ T
+  Optional is an enum: .some / .none
+```
+
 ## Labs
 
 - `Lab0001Optionals` — Optional binding, map, nil coalescing

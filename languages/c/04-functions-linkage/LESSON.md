@@ -11,6 +11,17 @@ internal linkage  →  static — invisible to linker from other TUs
 fn pointer        →  address of code + calling convention
 ```
 
+
+## Diagram
+
+```text
+translation unit A          translation unit B
+  static f() (internal)       extern g() (external)
+  ─────────                   ─────────
+link: resolve symbols → one definition (ODR-ish)
+  header: declarations · .c: definitions
+```
+
 ## Labs
 
 - `04-01` — static helpers & encapsulation

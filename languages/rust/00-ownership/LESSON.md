@@ -23,6 +23,15 @@ Value → single owner → move transfers ownership → drop at end of owner sco
 - Prefer borrowing in APIs; take `String`/`Vec` only when you need to own or mutate storage.
 - Use `std::mem::take` / `replace` for partial moves out of structs.
 
+
+## Diagram
+
+```text
+Value → single owner → move transfers ownership → drop
+       ↘ shared &T   (aliasing, no mutation)
+       ↘ unique &mut T (mutation, no aliasing)
+```
+
 ## Labs
 
 - `00-01` — Move semantics & partial moves

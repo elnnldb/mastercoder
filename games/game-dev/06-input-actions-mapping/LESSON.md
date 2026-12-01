@@ -6,6 +6,18 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Raw key → Action enum → pressed/just.
 
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
+
 ## Labs
 
 - `06-01` — Raw key → Action (`lab_06_01_raw_to_action`)

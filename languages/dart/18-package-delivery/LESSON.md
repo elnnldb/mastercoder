@@ -47,6 +47,16 @@ Semver priority: **breaking > feature > fix**. Major resets lower digits because
 2. Why minimize `export`?
 3. What three signals make `PubHygiene.isReady` true?
 
+
+## Diagram
+
+```text
+src ──▶ build ──▶ package ──▶ registry
+                 │         │
+              version    API surface
+              semver     (public vs internal)
+```
+
 ## Labs
 
 - `18-01` — Semver Dart APIs

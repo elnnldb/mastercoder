@@ -1,5 +1,8 @@
 # 05 — File I/O / nonblock sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,18 @@ Blocking I/O stalls threads; O_NONBLOCK + poll/select yields readiness.
 1. EAGAIN/EWOULDBLOCK are normal under nonblock.
 2. select FD_SETSIZE limits; prefer poll.
 3. True AIO/io_uring is Linux-specific — sketch only.
+
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
 
 ## Labs
 

@@ -39,6 +39,17 @@ XP is a **delivery discipline**, not a language feature. Experts ship with feedb
 - Errors typed and logged at boundaries
 - Perf considered if on a hot path
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Pair · CI · Small steps · Collective ownership
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

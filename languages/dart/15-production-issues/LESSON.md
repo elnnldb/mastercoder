@@ -51,6 +51,18 @@ Batches that use all-or-nothing APIs invent whole-job outcomes. `settleAll` retu
 2. Why jitter on retry?
 3. When is local CPU correct and isolate offload wrong?
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Labs
 
 - `15-01` — Cancel without leaks

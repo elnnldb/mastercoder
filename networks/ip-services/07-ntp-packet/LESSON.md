@@ -6,6 +6,19 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 NTP packet.
 
+## Diagram
+
+```text
+  Client                              Service
+  │                                   │
+  │  query / request
+  │──────────────────────────►│
+  │                                   │
+  │  reply / response
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `07-01` — LI / VN / mode (`lab_07_01_li_vn_mode`)

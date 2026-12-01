@@ -6,6 +6,21 @@
 
 Map SAML NameID to OIDC sub; restrict audience so foreign assertions cannot wander.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `15-01` — NameID → sub mapping (`lab_15_01_nameid_sub_map`)

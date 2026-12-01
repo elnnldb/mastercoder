@@ -12,6 +12,17 @@ Abstract reactor: register FD, wait for events. kqueue on Darwin; poll fallback 
 2. Level-triggered is safer to start.
 3. Edge-triggered needs careful drain loops.
 
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
+
 ## Labs
 
 - `06-01` — Reactor register/wait

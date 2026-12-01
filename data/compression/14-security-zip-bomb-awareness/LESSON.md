@@ -12,6 +12,18 @@ Compressors trade CPU + memory for fewer bits; wrappers add integrity + metadata
 2. Enforce absolute max_out and max ratio.
 3. Fail closed on untrusted streams.
 
+## Diagram
+
+```text
+  input symbols
+       │ model (freq / dict / matches)
+       ▼
+  entropy / LZ coder ──► compact bitstream
+       │
+       ▼
+  decoder reconstructs (lossless sketch)
+```
+
 ## Labs
 
 - `14-01` — Max output cap

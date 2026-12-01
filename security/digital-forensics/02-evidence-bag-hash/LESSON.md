@@ -6,6 +6,14 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  message ──► H ──► digest
+                 │
+                 └── integrity / fingerprint (not encryption)
+```
+
 ## Labs
 
 - `02-01` — SHA-256 bag digest (`lab_02_01_sha256_bag_digest`)

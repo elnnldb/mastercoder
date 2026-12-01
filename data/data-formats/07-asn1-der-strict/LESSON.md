@@ -60,6 +60,18 @@ Encode each element in DER, then sort the encodings as **unsigned octet strings*
 
 Teaching DER as “just TLV” is wrong. DER is **policy on top of BER TLV**. Labs here enforce the gates you need before trusting a hash over ASN.1: reject indefinite, enforce shortest length, check INTEGER minimal form, and optionally verify SET OF order.
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_07_01_reject_indefinite` — DER gate: indefinite length → error

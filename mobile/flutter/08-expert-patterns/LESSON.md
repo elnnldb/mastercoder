@@ -10,6 +10,18 @@ InheritedNotifier
 OverlayEntry lifecycle
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 08-01…08-03. Loading shell; CounterScope; Show/Hide menu.

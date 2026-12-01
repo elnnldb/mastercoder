@@ -2,9 +2,34 @@
 
 Host-testable messaging **core** (authorized lab / interop only). Specs are industry references.
 
+SMPP sessions bind, submit messages, and receive delivery receipts (DLRs) as length-prefixed PDUs. Misreading `command_length` / `sequence_number` desyncs the stream; real SMS gateways then drop binds or mis-correlate DLRs under load.
+
 ## Mental model
 
 command_length / command_id / command_status / sequence_number.
+
+## Diagram
+
+```text
+  ESME                              SMSC
+    │                                 │
+    │  bind_transmitter / receiver    │
+    │────────────────────────────────►│
+    │  bind_resp (status=OK)          │
+    │◄────────────────────────────────│
+    │                                 │
+    │  submit_sm (seq=N)              │
+    │────────────────────────────────►│
+    │  submit_sm_resp (message_id)    │
+    │◄────────────────────────────────│
+    │                                 │
+    │  deliver_sm (DLR, seq=M)        │
+    │◄────────────────────────────────│
+    │  deliver_sm_resp                │
+    │────────────────────────────────►│
+
+  PDU header: | length | command_id | status | sequence |
+```
 
 ## Labs
 

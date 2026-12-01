@@ -6,6 +6,19 @@
 
 During rotation, seal with current; verify with current+previous.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `13-01` — Dual-active key window (`lab_13_01_dual_active_window`)

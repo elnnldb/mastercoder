@@ -6,6 +6,21 @@
 
 SNI allowlist / cipher policy as data.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `09-01` — SNI allowlist policy data (`lab_09_01_sni_allowlist`)

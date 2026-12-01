@@ -16,6 +16,18 @@ This module is checklists + tables — no attack implementations.
 4. ECDSA nonce reuse is catastrophic — use libraries that handle nonce generation.
 5. Small-subgroup concerns: use libraries that clamp / validate (do not DIY attacks).
 
+## Diagram
+
+```text
+  inputs (key, msg, nonce)
+       │
+       ▼
+  primitive
+       │
+       ▼
+  tag / ciphertext / shared secret
+```
+
 ## Labs
 
 - `19-01` — curve choice matrix (data + tests)

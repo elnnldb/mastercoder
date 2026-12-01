@@ -6,6 +6,19 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 bind_transmitter C-octet fields for ESME bind.
 
+## Diagram
+
+```text
+  ESME                                SMSC
+  │                                   │
+  │  bind_* / submit_sm / enquire_link
+  │──────────────────────────►│
+  │                                   │
+  │  *_resp (status, message_id)
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `02-01` — Bind transmitter fields (`lab_02_01_bind_transmitter_fields`)

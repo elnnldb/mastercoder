@@ -6,6 +6,18 @@
 
 Hygiene checks only. Never IMDS abuse or token-stealing recipes.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `08-01` — IMDSv2 hygiene checks (`lab_08_01_imdsv2_hygiene`)

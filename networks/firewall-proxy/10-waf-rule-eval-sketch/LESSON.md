@@ -1,10 +1,25 @@
 # 10 — signature id match on synthetic request fields
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 **DEFENSIVE / AUTHORIZED LAB ONLY — host-testable rule engines and proxy pipeline sketches. No exploit/bypass PoCs; no live nftables/iptables mutation.**
 
 ## Mental model
 
 signature id match on synthetic request fields.
+
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
 
 ## Labs
 

@@ -18,5 +18,6 @@
 | `13-tabletop-exercise-runner` | IR tabletop practice; NIST 800-61 | Facilitator + injects |
 | `14-metrics-mttDetect-mttContain` | **NIST CSF**; SOC metrics practice | MTTD / MTTC |
 | `15-delivery-after-action-report` | NIST SP 800-61 lessons learned | AAR completeness |
+| `16-detection-promote-fp-loop` | Detection eng practice; Sigma-like lifecycle | Stage → FP gate → prod |
 
 Primary anchors: **MITRE ATT&CK**, **NIST SP 800-61**, **Cyber Kill Chain**, **PTES**, **NIST Cybersecurity Framework (CSF)**.

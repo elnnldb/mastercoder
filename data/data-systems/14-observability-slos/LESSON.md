@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
 
+## Diagram
+
+```text
+  MAJOR.MINOR.PATCH
+       │
+       ├── MAJOR: breaking
+       ├── MINOR: additive compat
+       └── PATCH: fix compat
+
+  public surface ⊆ semver contract
+```
+
 ## Labs
 
 - `lab_14_01_histogram_slo` — Latency histogram for SLO

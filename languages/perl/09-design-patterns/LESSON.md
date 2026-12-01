@@ -48,6 +48,17 @@ Factories isolate selection. Middleware composes cross-cuts without decorator ex
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `09-01` — Factory parsers\n- `09-02` — Middleware

@@ -70,6 +70,10 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 16-01 Metric counters
 - [ ] 16-02 Trace span id
 
+## 17 — TLS pin rotation drill
+- [ ] 17-01 Pin set validate (SPKI sha256)
+- [ ] 17-02 Rotation window old+new
+
 - [ ] mini-pcap-toolkit
 - [ ] lpm-router
 - [ ] dns-qname-tool

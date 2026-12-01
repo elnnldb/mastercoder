@@ -11,6 +11,17 @@ Memory safety ≠ application security. Experts still bound, validate, and redac
 - **Unsafe:** audit every block; minimize surface.
 - **Supply chain:** lockfiles, `cargo audit` / `cargo deny` in CI.
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `17-01` — Length-prefixed frame + max size

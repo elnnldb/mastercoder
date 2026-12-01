@@ -12,6 +12,17 @@ HMAC provides authenticity with a key; compare in constant time.
 2. Prefer vetted libraries for production.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  message ║ key
+       │
+       ▼
+  HMAC / MAC ──► tag
+       │
+  verify: recompute + const-time compare
+```
+
 ## Labs
 
 - `02-01` / `02-02` — see `src/lab_*.rs`

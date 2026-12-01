@@ -12,6 +12,19 @@ Envelope: KMS wraps DEK; DEK encrypts data.
 2. Use cloud KMS / HSM APIs in production — this is a local sketch.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `15-01` / `15-02` — see `src/lab_*.rs`

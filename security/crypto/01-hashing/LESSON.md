@@ -12,6 +12,14 @@ Hash digests detect change; they are not MACs (no key).
 2. Prefer `ring` / OS crypto for production.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  message ──► H ──► digest
+                 │
+                 └── integrity / fingerprint (not encryption)
+```
+
 ## Labs
 
 - `01-01` / `01-02` — see `src/lab_*.rs`

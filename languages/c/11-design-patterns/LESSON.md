@@ -3,6 +3,17 @@
 Patterns that earn their keep: **opaque handles**, **vtable objects**, builders
 as staged init. Skip pattern theater.
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `11-01` — Opaque handle

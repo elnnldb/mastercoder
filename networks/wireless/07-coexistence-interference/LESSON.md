@@ -2,6 +2,18 @@
 
 Duty-cycle collisions and quiet-channel selection.
 
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
+
 ## Labs
 
 - `07-01` — Collision sim

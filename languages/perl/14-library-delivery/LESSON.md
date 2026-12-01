@@ -48,6 +48,16 @@ Export is the contract. Deprecate with warn-once aliases and a removal version.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+src ──▶ build ──▶ package ──▶ registry
+                 │         │
+              version    API surface
+              semver     (public vs internal)
+```
+
 ## Labs
 
 - `14-01` — API surface\n- `14-02` — Deprecation

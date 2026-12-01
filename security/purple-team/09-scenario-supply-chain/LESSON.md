@@ -6,6 +6,14 @@
 
 Integrity detections. Never malicious package construction.
 
+## Diagram
+
+```text
+  message ──► H ──► digest
+                 │
+                 └── integrity / fingerprint (not encryption)
+```
+
 ## Labs
 
 - `09-01` — Dependency lock / hash integrity (`lab_09_01_dependency_integrity`)

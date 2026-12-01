@@ -48,6 +48,15 @@ local $@ around eval. Carp for caller context. Structured log fields beat string
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+eval { ... }; if ($@) { ... }
+  die / croak · Try::Tiny
+  check return + $! for system calls
+```
+
 ## Labs
 
 - `06-01` — Eval try\n- `06-02` — Carp & log

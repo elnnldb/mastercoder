@@ -49,6 +49,15 @@ Unbounded queues hide overload until OOM. Bounded channels make producers suspen
 2. How does cancel reach the producer?
 3. Rendezvous vs buffered channel?
 
+
+## Diagram
+
+```text
+producer Flow ──▶ buffer/conflate ──▶ collector
+  Channel: rendezvous / buffered / unlimited
+  slow consumer → apply strategy
+```
+
 ## Labs
 
 - `15-01` — Channel capacity / buffer

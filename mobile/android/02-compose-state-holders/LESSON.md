@@ -50,6 +50,18 @@ not duplicate. Host tests assert holder transitions without a Compose runtime.
 2. What is an Intent in this holder pattern?
 3. When should derived state recompute?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `02-01` — State holder

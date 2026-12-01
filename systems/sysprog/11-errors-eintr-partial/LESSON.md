@@ -12,6 +12,18 @@ Syscalls can return EINTR or transfer fewer bytes than requested.
 2. write_full / read_full helpers.
 3. Distinguish short I/O from EOF.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `11-01` — read_full / write_full

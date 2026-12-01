@@ -12,6 +12,18 @@ Table-driven contracts; subprocess harnesses for fork/exec behavior.
 2. Don't weaken asserts to go green.
 3. Isolate side effects (temp dirs, sockets).
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `13-01` — Table-driven codes

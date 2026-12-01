@@ -49,6 +49,18 @@ Breakers stop calling a dying dependency after a threshold, then half-open to pr
 2. What exception does withTimeout throw?
 3. Why per-dependency breakers?
 
+
+## Diagram
+
+```text
+call downstream
+       │
+       ├─ success ──▶ ok
+       ├─ timeout ──▶ fail fast
+       ├─ errors  ──▶ circuit: closed→open→half-open
+       └─ overload──▶ bulkhead / rate limit
+```
+
 ## Labs
 
 - `16-01` — Circuit breaker

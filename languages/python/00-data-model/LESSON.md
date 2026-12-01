@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+obj.attr ──▶ __getattribute__ / descriptors
+  x + y ──▶ __add__ / __radd__
+  protocols: iterable, context, awaitable
+```
+
 ## Labs
 
 - `lab_00_01_equality_hash` — Equality, hashing, and identity

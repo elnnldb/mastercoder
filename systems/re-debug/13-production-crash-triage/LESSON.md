@@ -2,6 +2,18 @@
 
 Crash triage.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `13-01` — Crash signature

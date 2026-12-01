@@ -6,6 +6,17 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
+
 ## Labs
 
 - `13-01` — Facilitator checklist (`lab_13_01_facilitator_checklist`)

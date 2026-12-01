@@ -9,6 +9,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 This track is **authorized assessment methodology for defenders** — never an exploit kit.
 
+## Diagram
+
+```text
+  acquire image
+       │
+       ▼
+  verify hash
+       │
+       ▼
+  parse / carve / timeline
+```
+
 ## Labs
 
 - `lab_05_01_finding_struct` — Finding record (title/severity/evidence/remediation)

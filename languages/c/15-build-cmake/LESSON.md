@@ -3,6 +3,16 @@
 Feature macros toggle optional code. CMake (or Make) encodes targets, includes,
 and install rules. Labs stay self-contained — no network fetches.
 
+
+## Diagram
+
+```text
+CMakeLists ──▶ configure ──▶ generate ──▶ build
+                    │              │
+                 options        ninja/make
+                 find_package   install/export
+```
+
 ## Labs
 
 - `15-01` — Feature macros

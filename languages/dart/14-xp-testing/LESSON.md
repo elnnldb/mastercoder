@@ -57,6 +57,17 @@ lock behavior callers care about.
 2. Name a pattern you almost added too early.
 3. What is the *second* real use signal for extracting a seam?
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `14-01` — TDD kata

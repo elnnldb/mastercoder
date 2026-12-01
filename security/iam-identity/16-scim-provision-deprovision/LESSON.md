@@ -6,6 +6,19 @@
 
 SCIM user lifecycle: create → patch → delete (or deactivate); invalid transitions fail closed.
 
+## Diagram
+
+```text
+  field device / PLC
+       │ telemetry / control
+       ▼
+  gateway / broker
+       │
+       ▼
+  historian / cloud / HMI
+  (IT/OT boundary + safety interlocks)
+```
+
 ## Labs
 
 - `16-01` — Create + patch (`lab_16_01_create_patch`)

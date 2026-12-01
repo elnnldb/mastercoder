@@ -12,6 +12,17 @@ C calls into .S under AAPCS64; registers and stack are the ABI contract.
 2. Keep SP 16-byte aligned across calls.
 3. Darwin C symbols need `_` in `.S`.
 
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
+
 ## Labs
 
 - `14-01` — Stable struct layout

@@ -39,6 +39,18 @@ Every long job needs: `jobId`, `phase`, `counts`, `durationMs`, `error.code`, ou
 
 Implement: stale-guard, partial-fail batch, retry/backoff, batch-vs-N+1, worker-pool (15-05), **HTTP cache/revalidate** (15-06), **streaming line parse** (15-07) for multi‑MB logs/reports.
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

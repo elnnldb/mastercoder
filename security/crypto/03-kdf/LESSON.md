@@ -12,6 +12,18 @@ Slow KDFs harden password verifiers; salts are mandatory.
 2. Prefer Argon2id / vetted libs with audited parameters in production.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  inputs (key, msg, nonce)
+       │
+       ▼
+  primitive
+       │
+       ▼
+  tag / ciphertext / shared secret
+```
+
 ## Labs
 
 - `03-01` / `03-02` — see `src/lab_*.rs`

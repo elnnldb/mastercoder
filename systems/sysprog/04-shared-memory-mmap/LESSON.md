@@ -12,6 +12,18 @@ mmap maps pages; MAP_SHARED + fork shares mutations; file-backed persists.
 2. Alignment and page size matter for offsets.
 3. Race without sync — shared memory is not a queue.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `04-01` — Anonymous shared mmap

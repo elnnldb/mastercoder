@@ -25,6 +25,15 @@ Implement `Display` + `Error`. Prefer enums over string errors. Preserve `source
 
 Libraries often use `thiserror`; apps often use `anyhow` at the edge — know both, choose deliberately.
 
+
+## Diagram
+
+```text
+Result<T,E> ──▶ ? propagates
+  map_err · context · thiserror/anyhow
+  panic for bugs; Result for expected failure
+```
+
 ## Labs
 
 - `06-01` — Typed `AppError` + `find_scan`

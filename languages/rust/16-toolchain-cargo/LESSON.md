@@ -19,6 +19,14 @@ profiles → opt-level, LTO, strip, debuginfo
 | LTO | Release size/perf; cost = link time |
 | strip | Smaller binaries; worse native backtraces |
 
+
+## Diagram
+
+```text
+Cargo.toml ──▶ cargo build/test/clippy
+  features · workspaces · profiles
+```
+
 ## Labs
 
 - `16-01` — Backend switch (feature mindset)

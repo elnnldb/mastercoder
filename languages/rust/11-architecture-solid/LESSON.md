@@ -18,6 +18,18 @@ Rust has no inheritance hierarchy. **Traits are ports.** Structs are adapters. C
 - Inject stores via traits.  
 - Feature-gate adapters.
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `11-01` SRP + DIP archive service  

@@ -6,6 +6,19 @@
 
 Apps encrypt via transit key id; ciphertext is an envelope, not raw key use.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `05-01` — Encrypt request via transit key id (`lab_05_01_encrypt_via_key_id`)

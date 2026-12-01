@@ -10,6 +10,15 @@ Named routes / onGenerateRoute
 Deep link = Uri + allowlist
 ```
 
+## Diagram
+
+```text
+  Navigator / Router
+       │ push / pop / deep link
+       ▼
+  stack: [A, B, C]  ← top visible
+```
+
 ## Do This
 
 Study 03-01…03-03. Push/pop hello; 404 unknown; reject evil hosts.

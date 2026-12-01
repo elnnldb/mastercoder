@@ -17,6 +17,18 @@ object  ←── &obj ──  pointer value (address)
 3. Aliasing through incompatible types can be UB (see module 09).
 4. A null pointer must not be dereferenced; check at boundaries.
 
+
+## Diagram
+
+```text
+  stack                     heap
+┌─────────┐              ┌─────────┐
+│  int x  │◀── &x ── ptr │  block  │
+│  ptr ───┼──────────────▶│  ...    │
+└─────────┘              └─────────┘
+  *ptr = value · ptr++ moves by sizeof(*ptr)
+```
+
 ## Labs
 
 - `01-01` — Pointer basics & swap

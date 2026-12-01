@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — Secure SDLC gates, reviews, and response — never exploit kits.
 
+## Diagram
+
+```text
+  asset / DFD
+       │
+       ▼
+  STRIDE / abuse cases
+       │
+       ▼
+  controls → verify in CI / review
+```
+
 ## Labs
 
 - `lab_13_01_gate_aggregator` — Gate aggregator

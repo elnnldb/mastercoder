@@ -1,6 +1,21 @@
 # 08 — Syscall trace sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Syscall trace sketch.
+
+## Diagram
+
+```text
+  caller                    callee
+    │  args in regs / stack   │
+    │────────────────────────►│
+    │  save FP/LR, locals     │
+    │  compute                │
+    │◄────────────────────────│
+    │  return value in reg    │
+```
 
 ## Labs
 

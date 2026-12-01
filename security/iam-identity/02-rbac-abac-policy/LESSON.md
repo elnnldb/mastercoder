@@ -6,6 +6,21 @@
 
 RBAC answers “does this role allow the action?”; ABAC adds attribute predicates (dept, clearance, resource tags).
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `02-01` — Role allow gate (`lab_02_01_role_allow`)

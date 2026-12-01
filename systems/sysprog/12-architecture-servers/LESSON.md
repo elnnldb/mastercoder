@@ -12,6 +12,18 @@ Thread-per-conn scales with threads; event loop multiplexes many FDs in one thre
 2. Hybrid: accept thread + worker pool.
 3. Backpressure beats unbounded accept.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `12-01` — Thread-per-conn sketch

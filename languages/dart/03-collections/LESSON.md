@@ -63,6 +63,17 @@ Answer aloud:
 2. What breaks if `moveNext` returns true but `current` is stale?
 3. Why does `toSet().toList()` differ from `uniquePreserveOrder`?
 
+
+## Diagram
+
+```text
+Collection
+  ├─ sequence: index / iterate
+  ├─ map:      key → value
+  └─ set:      unique membership
+  grow · shrink · iterate · transform
+```
+
 ## Labs
 
 - `03-01` — List/Map/Set mastery

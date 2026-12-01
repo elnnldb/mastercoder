@@ -2,6 +2,15 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  'H' '2' '6' '4'   ← FourCC chars (BE or LE packing)
+        │
+        ▼
+  u32 fourcc ── lookup ──► codec_id / human name
+```
+
 ## Labs
 
 - `01-01` — pack/unpack FourCC

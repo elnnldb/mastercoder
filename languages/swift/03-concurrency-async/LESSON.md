@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+Task / async let / await
+  actor isolates state
+  structured concurrency · cancellation
+```
+
 ## Labs
 
 - `Lab0301TaskGroup` — TaskGroup gather/settle

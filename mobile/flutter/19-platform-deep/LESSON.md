@@ -10,6 +10,18 @@ Dirty close confirm
 Pause → checkpoint
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Complete 19-01 Answers; study 19-02/19-03. Blind redo onLifecycle.

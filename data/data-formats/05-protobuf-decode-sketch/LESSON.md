@@ -1,10 +1,25 @@
 # 05 — Protobuf decode sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
 
 ## Mental model
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
+
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
 
 ## Labs
 

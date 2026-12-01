@@ -49,6 +49,15 @@ Prefer `java.nio.file.Path`/`Files` over legacy `File` for modern code. Always s
 2. Path.resolve vs string concat?
 3. When Files.readAllBytes is wrong?
 
+
+## Diagram
+
+```text
+InputStream/Reader  vs  Path/Files (NIO.2)
+  Channel · Buffer · Selector (async I/O)
+  try-with-resources closes Autocloseable
+```
+
 ## Labs
 
 - `08-01` — Path round-trip UTF-8

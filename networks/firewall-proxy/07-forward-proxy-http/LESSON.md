@@ -6,6 +6,18 @@
 
 CONNECT + absolute-URI routing sketch.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `07-01` — CONNECT method routing sketch (`lab_07_01_connect_route`)

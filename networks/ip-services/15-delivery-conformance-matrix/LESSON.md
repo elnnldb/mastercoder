@@ -6,6 +6,13 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 Delivery conformance matrix.
 
+## Diagram
+
+```text
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
+
 ## Labs
 
 - `15-01` — RFC coverage checklist (`lab_15_01_rfc_coverage_checklist`)

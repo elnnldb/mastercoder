@@ -12,6 +12,12 @@ Domain separation + transcript hash bind messages to context.
 2. Bind MACs/signatures to full conversation.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  see `src/lab_*.rs`
+```
+
 ## Labs
 
 - `14-01` / `14-02` — see `src/lab_*.rs`

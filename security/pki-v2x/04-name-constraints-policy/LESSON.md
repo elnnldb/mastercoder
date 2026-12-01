@@ -6,6 +6,21 @@
 
 Permitted and excluded DNS subtree sketches.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `04-01` — Permitted subtree (`lab_04_01_permitted_subtree`)

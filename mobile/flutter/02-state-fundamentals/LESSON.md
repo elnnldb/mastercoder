@@ -10,6 +10,18 @@ InheritedWidget registers dependents
 ValueNotifier + ListenableBuilder scopes rebuilds
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 02-01…02-03. Match finders (`x2=2`, Icons.add, `n=`). Dispose notifiers.

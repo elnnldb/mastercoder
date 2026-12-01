@@ -1,5 +1,8 @@
 # 09 — Namespaces / cgroups sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,18 @@ Namespaces isolate views; cgroups limit resources. Parse configs; don't fake a r
 1. Know which ns types exist (pid, net, mnt, user…).
 2. cgroup v2 is a tree of controllers.
 3. On macOS, treat as conceptual + parsers.
+
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
 
 ## Labs
 

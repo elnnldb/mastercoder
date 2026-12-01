@@ -1,10 +1,25 @@
 # 08 — RCS/MM4 interconnect
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging-ext **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 MM4 forward request fields as data.
+
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
 
 ## Labs
 

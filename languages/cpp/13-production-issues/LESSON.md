@@ -9,6 +9,18 @@ settle: per-item Ok|Err → counts + details
 retry: attempts_used < max; succeed or exhaust
 ```
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Labs
 
 - `13-01` — Batch settle / partial failure

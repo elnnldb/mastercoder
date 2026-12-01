@@ -17,6 +17,16 @@ sizeof  → whole array size when buf is not decayed
 2. Always track **length** and **capacity** for mutable buffers.
 3. Prefer bounded APIs (`memcpy` with known n) over unbounded `strcpy`.
 
+
+## Diagram
+
+```text
+array[N]: contiguous slots
+  [0][1][2]...[N-1]   name decays → &a[0]
+string: char s[] = "hi\0"
+  'h' 'i' '\0'   strlen stops at NUL
+```
+
 ## Labs
 
 - `02-01` — Arrays & decay

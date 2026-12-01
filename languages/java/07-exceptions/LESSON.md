@@ -49,6 +49,18 @@ Checked exceptions force callers to decide; overuse creates ceremony. Unchecked 
 2. When is a checked exception justified?
 3. Why preserve cause chains?
 
+
+## Diagram
+
+```text
+throwable
+  ├─ Error (JVM)
+  └─ Exception
+       ├─ checked (must declare/handle)
+       └─ RuntimeException (unchecked)
+  try-with-resources · cause chains
+```
+
 ## Labs
 
 - `07-01` — try-with-resources & suppressed

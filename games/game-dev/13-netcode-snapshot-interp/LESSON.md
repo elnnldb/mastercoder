@@ -6,6 +6,18 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Tick snapshots + lerp between.
 
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  update / physics
+       │
+       ▼
+  render
+```
+
 ## Labs
 
 - `13-01` — Tick snapshots (`lab_13_01_tick_snapshots`)

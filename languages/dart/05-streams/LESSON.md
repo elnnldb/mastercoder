@@ -66,6 +66,15 @@ drop events — the subscription buffers or the producer waits.
 2. What happens to events while a subscription is paused?
 3. Does `timeout` on a stream cancel the upstream producer automatically?
 
+
+## Diagram
+
+```text
+StreamController ──▶ Stream ──▶ listen / await for
+  single-sub vs broadcast
+  pause/resume · cancel · transform
+```
+
 ## Labs
 
 - `05-01` — Single vs broadcast

@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 Focus: **building SDKs and libraries** others consume — stable surfaces, versioning, packaging, docs.
 
+## Diagram
+
+```text
+  asset / DFD
+       │
+       ▼
+  STRIDE / abuse cases
+       │
+       ▼
+  controls → verify in CI / review
+```
+
 ## Labs
 
 - `lab_15_01_sbom_fields` — SBOM fields

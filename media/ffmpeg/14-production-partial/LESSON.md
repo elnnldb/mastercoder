@@ -2,6 +2,17 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  kernel / peer ── signal ──► process
+                                 │
+                    blocked? ──yes──► pending queue
+                       │ no
+                       ▼
+                    handler / default / ignore
+```
+
 ## Labs
 
 - `14-01` — partial TS assemble

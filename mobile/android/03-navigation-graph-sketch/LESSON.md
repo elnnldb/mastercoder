@@ -1,5 +1,8 @@
 # 03 — Navigation Graph Sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 If you cannot teach this module aloud without scrolling, you do not own it yet.
 
 ## Mental model
@@ -49,6 +52,15 @@ match are host-testable before Navigation Compose wiring.
 1. How do you reject an illegal navigate()?
 2. What does a deep link return when the path fails?
 3. Where do route args live after a match?
+
+## Diagram
+
+```text
+  Navigator / Router
+       │ push / pop / deep link
+       ▼
+  stack: [A, B, C]  ← top visible
+```
 
 ## Labs
 

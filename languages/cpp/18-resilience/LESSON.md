@@ -11,6 +11,18 @@ breaker: Closed → (failures) → Open → (cooldown) → HalfOpen → Closed|O
 bucket: tokens += rate * Δt; allow iff tokens >= cost
 ```
 
+
+## Diagram
+
+```text
+call downstream
+       │
+       ├─ success ──▶ ok
+       ├─ timeout ──▶ fail fast
+       ├─ errors  ──▶ circuit: closed→open→half-open
+       └─ overload──▶ bulkhead / rate limit
+```
+
 ## Labs
 
 - `18-01` — Circuit breaker

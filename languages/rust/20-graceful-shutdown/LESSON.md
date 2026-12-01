@@ -18,6 +18,14 @@ Shutdown.drain() joins remaining work (with deadline mindset)
 - Child tokens cancel when the parent cancels (cancel trees).
 - Tests inject signals — never rely on real SIGTERM in unit tests.
 
+
+## Diagram
+
+```text
+signal/ctrl_c ──▶ CancellationToken / watch
+  stop accept ──▶ drain ──▶ drop resources
+```
+
 ## Labs
 
 - `20-01` — CancelToken (parent/child + wait)

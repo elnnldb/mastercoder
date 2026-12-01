@@ -12,6 +12,12 @@ Toy RSA with tiny primes teaches equations — never use tiny primes in prod.
 2. Production: Ed25519 / RSA-PSS via `ring` or OS crypto.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  see `src/lab_*.rs`
+```
+
 ## Labs
 
 - `07-01` / `07-02` — see `src/lab_*.rs`

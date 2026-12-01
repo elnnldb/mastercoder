@@ -48,6 +48,15 @@ Never two-arg open. Always check open/close. Atomic write = temp + rename. flock
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+open my $fh, '<', $path or die $!;
+  while (<$fh>) { ... }
+  binmode · encoding layers · close
+```
+
 ## Labs
 
 - `04-01` — Safe open\n- `04-02` — Atomic & flock

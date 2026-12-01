@@ -6,6 +6,18 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 Routing key publish + consume ack (deeper than protocols track).
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
+
 ## Labs
 
 - `08-01` — Routing key publish (`lab_08_01_routing_key_publish`)

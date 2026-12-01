@@ -3,6 +3,16 @@
 Public headers are a contract. Version macros, opaque types, and minimal `extern`
 surface keep upgrades safe. Think ABI, not just API.
 
+
+## Diagram
+
+```text
+src ──▶ build ──▶ package ──▶ registry
+                 │         │
+              version    API surface
+              semver     (public vs internal)
+```
+
 ## Labs
 
 - `17-01` — API versioning

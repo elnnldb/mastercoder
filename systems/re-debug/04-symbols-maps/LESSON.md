@@ -2,6 +2,18 @@
 
 Symbols / maps.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `04-01` — Symbol lookup

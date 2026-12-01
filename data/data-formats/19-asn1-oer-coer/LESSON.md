@@ -56,6 +56,18 @@ Examples of the *kind* of constraints (see X.696 COER clauses for normative deta
 
 Never verify an IEEE 1609-style COER payload with a DER library, or vice versa.
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_19_01_oer_fixed_var` — Fixed-width vs length-prefixed variable OER sketch

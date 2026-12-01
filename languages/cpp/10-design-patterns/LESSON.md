@@ -9,6 +9,17 @@ Builder → many optional fields + validation at build()
 Type erasure → one type, many callables (std::function shape)
 ```
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `10-01` — Fluent builder

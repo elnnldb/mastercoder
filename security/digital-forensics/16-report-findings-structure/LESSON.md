@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  acquire image
+       │
+       ▼
+  verify hash
+       │
+       ▼
+  parse / carve / timeline
+```
+
 ## Labs
 
 - `16-01` — Finding id + evidence refs (`lab_16_01_finding_struct`)

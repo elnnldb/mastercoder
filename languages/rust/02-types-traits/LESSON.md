@@ -18,6 +18,15 @@ GAT         → type Item<'a> that borrows from self
 3. Orphan rules: you can impl your trait for foreign types, or foreign traits for your types — not foreign-for-foreign.
 4. GATs: use when an associated type must capture a borrow of `self` (lending iterator).
 
+
+## Diagram
+
+```text
+struct/enum + impl Trait for T
+  generics monomorphized · dyn Trait = fat ptr
+  orphan rules · coherence
+```
+
 ## Labs
 
 - `02-01` — Generics & `max_by_key`

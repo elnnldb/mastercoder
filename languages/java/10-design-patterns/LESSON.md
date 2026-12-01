@@ -49,6 +49,17 @@ Patterns are vocabulary, not a checklist. Factory isolates construction. Strateg
 2. When is Observer the wrong tool?
 3. What does Command enable beyond 'do thing'?
 
+
+## Diagram
+
+```text
+Intent → choose pattern → structure → tradeoffs
+  Creational: Factory / Builder / Singleton*
+  Structural: Adapter / Decorator / Facade
+  Behavioral: Strategy / Observer / Command
+  (*prefer DI over global singleton)
+```
+
 ## Labs
 
 - `10-01` — Factory + strategy parse

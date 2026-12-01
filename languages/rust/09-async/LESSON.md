@@ -20,6 +20,15 @@ Dropping a future **cancels** it at the next `.await` boundary. Hold guards / IO
 - Explain why `Pin` exists.
 - Bound concurrency (semaphores / pools) — unbounded `spawn` is a prod incident.
 
+
+## Diagram
+
+```text
+async fn → Future (state machine)
+  .await yields to executor
+  runtime: tokio/async-std · Pin
+```
+
 ## Labs
 
 - `09-01` manual Future

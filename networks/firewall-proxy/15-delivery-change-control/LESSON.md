@@ -6,6 +6,18 @@
 
 change window + rollback gate.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `15-01` — Change window gate (`lab_15_01_change_window`)

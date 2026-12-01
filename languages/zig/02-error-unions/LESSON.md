@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+!T  = error set ∪ T
+  try expr  ·  catch |err|
+  errdefer for cleanup on error path
+```
+
 ## Labs
 
 - `lab_02_01_error_set` — Error sets and try/catch

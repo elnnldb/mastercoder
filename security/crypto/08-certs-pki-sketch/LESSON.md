@@ -1,5 +1,8 @@
 # 08 — Certs / PKI sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,21 @@ PEM armor + chain: leaf → intermediates → trust anchor.
 1. Parse headers; mental model only.
 2. Real X.509: use OS trust stores / rustls / webpki.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
+
+## Diagram
+
+```text
+  Root CA (trust anchor)
+       │ signs
+       ▼
+  Intermediate CA
+       │ signs
+       ▼
+  End-entity cert (SAN / EKU)
+       │
+       ▼
+  Verifier: path build + revoke check + purpose
+```
 
 ## Labs
 

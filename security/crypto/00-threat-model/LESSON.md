@@ -12,6 +12,18 @@ Crypto goals map to threats: eavesdropper, forger, offline cracker.
 2. Prefer vetted libraries (`ring`, OS TLS) for production.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  asset / DFD
+       │
+       ▼
+  STRIDE / abuse cases
+       │
+       ▼
+  controls → verify in CI / review
+```
+
 ## Labs
 
 - `00-01` / `00-02` — see `src/lab_*.rs`

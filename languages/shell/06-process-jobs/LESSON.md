@@ -48,6 +48,15 @@ Always wait. Trap EXIT for cleanup. Handle INT/TERM in long runners.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+cmd & ──▶ background job
+  jobs · fg · bg · wait · kill
+  $! PID of last background
+```
+
 ## Labs
 
 - `06-01` — Background & wait\n- `06-02` — Signals & trap

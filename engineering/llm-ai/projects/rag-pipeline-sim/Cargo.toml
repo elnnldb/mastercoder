@@ -1,0 +1,10 @@
+[package]
+name = "rag-pipeline-sim"
+version = "0.1.0"
+edition = "2021"
+description = "RAG pipeline sim: chunk → fixture embed → cosine top-k → prompt assemble"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

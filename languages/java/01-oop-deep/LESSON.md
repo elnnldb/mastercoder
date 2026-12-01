@@ -49,6 +49,15 @@ Modern Java favors **composition**, **sealed hierarchies**, and **records** over
 2. What does `sealed` buy you at switch sites?
 3. How does LSP fail with a Square extends Rectangle?
 
+
+## Diagram
+
+```text
+class / interface / record / enum
+  inheritance · default methods · sealed
+  equals/hashCode/toString contracts
+```
+
 ## Labs
 
 - `01-01` — Sealed types + switch

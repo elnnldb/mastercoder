@@ -7,6 +7,13 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Cost & latency budgets.
 
+## Diagram
+
+```text
+  register < L1 < L2 < L3 < DRAM < SSD < net
+     ~1ns    ~ns   ~10ns ~40ns  ~100ns  ~µs   ~ms
+```
+
 ## Labs
 
 - `14-01` — Token cost (`lab_14_01_token_cost`)

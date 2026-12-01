@@ -4,13 +4,22 @@
 
 Fixed-timestep platformer sim: input → Verlet/AABB
 
+## Run
+
+```bash
+cd projects/mini-platformer-sim
+cargo test
+```
+
+Host-only (no GPU/window).
+
 ## Acceptance
 
-- [ ] Tests with `cargo test`
-- [ ] Fixed timestep with spiral clamp
-- [ ] Action mapping drives horizontal move + jump
-- [ ] AABB ground collision resolves penetration
-- [ ] Host-only (no GPU/window)
+- [x] Tests with `cargo test`
+- [x] Fixed timestep with spiral clamp
+- [x] Action mapping drives horizontal move + jump
+- [x] AABB ground collision resolves penetration
+- [x] Host-only (no GPU/window)
 
 ## Depends
 

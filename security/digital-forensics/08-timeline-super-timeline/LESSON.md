@@ -6,6 +6,18 @@
 
 Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
 
+## Diagram
+
+```text
+  acquire image
+       │
+       ▼
+  verify hash
+       │
+       ▼
+  parse / carve / timeline
+```
+
 ## Labs
 
 - `08-01` — Normalize MACB timestamps (`lab_08_01_normalize_macb`)

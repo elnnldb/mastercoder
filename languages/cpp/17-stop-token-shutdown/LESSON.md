@@ -12,6 +12,15 @@ stop_token → cooperative cancel
 CV wait must also observe stop (predicate or stop_callback → notify)
 ```
 
+
+## Diagram
+
+```text
+stop_source ──▶ stop_token ──▶ workers poll / callback
+       │
+  request_stop() ──▶ cooperative cancel ──▶ join
+```
+
 ## Labs
 
 - `17-01` — jthread + stop_token cooperative cancel

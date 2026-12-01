@@ -2,9 +2,36 @@
 
 Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are industry references only.
 
+Gateways compose auth, rate-limit, transform, and upstream as an ordered filter pipeline. Wrong order is a real outage class: rate-limiting before auth burns quota on anonymous abuse, or a rewrite before ACL lets traffic slip past the rule you thought you wrote.
+
 ## Mental model
 
 Plugin chain order.
+
+## Diagram
+
+```text
+  client request
+       │
+       ▼
+  ┌────────────┐
+  │ 1. auth    │  identify / reject first
+  └─────┬──────┘
+        ▼
+  ┌────────────┐
+  │ 2. ACL     │  authorize the principal
+  └─────┬──────┘
+        ▼
+  ┌────────────┐
+  │ 3. rate    │  quota only authenticated traffic
+  └─────┬──────┘
+        ▼
+  ┌────────────┐
+  │ 4. rewrite │  mutate path/headers last
+  └─────┬──────┘
+        ▼
+     upstream
+```
 
 ## Labs
 

@@ -24,6 +24,14 @@ Integer promotions + usual arithmetic conversions happen silently
 - Never assume `char` is signed.
 - Write the truth table for a boolean expression before nesting ternaries.
 
+
+## Diagram
+
+```text
+source.c ──▶ preprocess ──▶ compile ──▶ assemble ──▶ link ──▶ a.out
+  types · control flow · stack frames · calling convention
+```
+
 ## Labs
 
 - `00-01` — Types, sizeof, promotions

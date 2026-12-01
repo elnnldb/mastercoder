@@ -49,6 +49,15 @@ Transactional boundaries keep multi-step writes atomic. Without them, partial fa
 2. Why record applied migration versions?
 3. What happens if migration V3 fails after V2 committed?
 
+
+## Diagram
+
+```text
+begin ──▶ work ──▶ commit | rollback
+  isolation levels · idempotent migrations
+  schema version ──▶ migrate up/down
+```
+
 ## Labs
 
 - `17-01` — File-backed transaction boundaries

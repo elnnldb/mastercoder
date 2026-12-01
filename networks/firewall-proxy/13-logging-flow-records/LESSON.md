@@ -6,6 +6,18 @@
 
 normalize deny/allow events.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `13-01` — Deny/allow flow event schema (`lab_13_01_flow_event`)

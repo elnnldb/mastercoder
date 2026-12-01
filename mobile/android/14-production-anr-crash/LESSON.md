@@ -50,6 +50,18 @@ before dashboards — they are pure functions over samples and stacks.
 2. What goes into a crash fingerprint?
 3. How do fingerprints help staged rollouts?
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `14-01` — Main-thread budget

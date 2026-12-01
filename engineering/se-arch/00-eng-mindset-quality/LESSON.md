@@ -12,6 +12,18 @@ Architecture is reversible decisions + feedback loops, not framework fashion.
 2. Boundaries beat cleverness; measure coupling.
 3. Production feedback (SLOs, incidents) closes the loop.
 
+## Diagram
+
+```text
+  requirements / ADR
+       │
+       ▼
+  module boundaries
+       │
+       ▼
+  quality gates
+```
+
 ## Labs
 
 - `00-01 Definition of Done`

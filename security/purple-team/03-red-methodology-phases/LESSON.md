@@ -6,6 +6,18 @@
 
 Authorized red phases: pre-engagement → reporting. No exploit steps.
 
+## Diagram
+
+```text
+  technique (ATT&CK)
+       │
+       ├── emulate (authorized)
+       └── map detections / gaps
+              │
+              ▼
+         control improvement
+```
+
 ## Labs
 
 - `03-01` — Authorized phase sequence gate (`lab_03_01_phase_gate`)

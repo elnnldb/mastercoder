@@ -6,6 +6,18 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 Store-and-forward vs pub/sub vs SMSC placement.
 
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / SMSC / MTA
+       │
+       ▼
+  consumer / handset / MDA
+```
+
 ## Labs
 
 - `00-01` — Store-forward vs pub/sub vs SMSC (`lab_00_01_store_forward_pubsub_smsc`)

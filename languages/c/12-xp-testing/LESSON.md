@@ -2,6 +2,17 @@
 
 Red → green → refactor. Prefer table-driven tests. YAGNI until the second use.
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `12-01` — TDD fizzbuzz (complete reference)

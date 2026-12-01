@@ -48,6 +48,15 @@ Production baseline. Know the exceptions to set -e. Pair ERR with EXIT cleanup.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+set -euo pipefail
+  -e exit on error · -u unset · -o pipefail
+  trap 'cleanup' EXIT
+```
+
 ## Labs
 
 - `08-01` — set -euo\n- `08-02` — ERR trap

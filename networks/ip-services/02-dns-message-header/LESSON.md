@@ -2,9 +2,29 @@
 
 Host-testable IP services sketches (golden bytes; no live network). Defensive parse only.
 
+DNS headers carry ID, flags, and section counts that frame every query and response. Trusting QDCOUNT/ANCOUNT without bounds checks is a classic parse DoS; QR and RCODE mismatches also break caching and client retry logic.
+
 ## Mental model
 
 DNS message header.
+
+## Diagram
+
+```text
+  Client                              Resolver / Auth
+     │                                      │
+     │  QUERY  (QR=0, RD=?, QDCOUNT=1)      │
+     │  ID=0xABCD                           │
+     │─────────────────────────────────────►│
+     │                                      │
+     │  RESPONSE (QR=1, same ID)            │
+     │  ANCOUNT / NSCOUNT / ARCOUNT         │
+     │◄─────────────────────────────────────│
+
+  Header layout (12 octets):
+  | ID | FLAGS | QDCOUNT | ANCOUNT | NSCOUNT | ARCOUNT |
+         └── QR AA TC RD RA RCODE ...
+```
 
 ## Labs
 

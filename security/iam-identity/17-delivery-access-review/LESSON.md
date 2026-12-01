@@ -6,6 +6,21 @@
 
 Periodic access review certifies entitlements; orphan principals (no owner / stale) fail the gate.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `17-01` — Periodic review schedule (`lab_17_01_periodic_review`)

@@ -17,6 +17,7 @@ members = [
     "13-production-incidents-postmortem",
     "14-team-practices-xp",
     "15-delivery-platform-think",
+    "16-otlp-exporter-facade",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

@@ -11,6 +11,18 @@ Retry budget
 Leak track/untrack
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 15-01…15-04. Ignore after dispose; partial ok/fail; 100/200/400/null; leaks list.

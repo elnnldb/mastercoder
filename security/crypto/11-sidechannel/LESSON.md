@@ -12,6 +12,12 @@ Timing leaks via early-exit compare; use constant-time compare.
 2. `ring::constant_time` for authenticators.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  see `src/lab_*.rs`
+```
+
 ## Labs
 
 - `11-01` / `11-02` — see `src/lab_*.rs`

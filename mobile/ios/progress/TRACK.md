@@ -65,3 +65,7 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 15 — App Store Delivery
 - [ ] 15-01 Version/build compare
 - [ ] 15-02 Privacy + TestFlight model
+
+## 16 — Crash symbolicate façade
+- [ ] 16-01 dSYM-like address→symbol table
+- [ ] 16-02 Symbolicate frames + hex fallback

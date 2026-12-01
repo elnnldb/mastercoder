@@ -2,6 +2,18 @@
 
 Relay/MITM awareness and spoofed beacon heuristics — defensive only.
 
+## Diagram
+
+```text
+  asset / DFD
+       │
+       ▼
+  STRIDE / abuse cases
+       │
+       ▼
+  controls → verify in CI / review
+```
+
 ## Labs
 
 - `09-01` — Relay awareness

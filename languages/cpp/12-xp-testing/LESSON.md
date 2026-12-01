@@ -9,6 +9,17 @@ failing test → minimal impl → refactor while green
 legacy_total stays as oracle while total_price is cleaned
 ```
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `12-01` — TDD fizzbuzz

@@ -53,6 +53,7 @@ cargo test --workspace --lib
 | 13 | [Tabletop](./13-tabletop-exercise-runner/) | Facilitator checklist + injects |
 | 14 | [Metrics](./14-metrics-mttDetect-mttContain/) | MTTDetect / MTTContain |
 | 15 | [AAR delivery](./15-delivery-after-action-report/) | After-action report + gate |
+| 16 | [Detection promote / FP](./16-detection-promote-fp-loop/) | Stage → FP gate → prod |
 
 ## Rules
 

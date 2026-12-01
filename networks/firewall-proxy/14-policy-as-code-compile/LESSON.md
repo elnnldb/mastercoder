@@ -6,6 +6,21 @@
 
 YAML-like IR → rule table.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `14-01` — Parse YAML-like policy IR lines (`lab_14_01_yaml_ir_parse`)

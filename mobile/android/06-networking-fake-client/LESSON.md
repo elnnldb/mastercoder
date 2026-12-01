@@ -50,6 +50,18 @@ boundary so ViewModels never switch on raw ints.
 2. 404 maps to which domain error?
 3. Where should retries live relative to the client?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `06-01` — HttpClient + fake

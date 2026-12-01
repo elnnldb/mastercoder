@@ -36,6 +36,18 @@ High-level policy depends on abstractions. Inject `fetchUser: (id) => Promise<Us
 - `class` when you need identity, lifecycle, or instanceof at runtime
 - Prefer factory functions + closures unless a class clarifies invariants
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Checkpoint
 
 1. Where would SOLID apply in `ArchivePage` vs the Electron archive service?

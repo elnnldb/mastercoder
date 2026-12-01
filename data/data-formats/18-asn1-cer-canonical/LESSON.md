@@ -28,6 +28,18 @@ CER allows constructed BIT STRING / OCTET STRING as a sequence of primitive frag
 
 If a library says “canonical ASN.1” without CER vs DER, ask which X.690 profile.
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_18_01_cer_vs_der` — Classify length/form choices as CER-preferred vs DER-required

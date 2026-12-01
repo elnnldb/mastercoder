@@ -65,3 +65,7 @@ version = "0.1.0"
 [[package]]
 name = "m15_delivery_after_action_report"
 version = "0.1.0"
+
+[[package]]
+name = "m16_detection_promote_fp_loop"
+version = "0.1.0"

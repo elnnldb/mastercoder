@@ -10,6 +10,17 @@ checked_add → nullopt on overflow
 Secret dtor → zero memory
 ```
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `15-01` — Parse untrusted input safely

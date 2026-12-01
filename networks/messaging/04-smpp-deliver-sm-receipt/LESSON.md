@@ -6,6 +6,19 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 Delivery receipt (DLR) fields in deliver_sm.
 
+## Diagram
+
+```text
+  ESME                                SMSC
+  │                                   │
+  │  bind_* / submit_sm / enquire_link
+  │──────────────────────────►│
+  │                                   │
+  │  *_resp (status, message_id)
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `04-01` — DLR fields (`lab_04_01_dlr_fields`)

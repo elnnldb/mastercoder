@@ -49,6 +49,17 @@ Treat all external data as hostile. Parameterize queries; never concatenate SQL.
 2. Why constant-time secret compare?
 3. What is a safe default for untrusted deserialize?
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `14-01` — Path jail

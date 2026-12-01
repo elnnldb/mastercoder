@@ -3,6 +3,15 @@
 Macros are textual — hygiene (parentheses, `do { } while (0)`) prevents surprises.
 X-macros keep enums/strings/tables in sync.
 
+
+## Diagram
+
+```text
+source ──▶ #include / #define / #if ──▶ expanded TU
+  macros: textual · include guards · #pragma once
+  prefer inline/static inline over heavy macros
+```
+
 ## Labs
 
 - `07-01` — Macro hygiene

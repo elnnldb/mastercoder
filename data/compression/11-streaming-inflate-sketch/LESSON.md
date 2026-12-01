@@ -1,5 +1,8 @@
 # 11 — Streaming inflate sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,15 @@ Compressors trade CPU + memory for fewer bits; wrappers add integrity + metadata
 1. Measure ratio and CPU before claiming a win.
 2. Cite the RFC section when parsing wire bytes.
 3. Cap expansion on untrusted input.
+
+## Diagram
+
+```text
+  producer ──► log / queue ──► consumers
+                  │
+                  ├── at-most / at-least / exactly-once sketch
+                  └── retention / offset commit
+```
 
 ## Labs
 

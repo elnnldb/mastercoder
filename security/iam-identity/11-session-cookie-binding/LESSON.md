@@ -6,6 +6,18 @@
 
 Session ids need entropy; cookies need Secure/HttpOnly/SameSite-style binding flags modeled as data.
 
+## Diagram
+
+```text
+  input symbols
+       │ model (freq / dict / matches)
+       ▼
+  entropy / LZ coder ──► compact bitstream
+       │
+       ▼
+  decoder reconstructs (lossless sketch)
+```
+
 ## Labs
 
 - `11-01` — Session id entropy gate (`lab_11_01_session_entropy`)

@@ -2,6 +2,18 @@
 
 Debug info / strip.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `15-01` — Symtab presence

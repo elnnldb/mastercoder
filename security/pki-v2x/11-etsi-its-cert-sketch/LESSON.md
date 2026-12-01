@@ -1,10 +1,25 @@
 # 11 — ETSI ITS cert sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 **DEFENSIVE / VALIDATE / FAIL-CLOSED ONLY — no private-key extraction, CA compromise, cert forgery, or V2X misbehavior attacks.**
 
 ## Mental model
 
 ETSI TS 103 097 / 102 941 enrollment concepts as data.
+
+## Diagram
+
+```text
+  engagement request
+       │
+       ▼
+  written authorization + scope / RoE
+       │
+       ├── in-scope  → proceed (logging / evidence)
+       └── out-of-scope → STOP
+```
 
 ## Labs
 

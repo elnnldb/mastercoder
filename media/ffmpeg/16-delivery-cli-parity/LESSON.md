@@ -2,6 +2,15 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  probe summary struct
+       │
+       ▼
+  CLI flag parity checklist
+```
+
 ## Labs
 
 - `16-01` — probe summary struct

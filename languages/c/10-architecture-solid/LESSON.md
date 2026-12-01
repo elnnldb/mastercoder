@@ -3,6 +3,18 @@
 SOLID maps to C via **opaque types**, **function-pointer ports**, and **narrow
 headers**. Dependency inversion = depend on a vtable / callback, not a concrete `.c`.
 
+
+## Diagram
+
+```text
+Client ──▶ Port/Interface
+              │
+     ┌────────┼────────┐
+     ▼        ▼        ▼
+  Impl A   Impl B   Mock
+  (SRP: one reason to change; DIP: depend on abstractions)
+```
+
 ## Labs
 
 - `10-01` — SRP + DIP with opaque ports

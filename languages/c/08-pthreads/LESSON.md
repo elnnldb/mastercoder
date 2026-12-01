@@ -12,6 +12,16 @@ mutex: exclusive region
 condvar: wait for predicate under mutex
 ```
 
+
+## Diagram
+
+```text
+main ──▶ pthread_create ──▶ worker threads
+              │
+         mutex/cond/rwlock around shared data
+  join/detach · avoid data races · memory order
+```
+
 ## Labs
 
 - `08-01` — Mutex counter

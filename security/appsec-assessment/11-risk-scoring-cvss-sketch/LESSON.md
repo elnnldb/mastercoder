@@ -1,5 +1,8 @@
 # 11 — Risk scoring (CVSS vector sketch)
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
 
 **Ethics:** You only assess systems you own or have written authorization for.
@@ -8,6 +11,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 This track is **authorized assessment methodology for defenders** — never an exploit kit.
+
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
 
 ## Labs
 

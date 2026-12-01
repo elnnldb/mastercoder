@@ -49,6 +49,14 @@ The JVM loads bytecode, verifies it, links (resolve symbols), then initializes c
 2. What must hold between equals and hashCode?
 3. What does class initialization guarantee about static finals?
 
+
+## Diagram
+
+```text
+.java ──▶ javac ──▶ .class ──▶ JVM (JIT/GC)
+  heap objects · stack frames · classloader
+```
+
 ## Labs
 
 - `00-01` — Equals & hashCode contract

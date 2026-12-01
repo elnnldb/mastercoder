@@ -10,6 +10,17 @@ CV wait(lock, pred) → always recheck predicate (spurious wakeups)
 atomic → flag/counter without mutex; start with seq_cst
 ```
 
+
+## Diagram
+
+```text
+Thread/Task A ──┐
+Thread/Task B ──┼──▶ shared state?
+Thread/Task C ──┘         │
+                    mutex / channel / atomic
+  prefer message passing over shared mut
+```
+
 ## Labs
 
 - `07-01` — mutex + lock_guard

@@ -1,10 +1,25 @@
 # 06 — GSM 03.40 TPDU sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 SMS-SUBMIT TPDU field sketch (3GPP TS 23.040 / GSM 03.40).
+
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
 
 ## Labs
 

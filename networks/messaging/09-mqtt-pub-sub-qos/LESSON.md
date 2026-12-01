@@ -6,6 +6,13 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 QoS 0 fire-and-forget vs QoS 1 PUBACK gate.
 
+## Diagram
+
+```text
+  Publisher ── PUBLISH ──► Broker ── PUBLISH ──► Subscriber
+                   │ retain / QoS 0|1|2
+```
+
 ## Labs
 
 - `09-01` — QoS 0 fire-and-forget (`lab_09_01_qos0_fire_forget`)

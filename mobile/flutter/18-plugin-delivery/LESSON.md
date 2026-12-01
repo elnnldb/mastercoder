@@ -10,6 +10,18 @@ invoke behind interface
 pub.dev checklist
 ```
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Do This
 
 Study 18-01/18-02; complete 18-03 Answers. Recite federated package names blind.

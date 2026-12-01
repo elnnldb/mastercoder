@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+protocol P { ... }
+  struct/class/actor : P
+  extensions · protocol WIT · existential any P
+```
+
 ## Labs
 
 - `Lab0101ProtocolWitness` — Protocol-oriented design

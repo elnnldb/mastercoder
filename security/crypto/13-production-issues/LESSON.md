@@ -12,6 +12,12 @@ Keys in logs, RNG failures, clock skew break security assumptions.
 2. Never silently weaken CSPRNG.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  see `src/lab_*.rs`
+```
+
 ## Labs
 
 - `13-01` / `13-02` — see `src/lab_*.rs`

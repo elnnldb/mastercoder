@@ -49,6 +49,18 @@ Bound work. Retry with budget. Settle batches so one failure does not erase sibl
 2. supervisorScope vs coroutineScope?
 3. How to settle a batch?
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Labs
 
 - `11-01` — Retry budget

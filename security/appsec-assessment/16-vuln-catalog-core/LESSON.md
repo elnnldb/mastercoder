@@ -11,6 +11,18 @@ This track is **authorized assessment methodology for defenders** — never an e
 
 Catalog entries describe **how a class of weakness arises**, **what to look for in your own fixtures/code**, and **how to remediate**. They are not attack recipes.
 
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
+
 ## Labs
 
 - `lab_16_01_vuln_mechanism_schema` — `VulnMechanism` record + required-field checks

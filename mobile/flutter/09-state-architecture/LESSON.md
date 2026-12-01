@@ -10,6 +10,18 @@ Slice listeners
 Sealed AuthState transitions
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 09-01…09-03 pure Dart. Run dart test. HARD MODE wipe transitions.

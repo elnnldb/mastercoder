@@ -12,6 +12,19 @@ TOCTOU races, path traversal, leftover secrets in memory.
 2. Jail paths under a root.
 3. explicit_bzero / memset_s style wipe.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `15-01` — Path jail

@@ -6,6 +6,19 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 Goldens roundtrip.
 
+## Diagram
+
+```text
+  Client                              Service
+  │                                   │
+  │  query / request
+  │──────────────────────────►│
+  │                                   │
+  │  reply / response
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `14-01` — ICMP/DNS encode→decode (`lab_14_01_icmp_dns_roundtrip`)

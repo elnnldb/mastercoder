@@ -2,6 +2,18 @@
 
 Assert / breadcrumbs.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `01-01` — Assert preconditions

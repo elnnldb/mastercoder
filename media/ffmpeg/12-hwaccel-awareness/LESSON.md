@@ -2,6 +2,15 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  hwaccel name catalog
+       │
+       ▼
+  hw frames ctx sketch
+```
+
 ## Labs
 
 - `12-01` — hwaccel name catalog

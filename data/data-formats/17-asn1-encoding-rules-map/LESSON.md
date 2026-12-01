@@ -51,6 +51,18 @@ DER and COER both chase **deterministic** octets, but they are not the same wire
 
 Industry context (not substitutes for ITU text): X.509/CMS → DER; many 3GPP ASN.1 codecs → PER/UPER; IEEE 1609 / ISO ITS stacks → COER commonly.
 
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
+
 ## Labs
 
 - `lab_17_01_rules_catalog` — Catalog BER/CER/DER/PER/UPER/OER/COER/XER/JER as data

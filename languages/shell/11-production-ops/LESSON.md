@@ -48,6 +48,15 @@ Re-runnable scripts. Atomic replace. No littered /tmp.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+alert → triage → mitigate → root cause → prevent
+  runbook ──▶ checklist ──▶ postmortem
+  metrics · logs · traces (correlate)
+```
+
 ## Labs
 
 - `11-01` — Idempotent\n- `11-02` — Tmpfiles

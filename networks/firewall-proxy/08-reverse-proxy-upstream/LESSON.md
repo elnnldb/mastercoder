@@ -6,6 +6,18 @@
 
 host → upstream pool.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `08-01` — Host header → upstream map (`lab_08_01_host_upstream`)

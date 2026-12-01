@@ -58,6 +58,15 @@ is map + filter. Put `print` / HTTP at the edge after the pure core returns.
 2. Where do you put `print` in a pure pipeline?
 3. Why does `andThen` exist if you already have `map`?
 
+
+## Diagram
+
+```text
+value ──▶ map ──▶ filter ──▶ fold → result
+  pure f(x) · compose g∘f · immutable data
+  effects at the edges, not in the core
+```
+
 ## Labs
 
 - `13-01` — compose / pipe

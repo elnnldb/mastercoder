@@ -6,6 +6,18 @@
 
 src/dst IP/port/proto ACL match.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `01-01` — Five-tuple packet meta struct (`lab_01_01_five_tuple`)

@@ -1,10 +1,25 @@
 # 07 — Kafka produce/fetch sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging-ext **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 API key / correlation id / topic-partition.
+
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
 
 ## Labs
 

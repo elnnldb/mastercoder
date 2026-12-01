@@ -3,6 +3,17 @@
 Prefer explicit error codes (or Result structs) over errno-only. Logs are for
 operators — structured fields beat free-form strings.
 
+
+## Diagram
+
+```text
+Error → classify → handle or propagate
+  ┌────────┐   ┌──────────┐   ┌───────┐
+  │ domain │ → │ log+ctx  │ → │ sink  │
+  └────────┘   └──────────┘   └───────┘
+  structured fields · correlation id · levels
+```
+
 ## Labs
 
 - `13-01` — Error codes & context

@@ -48,6 +48,15 @@ Unquoted `$var` is the classic foot-gun. Master parameter expansion before reach
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+$var  ${var}  "$(cmd)"  'literal'
+  word-splitting · globbing
+  quote expansions unless intentional
+```
+
 ## Labs
 
 - `01-01` — Quotes & splitting\n- `01-02` — Parameter expansion

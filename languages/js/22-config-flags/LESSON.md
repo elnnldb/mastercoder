@@ -17,6 +17,16 @@ flags.isEnabled(name, default) → override ?? default
 - Feature flags: risky features default **off**.
 - Inject env/maps in tests — never depend on the real process.env alone.
 
+
+## Diagram
+
+```text
+env/file/flags ──▶ schema validate ──▶ typed Config
+                              │
+                         feature flags
+                         on/off · rollout %
+```
+
 ## Labs
 
 - `22-01` — Env schema parser

@@ -50,6 +50,18 @@ implements the same port — UseCases never see Room types.
 2. How does the DAO sketch order results?
 3. What swaps InMemoryNoteRepo in production?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `07-01` — In-memory repo

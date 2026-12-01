@@ -10,6 +10,18 @@ pump after async
 goldens for visual contracts
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 07-01…07-03. Match ValueKey('name'), Icons.add, loading→Ada, golden badge.

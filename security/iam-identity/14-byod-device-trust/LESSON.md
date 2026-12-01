@@ -6,6 +6,19 @@
 
 Device posture gates: enrolled, managed, compliant — all required for sensitive access.
 
+## Diagram
+
+```text
+  field device / PLC
+       │ telemetry / control
+       ▼
+  gateway / broker
+       │
+       ▼
+  historian / cloud / HMI
+  (IT/OT boundary + safety interlocks)
+```
+
 ## Labs
 
 - `14-01` — Posture flags model (`lab_14_01_posture_flags`)

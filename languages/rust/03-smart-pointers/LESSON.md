@@ -23,6 +23,15 @@ Drop runs in reverse order of declaration for fields; `Box` drops contents then 
 - Prefer `OnceLock` over `lazy_static` for new code.
 - Runtime borrow panics in `RefCell` are bugs — treat like data races.
 
+
+## Diagram
+
+```text
+Box<T> heap sole owner
+Rc/Arc  shared ownership (refcount)
+RefCell/Mutex  interior mutability
+```
+
 ## Labs
 
 - `03-01` — Box, Drop order, cons list

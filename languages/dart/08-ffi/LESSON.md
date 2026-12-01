@@ -62,6 +62,15 @@ Never return raw `Pointer` from public package APIs.
 2. Why is returning Pointer from a public method a smell?
 3. When do you prefer an arena over per-call malloc/free?
 
+
+## Diagram
+
+```text
+Dart ──▶ ffi.DynamicLibrary ──▶ native C/Rust
+  Pointer<T> · Arena · NativeCallable
+  own native lifetimes explicitly
+```
+
 ## Labs
 
 - `08-01` — Pointer / Struct sketch

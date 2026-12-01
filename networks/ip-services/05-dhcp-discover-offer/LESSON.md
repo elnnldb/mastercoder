@@ -6,6 +6,19 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 DHCP discover/offer.
 
+## Diagram
+
+```text
+  Client                              Service
+  │                                   │
+  │  query / request
+  │──────────────────────────►│
+  │                                   │
+  │  reply / response
+  │◄──────────────────────────│
+  │                                   │
+```
+
 ## Labs
 
 - `05-01` — op / htype / xid (`lab_05_01_op_htype_xid`)

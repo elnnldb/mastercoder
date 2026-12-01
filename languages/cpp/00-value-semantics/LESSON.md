@@ -22,6 +22,15 @@ Expression → lvalue (has identity/name) | rvalue (temporary / moved-from candi
 - Count ctor/assign side effects in tests when teaching juniors.
 - Treat `std::move` as a cast, not a verb that “moves now.”
 
+
+## Diagram
+
+```text
+T a = b;   // copy (or move if rvalue)
+  values own state · copy/move/destroy define meaning
+  prefer value types; pointers/refs for identity
+```
+
 ## Labs
 
 - `00-01` — Copy vs assignment vs identity

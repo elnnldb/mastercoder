@@ -6,6 +6,12 @@
 
 Slots move Empty → Active → Retired; retired keys are unusable.
 
+## Diagram
+
+```text
+  empty slot → provision key → active use → retire → zeroize
+```
+
 ## Labs
 
 - `11-01` — Generate / use slot states (`lab_11_01_generate_use_slot`)

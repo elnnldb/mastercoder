@@ -18,6 +18,15 @@ When elision fails, annotate. When annotations proliferate, reconsider ownership
 
 Means "can live for the rest of the program," not "lives forever on the heap." Owned `String` can be `'static` only if leaked / in a static. Prefer owned storage in structs over `'static` escape hatches.
 
+
+## Diagram
+
+```text
+'a: region where references are valid
+  fn f<'a>(x: &'a T) -> &'a U
+  borrow must not outlive owner
+```
+
 ## Labs
 
 - `01-01` — Elision

@@ -48,6 +48,14 @@ Wrap classic tools in functions with clear contracts and quoted inputs.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+grep | sed | awk | cut | sort | uniq
+  stream filters compose via pipes
+```
+
 ## Labs
 
 - `07-01` — awk/sed\n- `07-02` — cut/sort/uniq

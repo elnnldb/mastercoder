@@ -2,6 +2,15 @@
 
 Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
 
+## Diagram
+
+```text
+  decode order (DTS):  I0  P3  B1  B2  P6  B4  B5
+  display order (PTS): I0  B1  B2  P3  B4  B5  P6
+
+  timebase rescale:  ts_out = ts_in * tb_out / tb_in
+```
+
 ## Labs
 
 - `07-01` — PTS vs DTS order

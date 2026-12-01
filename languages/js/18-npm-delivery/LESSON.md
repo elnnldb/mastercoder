@@ -55,6 +55,16 @@ For TypeScript: narrowing public types can be breaking. Treat exported types as 
 - CI: test → build → `npm publish --provenance` (where available)
 - Never publish from dirty tree with secrets
 
+
+## Diagram
+
+```text
+src ──▶ build/bundle ──▶ npm publish
+                 │                │
+              package.json      exports map
+              semver            (CJS/ESM)
+```
+
 ## Labs
 
 Semver classify, build a valid package manifest, and compute public export graph.

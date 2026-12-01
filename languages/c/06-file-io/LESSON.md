@@ -3,6 +3,16 @@
 Check every `fopen` / `fread` / `fwrite` / `fclose`. Distinguish text and binary.
 Never ignore `ferror` after a short read.
 
+
+## Diagram
+
+```text
+fopen ──▶ FILE* stream ──▶ fread/fwrite/fgets
+   │                         │
+ mode r/w/a               fflush / fclose
+  fd under the hood · check errors every call
+```
+
 ## Labs
 
 - `06-01` — Text stdio R/W

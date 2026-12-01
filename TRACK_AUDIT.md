@@ -1,4 +1,4 @@
-# MasterCoder — track audit (51 tracks)
+# MasterCoder — track audit (55 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 
@@ -66,19 +66,23 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `networks/messaging-ext/` | **NEW** Other messaging protocols (17 modules, Rust): SMTP/IMAP/MIME → STOMP/NATS/Kafka → RCS/MM4 → FIX → Matrix/AP → IRC → WebPush → JMS map. Companion to `messaging/`. Capstones BRIEF-only. |
 | `security/iam-identity/` | **NEW** IAM / identity (18 modules, Rust): principals → RBAC/ABAC → OAuth/OIDC/JWT → API tokens → FIDO/WebAuthn → MFA → KYC → BYOD → federation → SCIM → access review. **No bypass/fraud kits.** Capstones BRIEF-only. |
 | `engineering/llm-ai/` | **NEW** LLM / AI engineering (18 modules, Rust): tokens/context → prompts → structured output → tools → RAG → agents → eval → safety filters → cost/latency → tracing → routing → prompt versioning. Capstones BRIEF-only. |
-| `security/digital-forensics/` | **NEW** Authorized digital forensics (18 modules, Rust): ethics/RoE → custody → hash → image/MBR-GPT → FAT/NTFS/ext → timeline → carve → memory → PCAP → browser/logs → report/seal. **No malware samples / unauthorized acquisition.** Capstones BRIEF-only. |
+| `security/digital-forensics/` | **NEW** Authorized digital forensics (18 modules, Rust): ethics/RoE → custody → hash → image/MBR-GPT → FAT/NTFS/ext → timeline → carve → memory → PCAP → browser/logs → report/seal. **No malware samples / unauthorized acquisition.** Capstones BRIEF-only (+ `custody-ledger` harness). |
+| `data/sql-rdbms/` | **NEW** SQL/RDBMS (16 modules, Rust): algebra → joins → isolation/MVCC → WAL → online DDL → PITR. ASCII diagrams on all LESSONs. |
+| `systems/containers-k8s/` | **NEW** Containers/K8s (16 modules, Rust): OCI → Pod/probes → Service/Ingress → NetPol → HPA/RBAC → rollout. Host-testable without cluster. |
+| `engineering/cicd-supply-chain/` | **NEW** CI/CD supply chain (16 modules, Rust): pipeline IR → SBOM/SLSA → Sigstore → admission → canary → provenance consumer. |
+| `networks/webrtc/` | **NEW** WebRTC (16 modules, Rust): SDP/ICE → RTP/RTCP → jitter/NACK → SFU → BWE → call QoS. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **51/51** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes newest: `security/digital-forensics/`).
+- **55/55** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
 
-1. **Templated / short `LESSON.md`** — deepen on 2-lab / C-domain tracks (`systems/binary`, `networks/networking`, `networks/protocols`, `systems/re-debug`, `networks/wireless`, `systems/embedded`, `languages/ds`, parts of `languages/c`) toward JS/Dart depth.
-2. **Capstones BRIEF-only** — all tracks: `projects/*/BRIEF.md` without starter harnesses.
-3. **Sketches** — intentional teaching façades (`*-sketch*`, host-sim, toy parsers). Keep labeled; promote selected ones when needed (TLS pinning, real OTel exporters, fuzz CI, KMP depth, Flutter crash/symbolication).
-4. **Ops façades vs real exporters** — observability / fuzz / secret-manager labs remain in-process on thinner tracks (see [`GAPS_REVIEW.md`](./GAPS_REVIEW.md), [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md)).
+1. **Capstones mostly BRIEF-only** — **6** runnable harnesses exist; ~291 BRIEFs still placeholder.
+2. **Sketches** — now **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster.
+3. **Optional domains** — classical ML/CV, Raft depth, Windows sysprog, GraphQL, payments/ledger, load/chaos track.
+4. Wave B façades added (OTLP, TLS pin, dual-reader secrets, mobile symbolicate, detection promote) — still in-process.
 
 ## Verify
 
@@ -105,6 +109,10 @@ cd mastercoder/networks/messaging-ext && cargo test --workspace --lib
 cd mastercoder/security/iam-identity && cargo test --workspace --lib
 cd mastercoder/engineering/llm-ai && cargo test --workspace --lib
 cd mastercoder/security/digital-forensics && cargo test --workspace --lib
+cd mastercoder/data/sql-rdbms && cargo test --workspace --lib
+cd mastercoder/systems/containers-k8s && cargo test --workspace --lib
+cd mastercoder/engineering/cicd-supply-chain && cargo test --workspace --lib
+cd mastercoder/networks/webrtc && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

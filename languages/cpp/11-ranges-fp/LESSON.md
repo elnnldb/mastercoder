@@ -10,6 +10,15 @@ pure normalize(s) → deterministic, no I/O
 edge load_and_normalize → may touch disk/network later
 ```
 
+
+## Diagram
+
+```text
+view | filter | transform | take
+  lazy pipeline · no intermediate containers
+  ranges:: algorithms + views compose
+```
+
 ## Labs
 
 - `11-01` — Ranges / algorithm pipeline

@@ -6,6 +6,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+## Diagram
+
+```text
+  bytes on wire
+       │
+       ▼
+  framer / tokenizer
+       │
+       ▼
+  typed values
+```
+
 ## Labs
 
 - `lab_00_01_incremental_consume` — Incremental byte consume

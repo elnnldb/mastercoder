@@ -49,6 +49,18 @@ Task cancellation must be checked; ignoring it wastes battery and races teardown
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `07-01` — Actor mailbox

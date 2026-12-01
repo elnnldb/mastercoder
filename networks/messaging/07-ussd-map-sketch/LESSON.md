@@ -1,10 +1,25 @@
 # 07 — USSD MAP sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable messaging **core** (authorized lab / interop only). Specs are industry references.
 
 ## Mental model
 
 High-level synthetic MAP invoke/return for USSD — no SS7 exploit.
+
+## Diagram
+
+```text
+  producer
+       │
+       ▼
+  broker / topic / queue
+       │
+       ▼
+  consumer ack
+```
 
 ## Labs
 

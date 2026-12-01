@@ -9,6 +9,14 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 This track is **authorized assessment methodology for defenders** — never an exploit kit.
 
+## Diagram
+
+```text
+  message ──► H ──► digest
+                 │
+                 └── integrity / fingerprint (not encryption)
+```
+
 ## Labs
 
 - `lab_12_01_chain_of_custody` — Chain of custody for assessment artifacts

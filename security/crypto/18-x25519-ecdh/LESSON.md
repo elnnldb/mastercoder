@@ -14,6 +14,18 @@ Never use raw ECDH output as an AEAD key without a KDF + domain separation.
 3. Include peer/public transcript fields in KDF `info` in real protocols (RFC 7748 notes).
 4. No custom Curve25519 math for production claims.
 
+## Diagram
+
+```text
+  inputs (key, msg, nonce)
+       │
+       ▼
+  primitive
+       │
+       ▼
+  tag / ciphertext / shared secret
+```
+
 ## Labs
 
 - `18-01` — X25519 ephemeral agreement

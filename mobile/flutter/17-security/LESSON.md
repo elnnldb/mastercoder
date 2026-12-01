@@ -10,6 +10,18 @@ Host+path allowlists
 Strip script / block hosts
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 17-01…17-03. Storage policy; deep link prefixes; xssHygiene.

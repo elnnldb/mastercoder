@@ -26,6 +26,15 @@ Sync  → can share &T across threads (T: Sync ⇒ &T: Send)
 - Hold locks for short critical sections only.
 - `parking_lot` / `tokio::sync` later — first master std.
 
+
+## Diagram
+
+```text
+thread::spawn · channel (mpsc)
+  Arc<Mutex<T>> / RwLock / atomics
+  Send + Sync bounds gate sharing
+```
+
 ## Labs
 
 - `08-01` … `08-04`

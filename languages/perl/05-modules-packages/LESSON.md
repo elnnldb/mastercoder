@@ -48,6 +48,15 @@ Export intentionally. Version your packages. Control @INC deliberately in apps a
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+package Foo;  use Foo;
+  @EXPORT / @EXPORT_OK · Exporter
+  lib paths · use vs require
+```
+
 ## Labs
 
 - `05-01` — Exporter\n- `05-02` — Version & lib

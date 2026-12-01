@@ -1,6 +1,21 @@
 # 05 — Calling conventions
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Calling conventions.
+
+## Diagram
+
+```text
+  caller                    callee
+    │  args in regs / stack   │
+    │────────────────────────►│
+    │  save FP/LR, locals     │
+    │  compute                │
+    │◄────────────────────────│
+    │  return value in reg    │
+```
 
 ## Labs
 

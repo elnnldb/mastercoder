@@ -12,6 +12,18 @@ Graceful shutdown, backpressure, FD limits kill servers in prod.
 2. Bound queues; shed load.
 3. Raise/monitor RLIMIT_NOFILE consciously.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `14-01` — Graceful shutdown

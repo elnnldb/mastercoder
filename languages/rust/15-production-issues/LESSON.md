@@ -18,6 +18,18 @@ Expert code fails **loudly, locally, and observably** — and degrades under loa
 - Retry with **budget + backoff schedule** (inject sleep for tests).
 - Measure before micro-optimizing; then kill needless clone/alloc.
 
+
+## Diagram
+
+```text
+Symptom → measure → hypothesize → fix → verify
+  ┌─────────┐   ┌──────┐   ┌───────┐
+  │ latency │   │ CPU  │   │ leaks │
+  │ errors  │──▶│ heap │──▶│ races │
+  └─────────┘   └──────┘   └───────┘
+  Reproduce locally · add guardrails · ship
+```
+
 ## Labs
 
 - `15-01` — Cancellation without hangs

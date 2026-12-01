@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 Focus: **building SDKs and libraries** others consume — stable surfaces, versioning, packaging, docs.
 
+## Diagram
+
+```text
+  public API surface
+       │
+       ▼
+  semver + compat
+       │
+       ▼
+  consumer app
+```
+
 ## Labs
 
 - `lab_00_01_library_vs_app` — Library vs application

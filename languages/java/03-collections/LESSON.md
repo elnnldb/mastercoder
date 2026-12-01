@@ -49,6 +49,17 @@ Choose structures by access pattern: ArrayList for random access, LinkedHashMap 
 2. What does fail-fast actually guarantee?
 3. Difference between List.of and new ArrayList<>(List.of)?
 
+
+## Diagram
+
+```text
+Collection
+  ├─ sequence: index / iterate
+  ├─ map:      key → value
+  └─ set:      unique membership
+  grow · shrink · iterate · transform
+```
+
 ## Labs
 
 - `03-01` — Frequency map mastery

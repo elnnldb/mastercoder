@@ -12,6 +12,18 @@ Signals interrupt; handlers run async; only async-signal-safe calls allowed.
 2. Use self-pipe or volatile sig_atomic_t for event-loop integration.
 3. Mask carefully during critical sections.
 
+## Diagram
+
+```text
+  bitstream / boxes
+       │
+       ▼
+  parse headers
+       │
+       ▼
+  access units / frames
+```
+
 ## Labs
 
 - `01-01` — sigaction + mask

@@ -7,6 +7,13 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
 
+## Diagram
+
+```text
+  Publisher ── PUBLISH ──► Broker ── PUBLISH ──► Subscriber
+                   │ retain / QoS 0|1|2
+```
+
 ## Labs
 
 - `lab_02_01_mqtt_broker_fake` — In-process MQTT broker fake

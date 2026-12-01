@@ -49,6 +49,18 @@ the wire. Map status codes; retry only 429/5xx with a capped attempt budget.
 2. Where would a real app inject the fake vs production adapter?
 3. What fails in production if this module is wrong?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `05-01` — URLProtocol mock client

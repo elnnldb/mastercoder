@@ -6,6 +6,19 @@
 
 Leases expire; renew only while valid and within max TTL.
 
+## Diagram
+
+```text
+  app ── request ──► secrets engine / HSM
+                         │
+                         ▼
+                    lease + TTL + secret
+                         │
+              renew ─────┼───── revoke
+                         ▼
+                      expire
+```
+
 ## Labs
 
 - `02-01` — Lease expire gate (`lab_02_01_lease_expire`)

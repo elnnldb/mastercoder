@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+Generic[T] · TypeVar · ParamSpec · TypedDict
+  overload · Literal · Annotated
+  gradual typing: hints ≠ runtime (usually)
+```
+
 ## Labs
 
 - `lab_02_01_generics_bounds` — Generics, bounds, TypeVar

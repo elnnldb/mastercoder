@@ -1,5 +1,8 @@
 # 10 — SIMD NEON sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
@@ -11,6 +14,15 @@ C calls into .S under AAPCS64; registers and stack are the ABI contract.
 1. Trace registers on paper before changing code.
 2. Keep SP 16-byte aligned across calls.
 3. Darwin C symbols need `_` in `.S`.
+
+## Diagram
+
+```text
+  L1 → L2 → L3 → DRAM → disk / net
+   │     (latency grows ~10× each hop)
+
+  VA ──► page tables / TLB ──► PA
+```
 
 ## Labs
 

@@ -49,6 +49,16 @@ Inline functions eliminate lambda allocations and enable `reified` type params. 
 2. Lambda with receiver vs plain lambda?
 3. Why DslMarker?
 
+
+## Diagram
+
+```text
+receiver lambda: build {
+  child { ... }   // this = builder
+}
+inline · noinline · crossinline · reified
+```
+
 ## Labs
 
 - `05-01` — Inline reified filterIs

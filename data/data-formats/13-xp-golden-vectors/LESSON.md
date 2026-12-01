@@ -6,6 +6,13 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+## Diagram
+
+```text
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
+
 ## Labs
 
 - `lab_13_01_golden_varint` — Golden varint vectors

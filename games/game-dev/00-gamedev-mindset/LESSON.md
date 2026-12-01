@@ -6,6 +6,18 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Realtime constraints; 16.67ms frame budget at 60 Hz.
 
+## Diagram
+
+```text
+  input
+       │
+       ▼
+  simulate / update
+       │
+       ▼
+  render / present
+```
+
 ## Labs
 
 - `00-01` — Frame budget 16.67ms (`lab_00_01_frame_budget`)

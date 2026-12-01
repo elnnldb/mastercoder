@@ -49,6 +49,16 @@ Coroutines are **structured**: children fail/cancel with parents. Prefer `corout
 2. withTimeout vs delay forever?
 3. When Dispatchers.IO?
 
+
+## Diagram
+
+```text
+CoroutineScope ──▶ launch/async
+       │
+  Job cancel ──▶ cooperative cancellation
+  Dispatchers · structured concurrency
+```
+
 ## Labs
 
 - `02-01` — Structured async sum

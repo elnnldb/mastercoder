@@ -1,10 +1,22 @@
 # 08 — BGP OPEN/KEEPALIVE
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable IP services sketches (golden bytes; no live network). Defensive parse only.
 
 ## Mental model
 
 BGP OPEN/KEEPALIVE.
+
+## Diagram
+
+```text
+  Marker / length / type
+       │
+       ▼
+  OPEN fields + KEEPALIVE
+```
 
 ## Labs
 

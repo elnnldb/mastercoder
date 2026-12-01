@@ -12,6 +12,18 @@ Compressors trade CPU + memory for fewer bits; wrappers add integrity + metadata
 2. Cite the RFC section when parsing wire bytes.
 3. Cap expansion on untrusted input.
 
+## Diagram
+
+```text
+  MAJOR.MINOR.PATCH
+       │
+       ├── MAJOR: breaking
+       ├── MINOR: additive compat
+       └── PATCH: fix compat
+
+  public surface ⊆ semver contract
+```
+
 ## Labs
 
 - `15-01` — Codec trait

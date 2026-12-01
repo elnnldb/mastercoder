@@ -2,6 +2,18 @@
 
 Safe RE scope.
 
+## Diagram
+
+```text
+  engagement request
+       │
+       ▼
+  written authorization + scope / RoE
+       │
+       ├── in-scope  → proceed (logging / evidence)
+       └── out-of-scope → STOP
+```
+
 ## Labs
 
 - `14-01` — RE scope policy

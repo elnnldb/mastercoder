@@ -64,6 +64,15 @@ sendables — not arbitrary object identity or most closures.
 2. When is a worker pool better than N× `Isolate.run`?
 3. Copy vs transfer — when does TransferableTypedData win?
 
+
+## Diagram
+
+```text
+Isolate A          Isolate B
+  heap A   ←msg→    heap B
+  no shared memory · SendPort / ReceivePort
+```
+
 ## Labs
 
 - `06-01` — Isolate.run

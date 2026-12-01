@@ -31,6 +31,15 @@ Prefer iteration for deep lists in JS (stack limits). Know that reducers can fus
 
 FP makes **refactoring** safer (XP value): pure functions are trivially testable and movable. That is why FP + TDD reinforce each other.
 
+
+## Diagram
+
+```text
+value ──▶ map ──▶ filter ──▶ fold → result
+  pure f(x) · compose g∘f · immutable data
+  effects at the edges, not in the core
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

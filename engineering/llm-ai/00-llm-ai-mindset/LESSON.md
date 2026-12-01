@@ -7,6 +7,18 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 LLM / AI mindset.
 
+## Diagram
+
+```text
+  prompt + tools + memory
+       │
+       ▼
+  model / agent loop
+       │
+       ▼
+  grounded response
+```
+
 ## Labs
 
 - `00-01` — Model vs system (`lab_00_01_model_vs_system`)

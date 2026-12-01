@@ -6,6 +6,13 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Load bytes → validate magic → AssetHandle.
 
+## Diagram
+
+```text
+  writer ──► pipe/FIFO buffer ──► reader
+                 │ capacity / blocking
+```
+
 ## Labs
 
 - `11-01` — Magic-byte validate (`lab_11_01_magic_validate`)

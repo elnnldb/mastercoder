@@ -12,6 +12,12 @@ Use CSPRNG (`getrandom` / `ring::SystemRandom`) — never `rand::thread_rng` for
 2. Prefer URL-safe encoding for tokens in URLs/headers.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  see `src/lab_*.rs`
+```
+
 ## Labs
 
 - `04-01` / `04-02` — see `src/lab_*.rs`

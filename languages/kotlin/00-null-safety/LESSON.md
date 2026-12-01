@@ -49,6 +49,14 @@ Kotlin's null safety is a type-system feature. After `if (x != null)`, locals sm
 2. What does !! actually do at runtime?
 3. How do you tame a platform type?
 
+
+## Diagram
+
+```text
+T? ──▶ ?. / ?: / !! / requireNotNull ──▶ T
+  platform types from Java · smart casts
+```
+
 ## Labs
 
 - `00-01` — Null promotion & elvis

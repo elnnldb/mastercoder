@@ -49,6 +49,17 @@ Kotlin read-only `List` is a view contract (may still be mutable underneath). Pr
 2. When groupBy over fold?
 3. What does toList() force on a Sequence?
 
+
+## Diagram
+
+```text
+Collection
+  ├─ sequence: index / iterate
+  ├─ map:      key → value
+  └─ set:      unique membership
+  grow · shrink · iterate · transform
+```
+
 ## Labs
 
 - `03-01` — Frequencies & groupBy

@@ -9,6 +9,15 @@ Container owns elements → iterators denote positions → algorithms consume ra
 erase-remove: remove shifts, erase shrinks
 ```
 
+
+## Diagram
+
+```text
+Containers ──▶ Iterators ──▶ Algorithms
+  vector/map/unordered_* · begin/end · sort/find
+  complexity guarantees are part of the API
+```
+
 ## Labs
 
 - `04-01` — Containers + algorithms

@@ -1,0 +1,9 @@
+[package]
+name = "m14_security_consent_freshness"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

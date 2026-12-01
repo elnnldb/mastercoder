@@ -6,6 +6,21 @@
 
 Identity → path capability; deny by default.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `04-01` — Identity → path capability (`lab_04_01_identity_path_cap`)

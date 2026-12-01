@@ -49,6 +49,17 @@ Jail paths. Cap sizes. Redact secrets from logs. Never concatenate SQL/shell. Tr
 2. What keys to redact?
 3. Injection prevention?
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `13-01` — Path jail

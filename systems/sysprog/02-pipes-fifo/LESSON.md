@@ -12,6 +12,13 @@ Pipe = kernel buffer + two FDs; FIFO has a pathname; both are unidirectional byt
 2. PIPE_BUF atomicity for small writes.
 3. FIFO open blocks until both ends present (unless O_NONBLOCK).
 
+## Diagram
+
+```text
+  writer ──► pipe/FIFO buffer ──► reader
+                 │ capacity / blocking
+```
+
 ## Labs
 
 - `02-01` — Anonymous pipe

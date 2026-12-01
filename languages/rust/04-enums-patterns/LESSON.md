@@ -17,6 +17,15 @@ guards / @ bindings → refine without losing values
 - Avoid `_` when adding a variant should break the build.
 - `if let` / `let … else` for one-variant focus; `match` when multi-way.
 
+
+## Diagram
+
+```text
+enum E { A(T), B { x: U }, C }
+match e { A(v) => ..., _ => ... }  // exhaustive
+  if let · while let · matches!
+```
+
 ## Labs
 
 - `04-01` — Exhaustive traffic light

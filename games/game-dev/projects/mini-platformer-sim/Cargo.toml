@@ -1,0 +1,10 @@
+[package]
+name = "mini-platformer-sim"
+version = "0.1.0"
+edition = "2021"
+description = "Fixed-timestep platformer sim with AABB ground collision (host-testable)"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

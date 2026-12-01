@@ -6,6 +6,18 @@ Host-testable IP services sketches (golden bytes; no live network). Defensive pa
 
 IP services mindset.
 
+## Diagram
+
+```text
+  host / resolver
+       │
+       ▼
+  ICMP / DNS / DHCP …
+       │
+       ▼
+  reachability
+```
+
 ## Labs
 
 - `00-01` — Control-plane vs data-plane (`lab_00_01_control_vs_data_plane`)

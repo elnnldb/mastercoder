@@ -49,6 +49,17 @@ TDD drives design. Prefer fakes implementing ports. Characterization tests lock 
 2. YAGNI?
 3. Characterization when?
 
+
+## Diagram
+
+```text
+Red → Green → Refactor
+  ┌──────┐   ┌──────┐   ┌─────────┐
+  │ fail │ → │ pass │ → │ clean   │
+  └──────┘   └──────┘   └─────────┘
+  Unit ──▶ Integration ──▶ E2E (pyramid)
+```
+
 ## Labs
 
 - `10-01` — TDD FizzBuzz

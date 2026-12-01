@@ -7,6 +7,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
 
+## Diagram
+
+```text
+  L1 → L2 → L3 → DRAM → disk / net
+   │     (latency grows ~10× each hop)
+
+  VA ──► page tables / TLB ──► PA
+```
+
 ## Labs
 
 - `lab_06_01_write_through` — Write-through cache

@@ -10,6 +10,18 @@ Exclusive status labels
 Second-use rule
 ```
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Do This
 
 Study 12-01/12-02; complete written 12-03 Answers. Blind redo badgeLabel.

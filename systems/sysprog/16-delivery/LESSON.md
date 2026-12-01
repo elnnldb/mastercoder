@@ -12,6 +12,18 @@ Libraries need semver + manpages; ABI is a product.
 2. SYNOPSIS is a contract.
 3. Don't break SONAME casually.
 
+## Diagram
+
+```text
+  user request
+       │
+       ▼
+  syscall
+       │
+       ▼
+  kernel resource
+```
+
 ## Labs
 
 - `16-01` — Semver compare

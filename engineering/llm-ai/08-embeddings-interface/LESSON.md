@@ -7,6 +7,15 @@ Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 
 Embeddings interface.
 
+## Diagram
+
+```text
+  query ──► embed ──► retrieve chunks
+                           │
+                           ▼
+                    prompt + context ──► model ──► answer
+```
+
 ## Labs
 
 - `08-01` — EmbedRequest / Response (`lab_08_01_embed_request_response`)

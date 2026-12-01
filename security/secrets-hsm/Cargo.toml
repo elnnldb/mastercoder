@@ -16,7 +16,8 @@ members = [
     "12-attestation-evidence-sketch",
     "13-rotation-dual-write",
     "14-break-glass-audit",
-    "15-delivery-secret-zeroize"
+    "15-delivery-secret-zeroize",
+    "16-dual-reader-brownout",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

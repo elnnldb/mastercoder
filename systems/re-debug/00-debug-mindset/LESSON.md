@@ -2,6 +2,18 @@
 
 Debug mindset.
 
+## Diagram
+
+```text
+  symptom
+       │
+       ▼
+  narrow hypothesis
+       │
+       ▼
+  confirm with evidence
+```
+
 ## Labs
 
 - `00-01` — Repro minimize

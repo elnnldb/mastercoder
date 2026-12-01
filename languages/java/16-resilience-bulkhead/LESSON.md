@@ -50,6 +50,18 @@ Circuit breakers stop calling a dying dependency after a failure threshold, then
 2. Why a separate pool per dependency?
 3. What does a timeout return vs throw?
 
+
+## Diagram
+
+```text
+requests ──▶ bulkhead (isolates)
+                 │
+        ┌────────┼────────┐
+        ▼        ▼        ▼
+     pool A   pool B   reject
+  circuit + timeout wrap each call
+```
+
 ## Labs
 
 - `16-01` — Circuit breaker

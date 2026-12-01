@@ -1,10 +1,19 @@
 # 13 — KYC document check sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 **DEFENSIVE / GATES / VALIDATE / FAIL-CLOSED / LIFECYCLE ONLY — no credential stuffing, token theft PoCs, KYC fraud, or MFA bypass.**
 
 ## Mental model
 
 Document checks are typed results: doc type + expiry + face-match *result enum* — never biometrics attack content.
+
+## Diagram
+
+```text
+  collected → under_review → verified | rejected
+```
 
 ## Labs
 

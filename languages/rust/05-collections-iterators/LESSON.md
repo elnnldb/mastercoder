@@ -16,6 +16,15 @@ Adapters don’t allocate until consumed. `collect` is the usual sink; pick the 
 - Implement `Iterator` for custom sequences; implement `IntoIterator` for owning containers.
 - Know `size_hint` matters for `collect` capacity.
 
+
+## Diagram
+
+```text
+Vec/HashMap/... ──▶ .iter()/.into_iter()
+  Adapter: map/filter/flat_map
+  Consumer: collect/fold/for_each
+```
+
 ## Labs
 
 - `05-01` — frequencies + capacity

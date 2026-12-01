@@ -12,6 +12,18 @@ Architecture is reversible decisions + feedback loops, not framework fashion.
 2. Boundaries beat cleverness; measure coupling.
 3. Production feedback (SLOs, incidents) closes the loop.
 
+## Diagram
+
+```text
+  request (method + path + headers)
+       │
+       ▼
+  route table (priority / specificity)
+       │
+       ▼
+  plugin chain → upstream
+```
+
 ## Labs
 
 - `11-01 Strangler route`

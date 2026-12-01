@@ -48,6 +48,15 @@ Regexes are maintainability hazards. Named captures and qr with /x are the produ
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+m//  s///  qr//
+  engine: NFA backtracking
+  capture ($1) · named (?<n>) · /x readability
+```
+
 ## Labs
 
 - `03-01` — Match & captures\n- `03-02` — Subst & qr

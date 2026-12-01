@@ -6,6 +6,18 @@
 
 active/standby health check gate.
 
+## Diagram
+
+```text
+  packet (5-tuple)
+       │
+       ▼
+  ordered rules ── match? ──yes──► action (allow/deny/log)
+       │ no
+       ▼
+  next rule … → default deny
+```
+
 ## Labs
 
 - `12-01` — Health-check probe result (`lab_12_01_health_check`)

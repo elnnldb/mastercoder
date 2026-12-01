@@ -1,11 +1,23 @@
 # 08 — Vector DB sketch (embeddings + cosine top-k)
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
 
 ## Mental model
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All external systems (brokers, caches, vector stores, PLCs) are **in-process fakes** — the point is the mental model.
+
+## Diagram
+
+```text
+  query ──► embed ──► retrieve chunks
+                           │
+                           ▼
+                    prompt + context ──► model ──► answer
+```
 
 ## Labs
 

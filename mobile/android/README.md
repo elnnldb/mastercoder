@@ -48,6 +48,7 @@ make test
 | 13 | [Security Keystore Sketch](./13-security-keystore-sketch/) | integrity + seal/unseal |
 | 14 | [Production ANR / Crash](./14-production-anr-crash/) | main budget, fingerprint |
 | 15 | [Play Delivery](./15-play-delivery/) | versionCode, staged halt |
+| 16 | [Crash symbolicate façade](./16-crash-symbolicate-facade/) | R8 map parse + retrace |
 
 ## Capstones
 

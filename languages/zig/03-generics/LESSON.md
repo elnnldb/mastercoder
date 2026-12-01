@@ -6,6 +6,14 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+fn List(comptime T: type) type { ... }
+  comptime specialization · anytype
+```
+
 ## Labs
 
 - `lab_03_01_generic_stack` — Generic Stack(T)

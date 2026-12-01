@@ -18,6 +18,20 @@ tagged: enum kind + union payload
    for type-punning; prefer `memcpy` for portable punning (module 09).
 3. Opaque structs in headers hide layout (module 11 / 17).
 
+
+## Diagram
+
+```text
+struct: fields laid out in order (+ padding)
+  ┌────┬────┬────┐
+  │ a  │pad │ b  │
+  └────┴────┴────┘
+union: overlapping storage
+  ┌──────────┐
+  │  same    │  ← only one active member
+  └──────────┘
+```
+
 ## Labs
 
 - `03-01` — Struct layout & packing awareness

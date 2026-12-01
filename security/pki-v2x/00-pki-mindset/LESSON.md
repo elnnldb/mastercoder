@@ -6,6 +6,21 @@
 
 Trust anchors pin what you believe; validation fails closed on unknown.
 
+## Diagram
+
+```text
+  root CA
+       │
+       ▼
+  intermediate
+       │
+       ▼
+  end-entity cert
+       │
+       ▼
+  verifier trust anchor
+```
+
 ## Labs
 
 - `00-01` — Trust anchor pin (`lab_00_01_trust_anchor`)

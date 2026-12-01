@@ -49,6 +49,15 @@ Objects live on the heap until unreachable from GC roots. Escape analysis may sc
 2. Weak vs Soft reference clearing?
 3. Why does StringBuilder beat + in a loop?
 
+
+## Diagram
+
+```text
+new Object ──▶ young gen ──▶ survivor ──▶ old
+  GC pause · roots · escape analysis
+  prefer fewer allocations in hot paths
+```
+
 ## Labs
 
 - `06-01` — Weak canonical cache

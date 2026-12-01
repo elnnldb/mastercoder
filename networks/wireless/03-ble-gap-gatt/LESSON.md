@@ -2,6 +2,17 @@
 
 Advertising PDUs and attribute tables are the BLE surface.
 
+## Diagram
+
+```text
+  Reader / Phone                 Tag / SE / Peer
+       │                              │
+       │  RF / ISO14443 / ATT         │
+       │─────────────────────────────►│
+       │  APDU / GATT response        │
+       │◄─────────────────────────────│
+```
+
 ## Labs
 
 - `03-01` — Adv PDU parse

@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+class · @abstractmethod · Protocol (struct. type)
+  MRO: C3 linearization
+  duck typing + typing.Protocol
+```
+
 ## Labs
 
 - `lab_01_01_abc_protocols` — ABCs and structural protocols

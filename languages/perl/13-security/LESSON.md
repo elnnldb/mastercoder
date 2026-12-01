@@ -48,6 +48,17 @@ Validate before open/system. Jail paths under a root. Reject traversal.
 2. What invariant must hold after your wipe/rebuild?
 3. How would you teach this in five minutes?
 
+
+## Diagram
+
+```text
+Trust boundary
+  untrusted input ──▶ validate/sanitize ──▶ core logic
+                         │
+                    deny by default
+  secrets → vault/env (never repo) · least privilege
+```
+
 ## Labs
 
 - `13-01` — Taint awareness\n- `13-02` — Path jail

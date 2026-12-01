@@ -49,6 +49,16 @@ Commit the Gradle wrapper. Use Java toolchains so CI JDK matches. Version catalo
 2. What is a toolchain?
 3. catalog vs hard-coded coords?
 
+
+## Diagram
+
+```text
+settings.gradle · build.gradle.kts
+       │
+  resolve ──▶ compileKotlin ──▶ test ──▶ publish
+  toolchains · versions catalog · multiplatform
+```
+
 ## Labs
 
 - `12-01` — Classpath first-wins

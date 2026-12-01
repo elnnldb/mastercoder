@@ -2,6 +2,13 @@
 
 Conn intervals and batching trade joules for lag.
 
+## Diagram
+
+```text
+  register < L1 < L2 < L3 < DRAM < SSD < net
+     ~1ns    ~ns   ~10ns ~40ns  ~100ns  ~µs   ~ms
+```
+
 ## Labs
 
 - `08-01` — Interval budget

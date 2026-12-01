@@ -6,6 +6,18 @@
 
 Personal access tokens carry scopes; resource access requires scope ∩ resource policy.
 
+## Diagram
+
+```text
+  authorized scope
+       │
+       ▼
+  discover → test → evidence
+       │
+       ▼
+  finding (severity / CVSS sketch) → retest
+```
+
 ## Labs
 
 - `07-01` — Scope set model (`lab_07_01_scope_set`)

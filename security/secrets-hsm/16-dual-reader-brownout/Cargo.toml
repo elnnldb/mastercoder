@@ -1,0 +1,6 @@
+[package]
+name = "m16_dual_reader_brownout"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

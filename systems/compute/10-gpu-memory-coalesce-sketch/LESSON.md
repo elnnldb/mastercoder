@@ -1,9 +1,21 @@
 # 10 — GPU memory coalesce sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 ## Mental model
 
 ```
 Consecutive addresses → fewer memory transactions. Bank conflicts serialize shared loads.
+```
+
+## Diagram
+
+```text
+  L1 → L2 → L3 → DRAM → disk / net
+   │     (latency grows ~10× each hop)
+
+  VA ──► page tables / TLB ──► PA
 ```
 
 ## Labs

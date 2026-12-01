@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+std.Thread.spawn ──▶ join
+  Mutex · Condition · atomic
+  (async frames language-status dependent)
+```
+
 ## Labs
 
 - `lab_05_01_thread_counter` — `std.Io.Mutex`-protected counter (Zig 0.17+)

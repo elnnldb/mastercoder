@@ -6,6 +6,13 @@ Host-testable engine **core** (no GPU/window). Real rendering (wgpu/Vulkan/Metal
 
 Vec2/Vec3, Mat3/Mat4 multiply, normalize (IEEE 754).
 
+## Diagram
+
+```text
+  local TRS ──► parent ──► … ──► world matrix
+  v_world = M_world * v_local
+```
+
 ## Labs
 
 - `02-01` — Vec2/Vec3 ops + normalize (`lab_02_01_vec_ops`)

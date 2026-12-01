@@ -10,6 +10,18 @@ Element = identity in the tree
 RenderObject = layout + paint + hit-test
 ```
 
+## Diagram
+
+```text
+  Widget (immutable config)
+       │ inflate / update
+       ▼
+  Element ──► RenderObject
+       │
+       ▼
+  layout → paint → composite
+```
+
 ## Do This
 
 Study filled `lib/lab_00_0*.dart`. Run `./scripts/run-lab.sh 00-01` … `00-03`. Trace key reuse vs new key. Then HARD MODE wipe bodies.

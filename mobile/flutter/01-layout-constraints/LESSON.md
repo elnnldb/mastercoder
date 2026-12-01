@@ -10,6 +10,18 @@ Child picks a size within them
 Flex distributes free space by flex factors
 ```
 
+## Diagram
+
+```text
+  parent constraints
+       │
+       ▼
+  child size / position
+       │
+       ▼
+  paint / hit-test
+```
+
 ## Do This
 
 Study 01-01…01-03. Run labs. Force a tight box, Expanded row, CornerLayout. Wipe and rebuild.

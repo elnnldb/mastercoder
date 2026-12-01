@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+attr access ──▶ data descriptor (__get__/__set__)
+  class creation ──▶ metaclass __new__/__init__
+  type(name, bases, ns)
+```
+
 ## Labs
 
 - `lab_06_01_typed_descriptor` — Data descriptors

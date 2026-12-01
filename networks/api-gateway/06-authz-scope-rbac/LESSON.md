@@ -6,6 +6,21 @@ Host-testable gateway **core** (no Envoy/Kong/nginx). Product proxies are indust
 
 Authz scope / RBAC.
 
+## Diagram
+
+```text
+  Principal / Subject
+       │  credentials / assertion
+       ▼
+  Identity provider ──► token / session
+       │
+       ▼
+  Policy engine (RBAC / ABAC)
+       │ allow / deny
+       ▼
+  Resource
+```
+
 ## Labs
 
 - `06-01` — Scope allow (`lab_06_01_scope_allow`)

@@ -36,6 +36,15 @@ Headless = behavior + a11y, no visual lock-in. Your design system wraps headless
 
 `projects/headless-select` is where this becomes real.
 
+
+## Diagram
+
+```text
+module boundaries · DI · adapters
+  error boundaries · retry/backoff
+  feature folders over layer sprawl
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).

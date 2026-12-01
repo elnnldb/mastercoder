@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — Secure SDLC gates, reviews, and response — never exploit kits.
 
+## Diagram
+
+```text
+  requirements
+       │
+       ▼
+  design / threat model
+       │
+       ▼
+  build + verify
+```
+
 ## Labs
 
 - `lab_00_01_cia_triad` — CIA triad classify assets

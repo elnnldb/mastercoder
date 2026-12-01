@@ -2,6 +2,18 @@
 
 Debugger mental model.
 
+## Diagram
+
+```text
+  failure symptom
+       │
+       ▼
+  reproduce + capture (log / core / bt)
+       │
+       ▼
+  narrow → fix → regression check
+```
+
 ## Labs
 
 - `02-01` — Breakpoint table

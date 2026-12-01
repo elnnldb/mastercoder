@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-cicd-mindset",
+    "01-pipeline-stages-ir",
+    "02-artifact-hash-attest",
+    "03-sbom-generate-consume-sketch",
+    "04-provenance-slsa-sketch",
+    "05-sigstore-verify-sketch",
+    "06-admission-policy-gate",
+    "07-secret-scan-ci-gate",
+    "08-dependency-diff-break",
+    "09-ephemeral-runner-isolation",
+    "10-matrix-build-sketch",
+    "11-cache-poison-awareness",
+    "12-oidc-federated-cloud-sketch",
+    "13-canary-deploy-gate",
+    "14-rollback-revision-pin",
+    "15-delivery-provenance-consumer",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.cicd_supply_chain]
+description = "Hardcore CI/CD & supply-chain track (Rust) — pipelines, SBOM, SLSA, Sigstore structure, admission; defense-only"

@@ -6,6 +6,17 @@ Host-testable messaging **core** (authorized lab / interop only). Specs are indu
 
 HMAC header sketch (RFC 2104) + retry schedule.
 
+## Diagram
+
+```text
+  message ║ key
+       │
+       ▼
+  HMAC / MAC ──► tag
+       │
+  verify: recompute + const-time compare
+```
+
 ## Labs
 
 - `11-01` — HMAC header sketch (`lab_11_01_hmac_header_sketch`)

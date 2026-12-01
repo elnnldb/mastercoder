@@ -7,6 +7,18 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 All examples are **defensive** — secure coding, detection, hardening.
 
+## Diagram
+
+```text
+  Client                         Server
+    │  ClientHello                  │
+    │──────────────────────────────►│
+    │  ServerHello + Cert + Done │
+    │◄──────────────────────────────│
+    │  Finished / app keys          │
+    │◄─────────────────────────────►│
+```
+
 ## Labs
 
 - `lab_11_01_rest_envelope` — At-rest envelope seal sketch

@@ -18,6 +18,16 @@ overrides beat defaults; missing keys use defaults
 - Flags are runtime; Cargo features are compile-time (see module 16).
 - Never read env ad-hoc deep in business logic — inject config.
 
+
+## Diagram
+
+```text
+env/file/flags ──▶ schema validate ──▶ typed Config
+                              │
+                         feature flags
+                         on/off · rollout %
+```
+
 ## Labs
 
 - `21-01` — Typed config from key/value map

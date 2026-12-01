@@ -12,6 +12,18 @@ C calls into .S under AAPCS64; registers and stack are the ABI contract.
 2. REX.W widens to 64-bit; ModRM encodes reg/rm.
 3. Syscall ABI differs from AAPCS64 — do not mix.
 
+## Diagram
+
+```text
+  caller                    callee
+    │  args in regs / stack   │
+    │────────────────────────►│
+    │  save FP/LR, locals     │
+    │  compute                │
+    │◄────────────────────────│
+    │  return value in reg    │
+```
+
 ## Labs
 
 - `08-01` — REX/ModRM decode

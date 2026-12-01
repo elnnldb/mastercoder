@@ -6,6 +6,15 @@
 Time ≈ bytes/bandwidth + latency. Pageable pays a staging tax; pinned can DMA.
 ```
 
+## Diagram
+
+```text
+  L1 → L2 → L3 → DRAM → disk / net
+   │     (latency grows ~10× each hop)
+
+  VA ──► page tables / TLB ──► PA
+```
+
 ## Labs
 
 - `11-01 PCIe budget`

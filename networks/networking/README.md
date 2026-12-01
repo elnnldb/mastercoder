@@ -34,6 +34,7 @@ make test
 | 14 | [Partial fail](./14-production-partial-fail/) | Assemble + budget |
 | 15 | [Spoof detect](./15-security-spoof-detect/) | Defensive checks |
 | 16 | [Observability](./16-delivery-observability/) | Metrics + spans |
+| 17 | [TLS pin rotation](./17-tls-pin-rotation-drill/) | SPKI allowlist + rotate window |
 
 ## Rules
 

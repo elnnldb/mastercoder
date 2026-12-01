@@ -2,6 +2,18 @@
 
 Firmware artifact tags and checksum gates.
 
+## Diagram
+
+```text
+  tokenize + tools
+       │
+       ▼
+  model step
+       │
+       ▼
+  parse / act / respond
+```
+
 ## Labs
 
 - `13-01` — Artifact tag

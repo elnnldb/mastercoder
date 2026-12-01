@@ -12,6 +12,17 @@ AEAD = encrypt + authenticate. Teaching XOR+HMAC is NOT FOR PROD.
 2. Production: AES-GCM / ChaCha20-Poly1305 via `ring` or OS TLS stacks.
 3. Teaching stubs carry **NOT FOR PROD** warnings.
 
+## Diagram
+
+```text
+  key + nonce + AAD + plaintext
+              │
+              ▼
+         AEAD seal ──► ciphertext ║ tag
+              │
+         open / verify ──► plaintext or FAIL
+```
+
 ## Labs
 
 - `05-01` / `05-02` — see `src/lab_*.rs`

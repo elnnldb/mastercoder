@@ -50,6 +50,18 @@ Deterministic clocks make time-based logic host-testable.
 2. What does the spy assert after a failed load?
 3. Fake vs stub vs spy — one sentence each?
 
+## Diagram
+
+```text
+  state change
+       │
+       ▼
+  rebuild / diff widget|view tree
+       │
+       ▼
+  render / commit
+```
+
 ## Labs
 
 - `12-01` — Fake clock/repo

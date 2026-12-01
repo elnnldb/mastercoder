@@ -3,9 +3,38 @@
 Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
 **Safety:** defense filters/allowlists only — no jailbreak cookbooks.
 
+Planner agents iterate plan → act → observe until a goal or budget is hit. Without a hard max-steps abort, a confused loop burns tokens and tools forever—the runaway-agent failure mode every production agent runtime must gate.
+
 ## Mental model
 
 Agents planner loop.
+
+## Diagram
+
+```text
+                 ┌──────────────────────┐
+                 │        PLAN          │
+                 │  (next action / goal)│
+                 └──────────┬───────────┘
+                            │
+                            ▼
+                 ┌──────────────────────┐
+                 │         ACT          │
+                 │  tool / API / write  │
+                 └──────────┬───────────┘
+                            │
+                            ▼
+                 ┌──────────────────────┐
+                 │       OBSERVE        │
+                 │  result → memory     │
+                 └──────────┬───────────┘
+                            │
+              steps < max? ─┼─ yes ──► back to PLAN
+                            │
+                           no
+                            ▼
+                         ABORT / DONE
+```
 
 ## Labs
 

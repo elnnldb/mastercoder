@@ -18,6 +18,7 @@
 | `13-rotation-dual-write` | **NIST SP 800-57** rotation | Old+new active window |
 | `14-break-glass-audit` | Break-glass / privileged access (industry) | Emergency + mandatory audit |
 | `15-delivery-secret-zeroize` | Secure memory hygiene; CI secret scanning | Zeroize-on-drop + scan gate |
+| `16-dual-reader-brownout` | **NIST SP 800-57** rotation | Dual-write + stale reader revoke |
 
 Primary anchors: **NIST SP 800-57**, **PKCS#11**, **GlobalPlatform SE concepts**,
 **HashiCorp Vault concepts** (industry pattern, not product lock-in),

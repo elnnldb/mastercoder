@@ -51,6 +51,18 @@ expect. Own these before Compose.
 2. What does mismatched task affinity do to the back stack?
 3. What is host-testable vs device-only in this track?
 
+## Diagram
+
+```text
+  OS / framework event
+       │
+       ▼
+  app state
+       │
+       ▼
+  UI tree render
+```
+
 ## Labs
 
 - `00-01` — Process importance model

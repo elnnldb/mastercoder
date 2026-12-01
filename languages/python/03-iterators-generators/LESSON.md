@@ -6,6 +6,15 @@ Hardcore floor: if you cannot teach these labs without scrolling, you do not own
 
 Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
 
+
+## Diagram
+
+```text
+iter(obj) ──▶ __iter__ ──▶ __next__ → StopIteration
+  yield pauses · generator pipeline
+  send / throw / close
+```
+
 ## Labs
 
 - `lab_03_01_custom_iterator` — Custom iterator protocol

@@ -1,10 +1,25 @@
 # 11 — LLDP TLV sketch
 
+
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production SDKs, appliances, or live systems unless a lab explicitly says otherwise.
+
 Host-testable IP services sketches (golden bytes; no live network). Defensive parse only.
 
 ## Mental model
 
 LLDP TLV sketch.
+
+## Diagram
+
+```text
+  bytes
+    │ framing (len / delim)
+    ▼
+  tokens / fields
+    │ schema / types
+    ▼
+  values  (reject on truncate / overflow)
+```
 
 ## Labs
 

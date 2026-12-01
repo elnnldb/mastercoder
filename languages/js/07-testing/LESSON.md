@@ -29,6 +29,15 @@ Test **user behavior**, not implementation details.
 
 Build a small component with async fetch and cover the flows with RTL.
 
+
+## Diagram
+
+```text
+unit (pure) ──▶ component ──▶ integration
+  arrange · act · assert
+  mock boundaries, not implementation
+```
+
 ## Standards
 
 **PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
