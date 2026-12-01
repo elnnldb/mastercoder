@@ -58,3 +58,8 @@ match are host-testable before Navigation Compose wiring.
 ```bash
 ./scripts/run-lab.sh 03-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

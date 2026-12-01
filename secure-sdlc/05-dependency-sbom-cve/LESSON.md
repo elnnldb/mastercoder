@@ -30,3 +30,8 @@ All examples are **defensive** — Secure SDLC gates, reviews, and response — 
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: NTIA SBOM / CycloneDX / CVE
+- Full map: [REFERENCES.md](../REFERENCES.md)

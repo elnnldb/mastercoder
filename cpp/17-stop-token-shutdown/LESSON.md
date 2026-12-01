@@ -26,3 +26,8 @@ make lab LAB=17-01
 1. What does `jthread` do that `thread` does not on destruction?
 2. Why is checking `stop_requested` insufficient inside `cv.wait` without a notify?
 3. When would you prefer `stop_callback` over polling the token?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

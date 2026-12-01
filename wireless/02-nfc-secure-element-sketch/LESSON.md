@@ -15,3 +15,8 @@ make lab ID=02-01
 
 1. What is Lc?
 2. Map 6D00.
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 7816; GlobalPlatform Card Specification
+- See also track [REFERENCES.md](../REFERENCES.md)

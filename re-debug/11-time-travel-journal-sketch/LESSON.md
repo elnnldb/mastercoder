@@ -15,3 +15,8 @@ make lab ID=11-01
 
 1. Record vs replay?
 2. Determinism?
+
+## Standards
+
+- **PRIMARY:** Industry practice (time-travel / replay debuggers)
+- See also track [REFERENCES.md](../REFERENCES.md)

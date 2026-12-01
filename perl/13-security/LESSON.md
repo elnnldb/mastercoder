@@ -55,3 +55,8 @@ Validate before open/system. Jail paths under a root. Reject traversal.
 ```bash
 ./scripts/run-lab.sh 13-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

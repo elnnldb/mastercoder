@@ -24,3 +24,8 @@ make lab LAB=11-01
 1. Why are ranges lazy useful for large inputs?
 2. What makes a function “pure” enough to test without mocks?
 3. Where should logging live relative to the pure core?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

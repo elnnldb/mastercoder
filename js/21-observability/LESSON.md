@@ -27,3 +27,8 @@ counters.inc(name, labels?) → monotonic series
 
 1. Where is the correlation id created vs consumed?
 2. Why is unbounded `userId` as a label dangerous?
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

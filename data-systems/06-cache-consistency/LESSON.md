@@ -30,3 +30,8 @@ All external systems (brokers, caches, vector stores, PLCs) are **in-process fak
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: RFC 9111 / Redis RESP
+- Full map: [REFERENCES.md](../REFERENCES.md)

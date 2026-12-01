@@ -26,3 +26,8 @@ flags.isEnabled(name, default) → override ?? default
 
 1. What should happen if PORT is `"nope"`?
 2. Why is the default for a new flag usually false?
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

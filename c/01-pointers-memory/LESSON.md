@@ -31,3 +31,8 @@ make lab ID=01-01
 1. Why does `swap(int a, int b)` fail to swap the caller's variables?
 2. What does `p + 1` mean for `int *p` vs `char *p`?
 3. When is `void *` useful vs dangerous?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -23,3 +23,8 @@ critical section = mask IRQ briefly, mutate, unmask
 ```bash
 make lab ID=03-01
 ```
+
+## Standards
+
+- **PRIMARY:** ARM NVIC / architecture manuals
+- See also track [REFERENCES.md](../REFERENCES.md)

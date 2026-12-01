@@ -55,3 +55,8 @@ Factories isolate selection. Middleware composes cross-cuts without decorator ex
 ```bash
 ./scripts/run-lab.sh 09-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

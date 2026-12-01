@@ -30,3 +30,8 @@ All external systems (brokers, caches, vector stores, PLCs) are **in-process fak
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: Reactive Streams / RFC 9113 (HTTP/2 flow control)
+- Full map: [REFERENCES.md](../REFERENCES.md)

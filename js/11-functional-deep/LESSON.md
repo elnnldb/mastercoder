@@ -30,3 +30,8 @@ Prefer iteration for deep lists in JS (stack limits). Know that reducers can fus
 ## Extreme Programming overlap
 
 FP makes **refactoring** safer (XP value): pure functions are trivially testable and movable. That is why FP + TDD reinforce each other.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

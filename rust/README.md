@@ -6,6 +6,7 @@ Become an **expert production programmer** in Rust: ownership, lifetimes, traits
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (Rust Reference, Nomicon, RFCs)
 
 ## How to use this (learn the hard way)
 

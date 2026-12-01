@@ -13,3 +13,8 @@ DP = recursion + memo / tabulation on overlapping subproblems + optimal substruc
 ## Classics
 
 Climbing stairs, house robber, 0/1 knapsack, coin change, LCS, LIS (n log n), unique paths.
+
+## Standards
+
+**PRIMARY:** CLRS (*Introduction to Algorithms*) + [IEEE 754](https://standards.ieee.org/ieee/754/6210/) for numeric/FP labs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

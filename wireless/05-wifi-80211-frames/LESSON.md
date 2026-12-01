@@ -15,3 +15,8 @@ make lab ID=05-01
 
 1. Where is BSSID in the mgmt header sketch?
 2. Which IE id marks RSN?
+
+## Standards
+
+- **PRIMARY:** IEEE 802.11 (WLAN)
+- See also track [REFERENCES.md](../REFERENCES.md)

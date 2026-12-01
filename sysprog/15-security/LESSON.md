@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. TOCTOU example?
 2. Why not realpath alone?
 3. Volatile wipe caveat?
+
+## Standards
+
+- **PRIMARY:** POSIX privileges; Linux LSM / hardening docs
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -46,3 +46,8 @@ Ship three mental compile graphs, not one.
 ## Labs
 
 Model target negotiation, tree-shake reachability, dual `exports`, and an **Electron three-graph audit** (16-04): main / preload / renderer API allowlists + bridge uniqueness.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

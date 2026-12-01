@@ -21,3 +21,8 @@ fn pointer        →  address of code + calling convention
 1. Why put helpers in `.c` as `static` instead of in the header?
 2. What is the type of `qsort`'s comparator?
 3. When does `inline` without `static` cause duplicate-symbol issues?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

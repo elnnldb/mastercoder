@@ -32,3 +32,8 @@ make lab ID=00-01
 1. Why is a non-volatile MMIO read-modify-write dangerous under `-O2`?
 2. Where does an automatic array live?
 3. Why might a bitfield write touch neighboring fields?
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 9899 (C); industry MCU practice
+- See also track [REFERENCES.md](../REFERENCES.md)

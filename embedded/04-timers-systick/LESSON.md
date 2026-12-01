@@ -17,3 +17,8 @@ IRQ tick: ISR counts; main reacts (cooperative scheduling fuel)
 ```bash
 make lab ID=04-01
 ```
+
+## Standards
+
+- **PRIMARY:** ARM SysTick; vendor timer IP docs
+- See also track [REFERENCES.md](../REFERENCES.md)

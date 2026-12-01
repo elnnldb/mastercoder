@@ -41,3 +41,8 @@ After green: delete function/widget bodies (keep signatures + tests), wait 48h, 
 1. Composition vs inheritance here?
 2. Who disposes CounterNotifier?
 3. What if OverlayEntry is not removed?
+
+## Standards
+
+**PRIMARY:** Flutter framework docs + [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo); language floor = Dart spec.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

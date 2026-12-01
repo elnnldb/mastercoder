@@ -73,3 +73,8 @@ true single-library split demands parts.
 ```bash
 ./scripts/run-lab.sh 10-01
 ```
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

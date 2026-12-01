@@ -12,6 +12,7 @@ and App Store / TestFlight delivery metadata.
 
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (Apple HIG, App Store, ATS)
 
 Language floor: sibling [`swift/`](../swift/). Cross-platform UI: [`flutter/`](../flutter/).
 

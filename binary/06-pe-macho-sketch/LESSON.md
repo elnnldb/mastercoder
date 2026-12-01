@@ -15,3 +15,8 @@ make lab ID=06-01
 
 1. What is e_lfanew?
 2. MH_MAGIC_64 bytes on LE?
+
+## Standards
+
+- **PRIMARY:** Microsoft PE/COFF; Apple Mach-O
+- See also track [REFERENCES.md](../REFERENCES.md)

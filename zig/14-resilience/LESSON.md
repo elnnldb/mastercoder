@@ -30,3 +30,8 @@ shape outbound rate — burst up to capacity, then refill over time.
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+**PRIMARY:** [Zig Language Reference](https://ziglang.org/documentation/master/) (pin to your toolchain version).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

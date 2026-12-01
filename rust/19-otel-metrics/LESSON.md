@@ -28,3 +28,8 @@ histogram → record(value) → buckets / count / sum
 
 1. Why is an unfinished span worse than no span?
 2. What breaks if counters can decrease?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -41,3 +41,8 @@ After green: delete function/widget bodies (keep signatures + tests), wait 48h, 
 1. What is 99+ cutoff?
 2. Can loading and error both be true after refactor?
 3. When is Riverpod not YAGNI?
+
+## Standards
+
+**PRIMARY:** Flutter framework docs + [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo); language floor = Dart spec.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

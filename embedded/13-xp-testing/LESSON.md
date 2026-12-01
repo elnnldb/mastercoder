@@ -10,3 +10,8 @@ If a driver cannot be exercised on the host, it will not be tested in CI.
 ```bash
 make lab ID=13-01
 ```
+
+## Standards
+
+- **PRIMARY:** Industry practice (host mock / HIL)
+- See also track [REFERENCES.md](../REFERENCES.md)

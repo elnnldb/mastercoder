@@ -13,3 +13,8 @@ as staged init. Skip pattern theater.
 1. Why allocate the real struct only in the `.c` file?
 2. What belongs in the vtable vs in the instance struct?
 3. When is a vtable YAGNI vs a single function pointer?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

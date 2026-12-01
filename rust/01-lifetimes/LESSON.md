@@ -33,3 +33,8 @@ Means "can live for the rest of the program," not "lives forever on the heap." O
 
 1. Why do two input borrows often force a shared lifetime parameter?
 2. When is `'static` a lie you tell yourself to silence the compiler?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

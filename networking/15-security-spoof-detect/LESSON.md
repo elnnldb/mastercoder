@@ -15,3 +15,8 @@ make lab ID=15-01
 
 1. TTL anomaly signal?
 2. ARP conflict meaning?
+
+## Standards
+
+- **PRIMARY:** BCP 38 / RFC 2827; RFC 3704 (ingress filtering)
+- See also track [REFERENCES.md](../REFERENCES.md)

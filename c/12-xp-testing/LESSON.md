@@ -12,3 +12,8 @@ Red → green → refactor. Prefer table-driven tests. YAGNI until the second us
 1. What do you delete when a test forces unwanted API surface?
 2. Why is one assert-per-case table better than a wall of asserts?
 3. When is a property test worth it in C?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

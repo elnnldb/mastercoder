@@ -24,3 +24,8 @@ make lab LAB=09-01
 1. How does injecting `RateProvider` enable unit tests?
 2. What breaks if `Discount` becomes a giant enum switch?
 3. Why split Reader/Writer?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -27,3 +27,8 @@ guards / @ bindings → refine without losing values
 
 1. When is `_ =>` a footgun?
 2. What does an empty enum buy you in APIs?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

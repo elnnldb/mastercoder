@@ -15,3 +15,8 @@ make lab ID=07-01
 
 1. Encode 300 as varint?
 2. Key for field 1 wire type 2?
+
+## Standards
+
+- **PRIMARY:** Protocol Buffers Encoding (Google spec; not an RFC)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -30,3 +30,8 @@ This mirrors patterns you already use in Electron IPC (`res.ok`). Make it a habi
 ## Composition
 
 Small pure functions → pipelines. Side effects at the edges (I/O, React setState).
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

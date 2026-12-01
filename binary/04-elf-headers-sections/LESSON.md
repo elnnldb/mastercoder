@@ -15,3 +15,8 @@ make lab ID=04-01
 
 1. EI_CLASS for 64-bit?
 2. SHT_PROGBITS value?
+
+## Standards
+
+- **PRIMARY:** System V ABI / TIS ELF
+- See also track [REFERENCES.md](../REFERENCES.md)

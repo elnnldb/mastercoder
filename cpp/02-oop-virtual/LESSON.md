@@ -30,3 +30,8 @@ make lab LAB=02-01
 1. Why does `speak_by_value(Dog{})` return `"???"`?
 2. Why must `Animal`'s destructor be virtual if deleted via `Animal*`?
 3. How does an abstract `Notifier` enable testing without I/O?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

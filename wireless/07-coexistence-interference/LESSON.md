@@ -15,3 +15,8 @@ make lab ID=07-01
 
 1. How do aligned periods maximize collisions?
 2. Quietest bin metric?
+
+## Standards
+
+- **PRIMARY:** IEEE 802.15.2; industry 2.4 GHz coexistence practice
+- See also track [REFERENCES.md](../REFERENCES.md)

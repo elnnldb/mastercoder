@@ -15,3 +15,8 @@ make lab ID=12-01
 
 1. Why reject empty bearer?
 2. What belongs in a challenge vs a secret?
+
+## Standards
+
+- **PRIMARY:** RFC 4422 (SASL); RFC 8446 (TLS)
+- See also track [REFERENCES.md](../REFERENCES.md)

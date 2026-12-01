@@ -15,3 +15,8 @@ make lab ID=11-01
 
 1. When does idle timeout fire?
 2. Why budget retries?
+
+## Standards
+
+- **PRIMARY:** Industry practice; SIP timers RFC 3261 when relevant
+- See also track [REFERENCES.md](../REFERENCES.md)

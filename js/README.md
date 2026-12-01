@@ -8,6 +8,7 @@ Expert **production** programmer path for JavaScript, TypeScript, and React: lan
 
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (ECMA-262, WHATWG, RFCs)
 
 ```bash
 cd jsmaster && npm install

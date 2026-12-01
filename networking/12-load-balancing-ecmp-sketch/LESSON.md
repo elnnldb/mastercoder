@@ -15,3 +15,8 @@ make lab ID=12-01
 
 1. Why hash 5-tuple?
 2. Weighted RR idea?
+
+## Standards
+
+- **PRIMARY:** RFC 2992 (ECMP analysis); industry LB practice
+- See also track [REFERENCES.md](../REFERENCES.md)

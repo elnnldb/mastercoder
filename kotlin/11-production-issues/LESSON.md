@@ -57,3 +57,8 @@ Bound work. Retry with budget. Settle batches so one failure does not erase sibl
 ```bash
 ./scripts/run-lab.sh 11-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

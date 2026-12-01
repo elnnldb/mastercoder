@@ -32,3 +32,8 @@ make lab ID=03-01
 1. Why might `sizeof(struct { char; int; })` be 8?
 2. How do you encode an optional int in C?
 3. When is `#pragma pack` a trap?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -8,6 +8,7 @@ Language track only — **not Flutter** (see `fluttermaster` for UI).
 
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (Dart language spec, Effective Dart)
 
 ## How to use this (Learn-The-Hard-Way)
 

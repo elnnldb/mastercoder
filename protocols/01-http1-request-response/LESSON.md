@@ -15,3 +15,8 @@ make lab ID=01-01
 
 1. Where does the request line end?
 2. Why reject missing CRLF?
+
+## Standards
+
+- **PRIMARY:** RFC 9110 (HTTP Semantics); RFC 9112 (HTTP/1.1)
+- See also track [REFERENCES.md](../REFERENCES.md)

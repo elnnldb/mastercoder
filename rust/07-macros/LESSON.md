@@ -26,3 +26,8 @@ Derive / attribute / function-like — separate crates, `syn`/`quote`. This modu
 
 1. Why must `#[macro_export]` macros use `$crate::`?
 2. When is a macro a smell vs an API?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

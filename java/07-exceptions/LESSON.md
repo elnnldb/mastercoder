@@ -57,3 +57,8 @@ Checked exceptions force callers to decide; overuse creates ceremony. Unchecked 
 ```bash
 ./scripts/run-lab.sh 07-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

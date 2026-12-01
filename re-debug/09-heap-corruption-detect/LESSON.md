@@ -15,3 +15,8 @@ make lab ID=09-01
 
 1. Canary role?
 2. Double-free detect?
+
+## Standards
+
+- **PRIMARY:** Industry practice (ASan / allocator hardening)
+- See also track [REFERENCES.md](../REFERENCES.md)

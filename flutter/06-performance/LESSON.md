@@ -41,3 +41,8 @@ After green: delete function/widget bodies (keep signatures + tests), wait 48h, 
 1. How does TitleView ignore tick?
 2. What does RepaintBoundary buy?
 3. Why is ListView(children:) dangerous?
+
+## Standards
+
+**PRIMARY:** Flutter framework docs + [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo); language floor = Dart spec.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

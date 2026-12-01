@@ -55,3 +55,8 @@ PIPESTATUS diagnoses multi-stage failure. Quote heredoc EOF to freeze expansion.
 ```bash
 ./scripts/run-lab.sh 05-01
 ```
+
+## Standards
+
+**PRIMARY:** [POSIX.1 Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html) + [Bash Reference Manual](https://www.gnu.org/software/bash/manual/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

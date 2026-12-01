@@ -13,3 +13,8 @@ NUL-terminated attacker data.
 1. Why is `gets` removed / forbidden?
 2. What is an integer overflow before `malloc(n * size)`?
 3. How do you reject oversize length fields?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

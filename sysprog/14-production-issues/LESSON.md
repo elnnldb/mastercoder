@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. What is backpressure?
 2. EMFILE recovery?
 3. Order of closing listeners?
+
+## Standards
+
+- **PRIMARY:** Industry practice (production UNIX failure modes)
+- See also track [REFERENCES.md](../REFERENCES.md)

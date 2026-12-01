@@ -29,3 +29,8 @@ Expert code fails **loudly, locally, and observably** — and degrades under loa
 
 1. Is cancel an error or a control-flow signal?
 2. What is your retry budget for a vendor API?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -60,3 +60,8 @@ Toolchains: `wasm-pack` (Rust), Emscripten (C/C++), AssemblyScript (TS-like → 
 ## Next
 
 Module **16 — Toolchain & Build** covers the rest of production compilation: targets, tree-shaking, dual `exports`, Electron multi-graph — not only WASM.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

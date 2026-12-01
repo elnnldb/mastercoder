@@ -52,3 +52,8 @@ cargo lab 00-01
 1. Why is `Vec` push amortized O(1), not worst-case O(1)?
 2. When is `LinkedList` the right choice in Rust?
 3. What does “expected O(1)” for HashMap assume?
+
+## Standards
+
+**PRIMARY:** CLRS (*Introduction to Algorithms*) + [IEEE 754](https://standards.ieee.org/ieee/754/6210/) for numeric/FP labs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

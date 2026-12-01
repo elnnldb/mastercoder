@@ -55,3 +55,8 @@ Re-runnable scripts. Atomic replace. No littered /tmp.
 ```bash
 ./scripts/run-lab.sh 11-01
 ```
+
+## Standards
+
+**PRIMARY:** [POSIX.1 Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html) + [Bash Reference Manual](https://www.gnu.org/software/bash/manual/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

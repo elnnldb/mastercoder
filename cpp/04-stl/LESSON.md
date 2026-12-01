@@ -23,3 +23,8 @@ make lab LAB=04-01
 1. Why is `erase(remove(...), end)` two steps?
 2. What three operations make a minimal input iterator?
 3. When is `unordered_map` the wrong default vs `map`?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

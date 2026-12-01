@@ -34,3 +34,8 @@ GAT         → type Item<'a> that borrows from self
 1. When does `dyn Trait` require `Box` / a reference?
 2. Why can’t `Iterator::Item` be a generic type parameter on `next` instead?
 3. What problem do GATs solve that HRTB alone doesn’t?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

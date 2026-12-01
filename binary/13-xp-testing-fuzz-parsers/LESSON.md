@@ -15,3 +15,8 @@ make lab ID=13-01
 
 1. Why tables beat ad-hoc asserts?
 2. Harness must not crash — how?
+
+## Standards
+
+- **PRIMARY:** Industry practice (fuzz / golden parser tests)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -27,3 +27,8 @@ overrides beat defaults; missing keys use defaults
 
 1. Why parse at boot instead of on every request?
 2. What should the default be for a risky new flag?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -57,3 +57,8 @@ reducers make effects explicit (.fetch) so async work is not hidden in callbacks
 ```bash
 ./scripts/run-lab.sh 11-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

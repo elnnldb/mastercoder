@@ -25,3 +25,8 @@ make lab LAB=18-01
 1. What does HalfOpen protect against vs staying Open forever?
 2. Why refill proportional to elapsed time instead of a fixed tick?
 3. Where do breaker + bucket sit relative to retry budgets (module 13)?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

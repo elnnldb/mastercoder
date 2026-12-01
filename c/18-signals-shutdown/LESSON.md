@@ -15,3 +15,8 @@ jobs, then join.
 1. Why is `printf` illegal inside a signal handler?
 2. What does the self-pipe buy you over a bare `sig_atomic_t` flag?
 3. When is a pool “drained” vs merely “signaled to stop”?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

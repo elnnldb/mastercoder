@@ -15,3 +15,8 @@ make lab ID=08-01
 
 1. TLS record header size?
 2. Why header-only here?
+
+## Standards
+
+- **PRIMARY:** RFC 8446 (TLS 1.3)
+- See also track [REFERENCES.md](../REFERENCES.md)

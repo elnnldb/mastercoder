@@ -30,3 +30,8 @@ All examples are **defensive** — Secure SDLC gates, reviews, and response — 
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: OWASP ASVS V6 / FIPS 140-3 / RFC 5116
+- Full map: [REFERENCES.md](../REFERENCES.md)

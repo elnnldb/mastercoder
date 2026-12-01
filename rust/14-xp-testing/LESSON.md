@@ -25,3 +25,8 @@ Red → green → refactor. Tests encode the contract; refactor under that safet
 
 1. What’s your cue to extract a shared module?
 2. How do you keep a refactor from “accidentally” changing behavior?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

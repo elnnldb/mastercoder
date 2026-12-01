@@ -58,3 +58,8 @@ deny/rationale as a state machine you can test without ActivityResult APIs.
 ```bash
 ./scripts/run-lab.sh 10-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

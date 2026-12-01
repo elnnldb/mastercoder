@@ -29,3 +29,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. What asset does this module protect?
 2. What fails if you skip authentication?
 3. Why is a teaching cipher unsafe in production?
+
+## Standards
+
+- Primary: RFC 5116 (AEAD) / RFC 8439 (ChaCha20-Poly1305)
+- Full map: [REFERENCES.md](../REFERENCES.md)

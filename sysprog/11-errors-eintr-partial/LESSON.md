@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. When is short write OK?
 2. SA_RESTART vs manual loop?
 3. EOF vs EAGAIN?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 error and partial I/O semantics
+- See also track [REFERENCES.md](../REFERENCES.md)

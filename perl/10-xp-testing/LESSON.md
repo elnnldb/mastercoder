@@ -55,3 +55,8 @@ Prove is the gate. Fakes record interactions; prefer them over fragile mocks.
 ```bash
 ./scripts/run-lab.sh 10-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

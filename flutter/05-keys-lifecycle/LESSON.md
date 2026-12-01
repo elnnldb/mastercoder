@@ -41,3 +41,8 @@ After green: delete function/widget bodies (keep signatures + tests), wait 48h, 
 1. ValueKey vs GlobalKey?
 2. When is GlobalKey justified?
 3. Order of dispose vs super.dispose?
+
+## Standards
+
+**PRIMARY:** Flutter framework docs + [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo); language floor = Dart spec.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

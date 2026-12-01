@@ -8,6 +8,7 @@ collections, variance, DSL/inline, multiplatform sketch, errors, SOLID, patterns
 
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (Kotlin language spec, KEEP)
 
 ## Requirements
 

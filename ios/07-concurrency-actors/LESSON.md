@@ -57,3 +57,8 @@ Task cancellation must be checked; ignoring it wastes battery and races teardown
 ```bash
 ./scripts/run-lab.sh 07-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

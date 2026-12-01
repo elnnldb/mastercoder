@@ -10,3 +10,8 @@ Buses are state machines. Think START → ADDR/CS → DATA → STOP, and handle 
 ```bash
 make lab ID=06-01
 ```
+
+## Standards
+
+- **PRIMARY:** SPI (industry de facto); I²C NXP UM10204
+- See also track [REFERENCES.md](../REFERENCES.md)

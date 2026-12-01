@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. What is ambient authority?
 2. Why CLOEXEC?
 3. Can you re-acquire caps after drop?
+
+## Standards
+
+- **PRIMARY:** Linux capabilities(7); seccomp (kernel docs)
+- See also track [REFERENCES.md](../REFERENCES.md)

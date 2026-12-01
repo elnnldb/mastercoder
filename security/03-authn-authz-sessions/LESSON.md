@@ -30,3 +30,8 @@ All examples are **defensive** — secure coding, detection, hardening.
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: OWASP ASVS V2/V4 / NIST SP 800-63B
+- Full map: [REFERENCES.md](../REFERENCES.md)

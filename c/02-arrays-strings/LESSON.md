@@ -27,3 +27,8 @@ sizeof  → whole array size when buf is not decayed
 1. Why is `sizeof(a)` wrong inside `void f(int a[10])`?
 2. What is the difference between `char *s` and `char s[]` as a parameter?
 3. When is `strlen` unsafe on untrusted input?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

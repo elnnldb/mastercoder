@@ -15,3 +15,8 @@ make lab ID=15-01
 
 1. Why strip?
 2. Build-id purpose?
+
+## Standards
+
+- **PRIMARY:** ELF/DWARF split debug; industry strip practice
+- See also track [REFERENCES.md](../REFERENCES.md)

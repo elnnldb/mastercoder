@@ -15,3 +15,8 @@ make lab ID=04-01
 
 1. Nearest symbol?
 2. Maps line fields?
+
+## Standards
+
+- **PRIMARY:** System V ELF symbol table; linker maps (industry)
+- See also track [REFERENCES.md](../REFERENCES.md)

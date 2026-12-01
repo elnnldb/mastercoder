@@ -15,3 +15,8 @@ make lab ID=04-01
 
 1. Why longest prefix?
 2. Default route plen?
+
+## Standards
+
+- **PRIMARY:** RFC 4632 (CIDR); LPM industry practice
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -15,3 +15,8 @@ make lab ID=14-01
 
 1. When do you return need-more?
 2. Why not parse a truncated header?
+
+## Standards
+
+- **PRIMARY:** Industry practice (streaming / partial parse)
+- See also track [REFERENCES.md](../REFERENCES.md)

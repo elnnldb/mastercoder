@@ -10,3 +10,8 @@ Field buses fail partially. Queues fill. Systems must degrade, not deadlock.
 ```bash
 make lab ID=14-01
 ```
+
+## Standards
+
+- **PRIMARY:** Industry practice (embedded field failures)
+- See also track [REFERENCES.md](../REFERENCES.md)

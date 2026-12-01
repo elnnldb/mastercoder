@@ -15,3 +15,8 @@ make lab ID=03-01
 
 1. How are AD structures length-prefixed?
 2. What does ATT deny on missing read perm?
+
+## Standards
+
+- **PRIMARY:** Bluetooth Core Specification (GAP/GATT)
+- See also track [REFERENCES.md](../REFERENCES.md)

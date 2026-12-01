@@ -11,3 +11,8 @@ plus mutex discipline (and awareness of priority inversion).
 ```bash
 make lab ID=08-01
 ```
+
+## Standards
+
+- **PRIMARY:** FreeRTOS/Zephyr (industry); POSIX.1 threads when hosted
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -57,3 +57,8 @@ Inline functions eliminate lambda allocations and enable `reified` type params. 
 ```bash
 ./scripts/run-lab.sh 05-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

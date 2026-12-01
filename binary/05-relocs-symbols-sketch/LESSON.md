@@ -15,3 +15,8 @@ make lab ID=05-01
 
 1. Where is bind in st_info?
 2. ABS64 formula?
+
+## Standards
+
+- **PRIMARY:** System V ABI (ELF relocations & symbols)
+- See also track [REFERENCES.md](../REFERENCES.md)

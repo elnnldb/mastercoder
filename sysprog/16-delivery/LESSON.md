@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. When bump MAJOR?
 2. What belongs in SYNOPSIS?
 3. Header vs .so version?
+
+## Standards
+
+- **PRIMARY:** Industry practice (service packaging/delivery)
+- See also track [REFERENCES.md](../REFERENCES.md)

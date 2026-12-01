@@ -34,3 +34,8 @@ Sync  → can share &T across threads (T: Sync ⇒ &T: Send)
 
 1. Why is `Rc<RefCell<T>>` not `Send`?
 2. When is `RwLock` worse than `Mutex`?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

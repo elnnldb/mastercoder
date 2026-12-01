@@ -15,3 +15,8 @@ make lab ID=05-01
 
 1. Reg vs stack args?
 2. Local offsets?
+
+## Standards
+
+- **PRIMARY:** System V AMD64 ABI; ARM AAPCS64
+- See also track [REFERENCES.md](../REFERENCES.md)

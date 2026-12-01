@@ -40,3 +40,8 @@ High-level policy depends on abstractions. Inject `fetchUser: (id) => Promise<Us
 
 1. Where would SOLID apply in `ArchivePage` vs the Electron archive service?
 2. When is a class hierarchy worse than a discriminated union?
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -57,3 +57,8 @@ Same SOLID truths as JVM-wide: ports in domain, adapters outside. Kotlin's inter
 ```bash
 ./scripts/run-lab.sh 08-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -15,3 +15,8 @@ make lab ID=10-01
 
 1. What is CoAP version field?
 2. How do option deltas compress numbers?
+
+## Standards
+
+- **PRIMARY:** RFC 7252 (CoAP)
+- See also track [REFERENCES.md](../REFERENCES.md)

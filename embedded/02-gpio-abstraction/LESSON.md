@@ -18,3 +18,8 @@ Debounce: sample over time, require N stable reads
 ```bash
 make lab ID=02-01
 ```
+
+## Standards
+
+- **PRIMARY:** Vendor GPIO docs; industry HAL practice
+- See also track [REFERENCES.md](../REFERENCES.md)

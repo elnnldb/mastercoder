@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. pid vs net namespace?
 2. cgroup v1 vs v2?
 3. What can you test without root?
+
+## Standards
+
+- **PRIMARY:** Linux namespaces/cgroups; OCI Runtime Spec
+- See also track [REFERENCES.md](../REFERENCES.md)

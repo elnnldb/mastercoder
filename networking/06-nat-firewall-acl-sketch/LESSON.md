@@ -15,3 +15,8 @@ make lab ID=06-01
 
 1. First-match vs last-match?
 2. What does SNAT rewrite?
+
+## Standards
+
+- **PRIMARY:** RFC 3022 (NAPT); RFC 2663 (NAT terminology)
+- See also track [REFERENCES.md](../REFERENCES.md)

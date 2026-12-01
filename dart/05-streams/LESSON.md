@@ -76,3 +76,8 @@ drop events — the subscription buffers or the producer waits.
 ```bash
 ./scripts/run-lab.sh 05-01
 ```
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

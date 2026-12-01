@@ -15,3 +15,8 @@ make lab ID=06-01
 
 1. Opcode nibble?
 2. Why format text?
+
+## Standards
+
+- **PRIMARY:** Industry pedagogy; vendor ISA manuals for real decode
+- See also track [REFERENCES.md](../REFERENCES.md)

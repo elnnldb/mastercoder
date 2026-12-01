@@ -8,6 +8,7 @@ streams, concurrency, memory/GC, exceptions, NIO, SOLID, patterns, XP, **product
 
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (JLS, JVMS, JSRs/JEPs)
 
 ## Requirements
 

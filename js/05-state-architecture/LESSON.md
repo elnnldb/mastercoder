@@ -28,3 +28,8 @@ Model explicit statuses: `idle | loading | success | error` as a discriminated u
 ## External stores (05-03)
 
 `useSyncExternalStore` needs `subscribe` + `getSnapshot`. Practice that contract with a tiny store — avoids context re-render storms for high-churn data.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

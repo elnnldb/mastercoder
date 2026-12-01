@@ -10,3 +10,8 @@ When the CPU faults, you need a breadcrumb: stacked registers, fault status, ass
 ```bash
 make lab ID=10-01
 ```
+
+## Standards
+
+- **PRIMARY:** ARM fault architecture; industry SWD/JTAG practice
+- See also track [REFERENCES.md](../REFERENCES.md)

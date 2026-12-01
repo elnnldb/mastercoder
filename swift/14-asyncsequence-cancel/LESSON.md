@@ -25,3 +25,8 @@ AsyncSequence next() pulls → producer waits until pull (backpressure)
 
 1. What does “cooperative cancel” mean in a TaskGroup?
 2. How does pull-driven iteration create backpressure?
+
+## Standards
+
+**PRIMARY:** [The Swift Programming Language](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/) + [Swift Evolution](https://github.com/apple/swift-evolution).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

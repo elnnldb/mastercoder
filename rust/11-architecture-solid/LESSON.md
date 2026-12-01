@@ -28,3 +28,8 @@ Rust has no inheritance hierarchy. **Traits are ports.** Structs are adapters. C
 
 1. Where does your “god module” live today?
 2. What trait would unlock testing without a database?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

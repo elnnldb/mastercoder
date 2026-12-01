@@ -13,3 +13,8 @@ and install rules. Labs stay self-contained — no network fetches.
 1. Why prefer `target_include_directories` over global `-I`?
 2. What is a feature macro vs a runtime flag?
 3. Why separate PUBLIC vs PRIVATE link deps?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

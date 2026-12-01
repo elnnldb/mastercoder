@@ -26,3 +26,8 @@ Name the smell → pick the lightest pattern → stop. Typestate > runtime boole
 
 1. When is typestate overkill?
 2. How does middleware composition order interact with “outermost wrap”?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

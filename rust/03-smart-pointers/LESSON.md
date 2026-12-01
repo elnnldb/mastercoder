@@ -34,3 +34,8 @@ Drop runs in reverse order of declaration for fields; `Box` drops contents then 
 
 1. Why is `Rc` not `Send`?
 2. What does `borrow_mut` panic mean in production?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

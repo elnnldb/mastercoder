@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. When do you get EAGAIN?
 2. poll vs select?
 3. Why not busy-spin?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 I/O; POSIX AIO; Linux io_uring (kernel)
+- See also track [REFERENCES.md](../REFERENCES.md)

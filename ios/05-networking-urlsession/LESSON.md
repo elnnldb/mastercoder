@@ -57,3 +57,8 @@ the wire. Map status codes; retry only 429/5xx with a capped attempt budget.
 ```bash
 ./scripts/run-lab.sh 05-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

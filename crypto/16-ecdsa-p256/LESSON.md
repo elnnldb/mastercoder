@@ -32,3 +32,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. Why does ECDSA signing take a `SecureRandom` while Ed25519 does not?
 2. What encoding does `ECDSA_P256_SHA256_ASN1` use for signatures?
 3. Why is homemade P-256 arithmetic a production risk?
+
+## Standards
+
+- Primary: FIPS 186-5 / NIST SP 800-186 (ECDSA P-256)
+- Full map: [REFERENCES.md](../REFERENCES.md)

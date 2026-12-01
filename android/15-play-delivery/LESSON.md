@@ -58,3 +58,8 @@ stays under threshold; halt early or eat a bad release.
 ```bash
 ./scripts/run-lab.sh 15-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

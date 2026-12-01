@@ -30,3 +30,8 @@ undefined         →  anything (nasal demons)
 1. Why is `(int)((unsigned)a + (unsigned)b)` sometimes preferred?
 2. Is type-punning via union portable in C11?
 3. Why might `-O2` "break" code that worked at `-O0`?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

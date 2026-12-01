@@ -15,3 +15,8 @@ make lab ID=14-01
 
 1. What may you RE?
 2. Why redact dumps?
+
+## Standards
+
+- **PRIMARY:** Industry practice + authorization/policy (safe RE scope)
+- See also track [REFERENCES.md](../REFERENCES.md)

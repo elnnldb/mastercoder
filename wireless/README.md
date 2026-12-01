@@ -9,6 +9,7 @@ HAL ports, golden PDU tests, production retries, and firmware delivery — all
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md)
 - Sim: [`sim/`](./sim/)
 
 ## How to use

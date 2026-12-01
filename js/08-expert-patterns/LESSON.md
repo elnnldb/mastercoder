@@ -35,3 +35,8 @@ Headless = behavior + a11y, no visual lock-in. Your design system wraps headless
 ## Capstone next
 
 `projects/headless-select` is where this becomes real.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -27,3 +27,8 @@ Shutdown.drain() joins remaining work (with deadline mindset)
 
 1. What happens if you exit before drain finishes?
 2. Why must accept loops check cancel between accepts?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

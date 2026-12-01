@@ -56,3 +56,8 @@ Pub is a graph solver: fictional SDK lower bounds and sloppy constraints break t
 ```bash
 ./scripts/run-lab.sh 16-01
 ```
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

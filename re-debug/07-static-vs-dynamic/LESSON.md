@@ -15,3 +15,8 @@ make lab ID=07-01
 
 1. CFG reachability?
 2. Coverage bitmap?
+
+## Standards
+
+- **PRIMARY:** Industry practice (static vs dynamic analysis)
+- See also track [REFERENCES.md](../REFERENCES.md)

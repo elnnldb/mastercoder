@@ -5,6 +5,7 @@ Become **dangerous with DSA in Rust**: complexity proofs, cache-aware structures
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md) ← **read this**
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (CLRS, IEEE 754, algorithm sources)
 
 ## How to use this
 

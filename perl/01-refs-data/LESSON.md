@@ -55,3 +55,8 @@ Nested data is all references. Shallow copies share children; production caches 
 ```bash
 ./scripts/run-lab.sh 01-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -26,3 +26,8 @@ CounterRegistry.inc(name, labels) → monotonic series
 
 1. Where is the correlation id created vs read?
 2. Why sort label keys when building a series name?
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

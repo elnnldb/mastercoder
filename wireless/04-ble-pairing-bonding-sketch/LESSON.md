@@ -15,3 +15,8 @@ make lab ID=04-01
 
 1. Name the pairing phases.
 2. When is Just Works expected under LESC?
+
+## Standards
+
+- **PRIMARY:** Bluetooth Core Specification (Security Manager)
+- See also track [REFERENCES.md](../REFERENCES.md)

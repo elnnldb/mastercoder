@@ -57,3 +57,8 @@ bounded wildcards · capture helpers
 ```bash
 ./scripts/run-lab.sh 02-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

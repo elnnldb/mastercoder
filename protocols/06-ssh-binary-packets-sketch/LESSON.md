@@ -15,3 +15,8 @@ make lab ID=06-01
 
 1. What does packet_length cover?
 2. Why teach MAC length without verifying crypto?
+
+## Standards
+
+- **PRIMARY:** RFC 4253 (SSH transport binary packets)
+- See also track [REFERENCES.md](../REFERENCES.md)

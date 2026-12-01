@@ -55,3 +55,8 @@ Ports enable fakes. Strategy maps extend behavior without editing core switches.
 ```bash
 ./scripts/run-lab.sh 08-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

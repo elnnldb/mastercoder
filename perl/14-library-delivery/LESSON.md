@@ -55,3 +55,8 @@ Export is the contract. Deprecate with warn-once aliases and a removal version.
 ```bash
 ./scripts/run-lab.sh 14-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

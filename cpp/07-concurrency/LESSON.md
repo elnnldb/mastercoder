@@ -24,3 +24,8 @@ make lab LAB=07-01
 1. Why unlock on exception paths matters?
 2. Why pass a predicate to `cv.wait`?
 3. What goes wrong with inconsistent lock order across threads?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

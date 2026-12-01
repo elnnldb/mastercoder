@@ -15,3 +15,8 @@ make lab ID=12-01
 
 1. Bisect invariant?
 2. Predicate table?
+
+## Standards
+
+- **PRIMARY:** Industry practice (bisect harnesses)
+- See also track [REFERENCES.md](../REFERENCES.md)

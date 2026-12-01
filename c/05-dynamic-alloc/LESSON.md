@@ -21,3 +21,8 @@ free(p) → p becomes dangling — do not use
 1. What must you do with the old pointer after successful `realloc` that moved?
 2. Why check `malloc` for NULL even on desktops?
 3. How do you free a nested structure (array of pointers)?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

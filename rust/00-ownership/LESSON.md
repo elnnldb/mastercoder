@@ -46,3 +46,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why does `let b = a` invalidate `a` for `String` but not `i32`?
 2. Can you hold `&mut v[0]` and `v.push(1)` simultaneously? Why?
 3. When is `Clone` a smell vs necessary?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

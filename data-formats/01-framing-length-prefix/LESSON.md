@@ -29,3 +29,8 @@ Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict be
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- **PRIMARY:** Industry practice; length fields appear in many RFCs (e.g. TLS RFC 8446)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -57,3 +57,8 @@ Modern Java favors **composition**, **sealed hierarchies**, and **records** over
 ```bash
 ./scripts/run-lab.sh 01-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

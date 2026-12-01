@@ -29,3 +29,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. What asset does this module protect?
 2. What fails if you skip authentication?
 3. Why is a teaching cipher unsafe in production?
+
+## Standards
+
+- Primary: NIST SP 800-57 / PKCS #11 (envelope / HSM interfaces)
+- Full map: [REFERENCES.md](../REFERENCES.md)

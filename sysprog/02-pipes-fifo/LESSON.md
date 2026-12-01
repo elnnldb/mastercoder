@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why close the unused pipe end?
 2. When is a write atomic?
 3. Difference pipe vs socketpair?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 pipes and FIFOs
+- See also track [REFERENCES.md](../REFERENCES.md)

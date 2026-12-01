@@ -42,3 +42,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why does `Point b = a` call the copy ctor but `b = a` call `operator=`?
 2. Why is `classify(std::move(s))` an rvalue binding while `s` remains usable afterward?
 3. When is pass-by-value a feature (sink) vs a footgun (accidental copies)?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

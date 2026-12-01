@@ -29,3 +29,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. What asset does this module protect?
 2. What fails if you skip authentication?
 3. Why is a teaching cipher unsafe in production?
+
+## Standards
+
+- Primary: RFC 5116 §2.1 / NIST SP 800-38D (nonce uniqueness)
+- Full map: [REFERENCES.md](../REFERENCES.md)

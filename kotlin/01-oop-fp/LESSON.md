@@ -57,3 +57,8 @@ Kotlin blends OOP and FP: data classes for values, sealed hierarchies for algebr
 ```bash
 ./scripts/run-lab.sh 01-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

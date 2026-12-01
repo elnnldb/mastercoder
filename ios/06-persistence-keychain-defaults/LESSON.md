@@ -57,3 +57,8 @@ FakeKeychain keeps XCTest host-green without entitlements.
 ```bash
 ./scripts/run-lab.sh 06-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

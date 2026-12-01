@@ -15,3 +15,8 @@ make lab ID=11-01
 
 1. VA lookup?
 2. Note namesz includes NUL?
+
+## Standards
+
+- **PRIMARY:** ELF core notes (System V); OS-specific core formats
+- See also track [REFERENCES.md](../REFERENCES.md)

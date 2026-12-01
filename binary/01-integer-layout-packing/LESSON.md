@@ -15,3 +15,8 @@ make lab ID=01-01
 
 1. How do you pack ver|type|flags?
 2. sext12(0xFFF)?
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 9899 (C); platform ABI
+- See also track [REFERENCES.md](../REFERENCES.md)

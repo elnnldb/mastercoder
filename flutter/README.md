@@ -13,6 +13,7 @@ Prerequisite: sibling [`dartmaster`](../dartmaster) — Dart fluency is assumed.
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
 - Protocol: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (Flutter style guide, Dart spec)
 
 ```bash
 cd fluttermaster

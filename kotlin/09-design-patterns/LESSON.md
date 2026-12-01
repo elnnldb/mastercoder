@@ -57,3 +57,8 @@ Patterns are shared vocabulary. Use factories for construction seams, observers 
 ```bash
 ./scripts/run-lab.sh 09-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

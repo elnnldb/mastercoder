@@ -15,3 +15,8 @@ make lab ID=10-01
 
 1. Why high entropy suggests packing?
 2. Low import count smell?
+
+## Standards
+
+- **PRIMARY:** Industry practice (awareness only)
+- See also track [REFERENCES.md](../REFERENCES.md)

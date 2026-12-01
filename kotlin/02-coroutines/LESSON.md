@@ -57,3 +57,8 @@ Coroutines are **structured**: children fail/cancel with parents. Prefer `corout
 ```bash
 ./scripts/run-lab.sh 02-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -15,3 +15,8 @@ make lab ID=03-01
 
 1. FP chain?
 2. What is PRSTATUS-ish?
+
+## Standards
+
+- **PRIMARY:** ELF core notes; DWARF/.eh_frame unwinding
+- See also track [REFERENCES.md](../REFERENCES.md)

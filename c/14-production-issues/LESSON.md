@@ -12,3 +12,8 @@ Batch jobs fail partially. Remotes flake. Retries without budgets amplify outage
 1. When should a batch return multi-status vs fail-fast?
 2. Why add jitter to backoff?
 3. What is a retry budget?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

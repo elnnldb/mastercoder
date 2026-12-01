@@ -46,3 +46,8 @@ Patterns are **named solutions**, not goals. Use them when a smell already exist
 - Pattern tourism (AbstractFactorySingletonManager)
 - God Object / Big Ball of Mud
 - Premature Observer buses for everything
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

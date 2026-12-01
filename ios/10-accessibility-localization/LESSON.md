@@ -57,3 +57,8 @@ fall back locale → default → key so missing translations never crash.
 ```bash
 ./scripts/run-lab.sh 10-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

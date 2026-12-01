@@ -32,3 +32,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. Why is Ed25519 signing deterministic helpful operationally?
 2. How long is an Ed25519 public key? Signature?
 3. When might you still choose P-256 (interop / FIPS ecosystem)?
+
+## Standards
+
+- Primary: RFC 8032 (Ed25519)
+- Full map: [REFERENCES.md](../REFERENCES.md)

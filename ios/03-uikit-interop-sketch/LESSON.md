@@ -57,3 +57,8 @@ Coordinators own routes; VCs stay dumb. First accepting responder wins the event
 ```bash
 ./scripts/run-lab.sh 03-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

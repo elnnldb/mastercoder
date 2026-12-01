@@ -81,4 +81,6 @@ cd data-formats && cargo test --workspace --lib
 
 Each folder is self-contained — see its `START_HERE.md`.
 
+Standards & RFCs (all tracks — IETF / ISO / NIST / OASIS / language specs): [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track also has `REFERENCES.md`; every `LESSON.md` cites a PRIMARY standard.
+
 Gap review: [`GAPS_REVIEW.md`](./GAPS_REVIEW.md). Track audit: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md).

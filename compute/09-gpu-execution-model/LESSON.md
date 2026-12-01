@@ -30,3 +30,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. Why does a half-diverged warp take two passes?
 2. How many blocks cover N=1000 with block_dim=256?
 3. What happens when global_id >= N?
+
+## Standards
+
+- **PRIMARY:** Khronos Vulkan/OpenCL; CUDA (NVIDIA)
+- See also track [REFERENCES.md](../REFERENCES.md)

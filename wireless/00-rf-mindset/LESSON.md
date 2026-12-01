@@ -15,3 +15,8 @@ make lab ID=00-01
 
 1. What does duty cycle buy you in coexistence?
 2. Why is FSPL a sketch not a guarantee?
+
+## Standards
+
+- **PRIMARY:** ITU/national RF regulations; industry link-budget practice
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -56,3 +56,8 @@ In Electron: main-process logger → file; renderer → IPC to main or a sink. C
 
 1. Is “scan not found” an exception or a Result?
 2. What fields belong on every archive-job log line?
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

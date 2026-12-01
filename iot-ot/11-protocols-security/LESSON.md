@@ -30,3 +30,8 @@ All external systems (brokers, caches, vector stores, PLCs) are **in-process fak
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- **PRIMARY:** IEC 62443; MQTT-TLS; OPC UA security model
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -31,3 +31,8 @@ Dropping a future **cancels** it at the next `.await` boundary. Hold guards / IO
 
 1. What happens to a future dropped mid-await?
 2. Why is `select!` cancel-unsafe for some operations?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

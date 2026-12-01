@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. kqueue EVFILT_READ meaning?
 2. Why poll fallback?
 3. LT vs ET?
+
+## Standards
+
+- **PRIMARY:** Linux epoll(7); BSD kqueue; POSIX poll/select
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -30,3 +30,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. What decision does this module force you to make explicit?
 2. What fails in production if you skip the boundary?
 3. How would you teach this lab in five minutes?
+
+## Standards
+
+- Primary: OpenTelemetry Specification / SRE (industry)
+- Full map: [REFERENCES.md](../REFERENCES.md)

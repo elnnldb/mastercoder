@@ -7,7 +7,8 @@ make lab 00
 zig test 00-basics-comptime/lab_00_01_comptime_fib.zig
 ```
 
-Start: [START_HERE.md](./START_HERE.md)
+Start: [START_HERE.md](./START_HERE.md)  
+Standards: [REFERENCES.md](./REFERENCES.md) (Zig Language Reference)
 
 ## Modules (production add-ons)
 

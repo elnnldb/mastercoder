@@ -15,3 +15,8 @@ make lab ID=03-01
 
 1. What fails first on truncated TLV?
 2. How does nesting recurse?
+
+## Standards
+
+- **PRIMARY:** ITU-T X.690 (ASN.1 BER/DER TLV)
+- See also track [REFERENCES.md](../REFERENCES.md)

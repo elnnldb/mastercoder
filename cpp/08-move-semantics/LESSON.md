@@ -31,3 +31,8 @@ make lab LAB=08-01
 1. Why does copy-and-swap give a strong exception guarantee for copy assign?
 2. What is wrong with `f(std::forward<T>(t))` when `T` is not deduced?
 3. When should you `= default` moves instead of hand-writing them?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

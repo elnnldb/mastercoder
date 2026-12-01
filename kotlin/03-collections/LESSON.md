@@ -57,3 +57,8 @@ Kotlin read-only `List` is a view contract (may still be mutable underneath). Pr
 ```bash
 ./scripts/run-lab.sh 03-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

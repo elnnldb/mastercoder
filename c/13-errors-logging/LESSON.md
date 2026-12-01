@@ -13,3 +13,8 @@ operators — structured fields beat free-form strings.
 1. When do you map domain errors vs propagate them?
 2. Why avoid logging secrets / PII?
 3. Why is `assert` not an error-handling strategy for expected failures?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

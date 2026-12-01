@@ -15,3 +15,8 @@ Prefix sums with point updates: O(log n).
 Range query + point/range update; flexible merge (sum/min/gcd).
 
 Build intuition with sum queries first.
+
+## Standards
+
+**PRIMARY:** CLRS (*Introduction to Algorithms*) + [IEEE 754](https://standards.ieee.org/ieee/754/6210/) for numeric/FP labs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

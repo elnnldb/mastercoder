@@ -10,3 +10,8 @@ Reset → vector table → Reset_Handler → image. OTA adds A/B slots and integ
 ```bash
 make lab ID=11-01
 ```
+
+## Standards
+
+- **PRIMARY:** Industry practice (boot/OTA); vendor ROM boot
+- See also track [REFERENCES.md](../REFERENCES.md)

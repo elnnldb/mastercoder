@@ -15,3 +15,8 @@ make lab ID=09-01
 
 1. Classic pcap magic?
 2. Record header fields?
+
+## Standards
+
+- **PRIMARY:** pcap/pcapng file format (industry; tcpdump/Wireshark)
+- See also track [REFERENCES.md](../REFERENCES.md)

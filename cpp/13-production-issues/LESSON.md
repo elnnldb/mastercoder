@@ -23,3 +23,8 @@ make lab LAB=13-01
 1. Why must a batch report both successes and failures?
 2. What production failure does unbounded retry cause?
 3. Where would you add jitter in a real client?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

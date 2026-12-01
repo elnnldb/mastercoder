@@ -27,3 +27,8 @@ Adapters don’t allocate until consumed. `collect` is the usual sink; pick the 
 
 1. Why is `filter().map().collect()` often better than a manual loop for clarity?
 2. When should you **not** use iterators (hot SIMD / index math)?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

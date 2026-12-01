@@ -10,3 +10,8 @@ Power modes and watchdogs keep devices alive in the field. Feed the dog in the r
 ```bash
 make lab ID=09-01
 ```
+
+## Standards
+
+- **PRIMARY:** Vendor WDT/PMU; industry practice
+- See also track [REFERENCES.md](../REFERENCES.md)

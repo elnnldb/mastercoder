@@ -29,3 +29,8 @@ Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict be
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+**PRIMARY:** [The Swift Programming Language](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/) + [Swift Evolution](https://github.com/apple/swift-evolution).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

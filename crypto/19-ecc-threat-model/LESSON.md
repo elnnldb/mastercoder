@@ -34,3 +34,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. When is P-256 the right choice over Ed25519?
 2. Name three checks before accepting a peer public key.
 3. What fails if an ECDSA nonce is reused?
+
+## Standards
+
+- Primary: NIST SP 800-186 / FIPS 186-5 (ECC curve selection)
+- Full map: [REFERENCES.md](../REFERENCES.md)

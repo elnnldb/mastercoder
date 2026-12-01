@@ -15,3 +15,8 @@ make lab ID=01-01
 
 1. EtherType for IPv4?
 2. Min header size?
+
+## Standards
+
+- **PRIMARY:** IEEE 802.3 (Ethernet)
+- See also track [REFERENCES.md](../REFERENCES.md)

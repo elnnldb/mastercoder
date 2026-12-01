@@ -10,3 +10,8 @@ Layer hardware: App → Driver → HAL → MMIO. Invert dependencies so drivers 
 ```bash
 make lab ID=12-01
 ```
+
+## Standards
+
+- **PRIMARY:** Industry practice (driver layering)
+- See also track [REFERENCES.md](../REFERENCES.md)

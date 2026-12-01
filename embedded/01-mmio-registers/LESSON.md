@@ -26,3 +26,8 @@ W1C = write-1-to-clear flags (IRQ ack pattern)
 ```bash
 make lab ID=01-01
 ```
+
+## Standards
+
+- **PRIMARY:** Vendor TRM / ARM CMSIS (industry)
+- See also track [REFERENCES.md](../REFERENCES.md)

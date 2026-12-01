@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why table-driven?
 2. How test signals?
 3. Flaky vs deterministic?
+
+## Standards
+
+- **PRIMARY:** Industry practice (sysprog test doubles)
+- See also track [REFERENCES.md](../REFERENCES.md)

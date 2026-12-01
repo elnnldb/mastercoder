@@ -25,3 +25,8 @@ make lab LAB=14-01
 1. What does `__cplusplus >= 202002L` mean on your compiler?
 2. Why `[[nodiscard]]` on parse helpers?
 3. Which sanitizers would you enable in CI (ASan/UBSan/TSan)?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

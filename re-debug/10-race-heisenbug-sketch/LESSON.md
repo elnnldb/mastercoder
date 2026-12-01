@@ -15,3 +15,8 @@ make lab ID=10-01
 
 1. Happens-before?
 2. Lost update interleave?
+
+## Standards
+
+- **PRIMARY:** C11 memory model; ThreadSanitizer (industry)
+- See also track [REFERENCES.md](../REFERENCES.md)

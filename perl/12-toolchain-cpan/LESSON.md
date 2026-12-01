@@ -55,3 +55,8 @@ Version compare and dependency declarations are release gates, not afterthoughts
 ```bash
 ./scripts/run-lab.sh 12-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

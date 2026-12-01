@@ -15,3 +15,8 @@ make lab ID=10-01
 
 1. Why compile predicates?
 2. Stable vs kernel BPF?
+
+## Standards
+
+- **PRIMARY:** BSD Packet Filter; Linux bpf(2)/eBPF (kernel docs)
+- See also track [REFERENCES.md](../REFERENCES.md)

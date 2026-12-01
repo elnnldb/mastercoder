@@ -15,3 +15,8 @@ make lab ID=08-01
 
 1. What does the gRPC compressed flag mean?
 2. Wire type 2 is length-delimited — why?
+
+## Standards
+
+- **PRIMARY:** gRPC (industry) over HTTP/2 RFC 9113; Protocol Buffers Encoding (Google)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -49,6 +49,12 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 | `ios/` | Native iOS platform (16). SPM host tests; no device. Capstones BRIEF-only. |
 | `android/` | Native Android platform (16). kotlinc host tests; no SDK/emulator. Capstones BRIEF-only. |
 
+## Standards / RFC coverage (2026-12-01)
+
+- **32/32** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **559/559** `LESSON.md` files include a `## Standards` PRIMARY cite.
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
+
 ## Remaining next-wave gaps
 
 1. **Templated / short `LESSON.md`** — deepen on 2-lab / C-domain tracks (`binary`, `networking`, `protocols`, `re-debug`, `wireless`, `embedded`, `ds`, parts of `c`) toward JS/Dart depth.

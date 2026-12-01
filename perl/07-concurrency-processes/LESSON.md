@@ -55,3 +55,8 @@ Reap children. Decode $? >> 8. Never shell-interpolate; use list-form open/pipe.
 ```bash
 ./scripts/run-lab.sh 07-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

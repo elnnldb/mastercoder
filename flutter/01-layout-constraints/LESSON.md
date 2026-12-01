@@ -41,3 +41,8 @@ After green: delete function/widget bodies (keep signatures + tests), wait 48h, 
 1. What does isTight mean?
 2. How does flexDistribute treat flex 0?
 3. When do you need MultiChildLayoutDelegate?
+
+## Standards
+
+**PRIMARY:** Flutter framework docs + [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo); language floor = Dart spec.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

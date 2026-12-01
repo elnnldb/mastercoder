@@ -55,3 +55,8 @@ Bash arrays need careful expansion. Assoc arrays need Bash 4+.
 ```bash
 ./scripts/run-lab.sh 04-01
 ```
+
+## Standards
+
+**PRIMARY:** [POSIX.1 Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html) + [Bash Reference Manual](https://www.gnu.org/software/bash/manual/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

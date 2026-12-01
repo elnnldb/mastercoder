@@ -14,3 +14,8 @@ In Rust, singly linked lists teach `Option<Box<Node>>` ownership. Prefer `Vec` i
 
 - Cannot have two `&mut` to neighbors easily — redesign or use indices/`unsafe`/arena
 - `take()` on `Option` is your friend for rewiring
+
+## Standards
+
+**PRIMARY:** CLRS (*Introduction to Algorithms*) + [IEEE 754](https://standards.ieee.org/ieee/754/6210/) for numeric/FP labs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -15,3 +15,8 @@ make lab ID=11-01
 
 1. Why golden hex?
 2. SELECT then GET DATA order?
+
+## Standards
+
+- **PRIMARY:** Industry practice (golden PDU tests)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -30,3 +30,8 @@ All external systems (brokers, caches, vector stores, PLCs) are **in-process fak
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- **PRIMARY:** Industry practice (fleet / staged delivery)
+- See also track [REFERENCES.md](../REFERENCES.md)

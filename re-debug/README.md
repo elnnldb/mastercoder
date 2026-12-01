@@ -5,6 +5,7 @@ Become expert at **debugging and educational reverse engineering** in portable C
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md)
 
 ```bash
 cd mastercoder/re-debug

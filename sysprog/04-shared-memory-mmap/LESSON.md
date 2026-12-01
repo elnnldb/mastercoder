@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. MAP_PRIVATE vs SHARED after fork?
 2. Who sees stores?
 3. Why msync?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 mmap / shared memory
+- See also track [REFERENCES.md](../REFERENCES.md)

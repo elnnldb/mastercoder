@@ -19,3 +19,8 @@ make lab ID=10-01
 
 1. Why does stride-1 touch fewer segments than stride-32?
 2. What is conflict degree for indices `{0,32,64}` with 32 banks?
+
+## Standards
+
+- **PRIMARY:** Vendor GPU programming guides
+- See also track [REFERENCES.md](../REFERENCES.md)

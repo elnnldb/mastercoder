@@ -15,3 +15,8 @@ make lab ID=15-01
 
 1. How does `(mask & a) | (~mask & b)` select without a branch?
 2. Why pack related flags into one word for atomics / wire formats?
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 9899 (C bitwise); IEEE 754
+- See also track [REFERENCES.md](../REFERENCES.md)

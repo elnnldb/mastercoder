@@ -30,3 +30,8 @@ All examples are **defensive** — secure coding, detection, hardening.
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: RFC 8446 / NIST SP 800-52 Rev. 2
+- Full map: [REFERENCES.md](../REFERENCES.md)

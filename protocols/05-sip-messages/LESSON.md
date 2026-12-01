@@ -15,3 +15,8 @@ make lab ID=05-01
 
 1. INVITE vs response status line?
 2. Why does Via matter for routing replies?
+
+## Standards
+
+- **PRIMARY:** RFC 3261 (SIP)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -29,3 +29,8 @@ Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict be
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- **PRIMARY:** ITU-T X.690 DER; RFC 5280 (X.509 usage)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why unlink before bind?
 2. Stream vs datagram?
 3. macOS abstract sockets?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 / BSD AF_UNIX sockets
+- See also track [REFERENCES.md](../REFERENCES.md)

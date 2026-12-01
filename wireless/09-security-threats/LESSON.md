@@ -15,3 +15,8 @@ make lab ID=09-01
 
 1. What RTT budget means?
 2. Pinned BSSID mismatch?
+
+## Standards
+
+- **PRIMARY:** IEEE 802.11i / WPA3; Bluetooth LE Secure Connections
+- See also track [REFERENCES.md](../REFERENCES.md)

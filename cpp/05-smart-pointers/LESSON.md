@@ -24,3 +24,8 @@ make lab LAB=05-01
 1. Why custom deleters for `FILE*` / pool slots?
 2. How does parent↔child leak without `weak_ptr`?
 3. When is `shared_ptr` a smell vs necessary?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

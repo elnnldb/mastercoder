@@ -43,3 +43,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why can `sizeof(char)` never be anything but 1?
 2. What is the type of `'A' + 1` on a typical hosted implementation?
 3. Does `0 && printf("x")` call `printf`?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

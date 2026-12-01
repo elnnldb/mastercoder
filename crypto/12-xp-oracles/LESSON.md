@@ -29,3 +29,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. What asset does this module protect?
 2. What fails if you skip authentication?
 3. Why is a teaching cipher unsafe in production?
+
+## Standards
+
+- Primary: NIST CAVP (algorithm validation / known-answer mindset)
+- Full map: [REFERENCES.md](../REFERENCES.md)

@@ -58,3 +58,8 @@ For TypeScript: narrowing public types can be breaking. Treat exported types as 
 ## Labs
 
 Semver classify, build a valid package manifest, and compute public export graph.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -55,3 +55,8 @@ local $@ around eval. Carp for caller context. Structured log fields beat string
 ```bash
 ./scripts/run-lab.sh 06-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

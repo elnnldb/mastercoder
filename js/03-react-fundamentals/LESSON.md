@@ -39,3 +39,8 @@ Always clean up subscriptions and abort in-flight work.
 ## Controlled inputs
 
 One source of truth. Prefer controlled for complex forms; uncontrolled + refs for simple “read on submit.”
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

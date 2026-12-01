@@ -57,3 +57,8 @@ defensively; route taps to typed destinations without escalating privilege.
 ```bash
 ./scripts/run-lab.sh 09-01
 ```
+
+## Standards
+
+**PRIMARY:** [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/) + [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

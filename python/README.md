@@ -12,4 +12,5 @@ make lab 00
 # new modules: make lab 16 | 17 | 18 | 19
 ```
 
-Start: [START_HERE.md](./START_HERE.md)
+Start: [START_HERE.md](./START_HERE.md)  
+Standards: [REFERENCES.md](./REFERENCES.md) (PEPs, Language Reference, PyPA)

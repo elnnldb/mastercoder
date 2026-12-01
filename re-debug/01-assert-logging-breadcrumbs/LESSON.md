@@ -15,3 +15,8 @@ make lab ID=01-01
 
 1. Preconditions vs post?
 2. Ring buffer use?
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 9899 assert; industry logging practice
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -55,3 +55,8 @@ Classic Perl OOP is bless + calling convention. Prefer composition (inject deps)
 ```bash
 ./scripts/run-lab.sh 02-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

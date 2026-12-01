@@ -15,3 +15,8 @@ make lab ID=12-01
 
 1. When to stop retrying?
 2. Drop-oldest vs reject-new?
+
+## Standards
+
+- **PRIMARY:** Industry practice (field RF / stack failures)
+- See also track [REFERENCES.md](../REFERENCES.md)

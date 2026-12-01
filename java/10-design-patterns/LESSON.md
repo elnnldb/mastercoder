@@ -57,3 +57,8 @@ Patterns are vocabulary, not a checklist. Factory isolates construction. Strateg
 ```bash
 ./scripts/run-lab.sh 10-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

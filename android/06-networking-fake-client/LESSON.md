@@ -58,3 +58,8 @@ boundary so ViewModels never switch on raw ints.
 ```bash
 ./scripts/run-lab.sh 06-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

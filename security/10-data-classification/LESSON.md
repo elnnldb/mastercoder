@@ -30,3 +30,8 @@ All examples are **defensive** — secure coding, detection, hardening.
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: NIST SP 800-60 / ISO/IEC 27001 (high-level)
+- Full map: [REFERENCES.md](../REFERENCES.md)

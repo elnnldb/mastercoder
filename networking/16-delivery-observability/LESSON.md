@@ -15,3 +15,8 @@ make lab ID=16-01
 
 1. Which counters matter?
 2. Why span IDs?
+
+## Standards
+
+- **PRIMARY:** RFC 5424 (syslog); OpenTelemetry (industry)
+- See also track [REFERENCES.md](../REFERENCES.md)

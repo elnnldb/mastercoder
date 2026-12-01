@@ -10,3 +10,8 @@ Linker scripts place sections; map files prove it. Ship checksummed, versioned a
 ```bash
 make lab ID=16-01
 ```
+
+## Standards
+
+- **PRIMARY:** Industry practice (embedded toolchain/CI)
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -30,3 +30,8 @@ All external systems (brokers, caches, vector stores, PLCs) are **in-process fak
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- **PRIMARY:** IEEE 802.1AR; RFC 5280 (PKI/X.509)
+- See also track [REFERENCES.md](../REFERENCES.md)

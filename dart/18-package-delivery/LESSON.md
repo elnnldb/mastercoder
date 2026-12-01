@@ -56,3 +56,8 @@ Semver priority: **breaking > feature > fix**. Major resets lower digits because
 ```bash
 ./scripts/run-lab.sh 18-01
 ```
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

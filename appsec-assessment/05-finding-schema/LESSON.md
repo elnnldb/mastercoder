@@ -32,3 +32,8 @@ This track is **authorized assessment methodology for defenders** — never an e
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- Primary: CWE / CVSS v3.1 SPEC / OWASP ASVS
+- Full map: [REFERENCES.md](../REFERENCES.md)

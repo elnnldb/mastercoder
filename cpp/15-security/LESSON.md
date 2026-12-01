@@ -24,3 +24,8 @@ make lab LAB=15-01
 1. Why trust the length byte only after capping?
 2. What goes wrong with silent `uint32` wrap in size math?
 3. Why is logging a password a security bug even in “debug”?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

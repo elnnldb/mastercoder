@@ -15,3 +15,8 @@ make lab ID=13-01
 
 1. Signature bucket?
 2. Fault addr classes?
+
+## Standards
+
+- **PRIMARY:** Industry practice (crash symbolication pipelines)
+- See also track [REFERENCES.md](../REFERENCES.md)

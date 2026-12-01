@@ -19,3 +19,8 @@ Contiguous memory is the default weapon. Most interview/contest “array” prob
 
 1. When does sliding window fail (negative numbers)?
 2. Prefix sum for range [l, r] inclusive formula?
+
+## Standards
+
+**PRIMARY:** CLRS (*Introduction to Algorithms*) + [IEEE 754](https://standards.ieee.org/ieee/754/6210/) for numeric/FP labs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

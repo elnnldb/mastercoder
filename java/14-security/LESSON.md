@@ -57,3 +57,8 @@ Treat all external data as hostile. Parameterize queries; never concatenate SQL.
 ```bash
 ./scripts/run-lab.sh 14-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

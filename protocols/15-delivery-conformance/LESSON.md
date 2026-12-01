@@ -15,3 +15,8 @@ make lab ID=15-01
 
 1. What gates a release?
 2. Which metrics prove parser health?
+
+## Standards
+
+- **PRIMARY:** Normative protocol RFCs/OASIS specs for the stack under test
+- See also track [REFERENCES.md](../REFERENCES.md)

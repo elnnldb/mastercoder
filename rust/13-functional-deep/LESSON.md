@@ -24,3 +24,8 @@ pure domain  →  Result/Option combinators  →  impure edges (IO, time, RNG)
 
 1. Where does impurity belong in a CLI that calls an HTTP API?
 2. When is `unwrap` OK inside a pure test helper vs production?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

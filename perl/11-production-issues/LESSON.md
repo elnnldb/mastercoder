@@ -55,3 +55,8 @@ Retries need caps. Batches must settle partial success and report failures.
 ```bash
 ./scripts/run-lab.sh 11-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -25,3 +25,8 @@ Rate limit: allow N per window (or token bucket); reject excess
 
 1. What happens to callers while the circuit is open?
 2. Why rate-limit *outbound* vendor calls?
+
+## Standards
+
+**PRIMARY:** [The Swift Programming Language](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/) + [Swift Evolution](https://github.com/apple/swift-evolution).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

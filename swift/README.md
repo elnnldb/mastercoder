@@ -6,4 +6,5 @@ swift test
 make lab 00
 ```
 
-Start: [START_HERE.md](./START_HERE.md)
+Start: [START_HERE.md](./START_HERE.md)  
+Standards: [REFERENCES.md](./REFERENCES.md) (Swift language guide, Evolution)

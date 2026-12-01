@@ -58,3 +58,8 @@ before dashboards — they are pure functions over samples and stacks.
 ```bash
 ./scripts/run-lab.sh 14-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

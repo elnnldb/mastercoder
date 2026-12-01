@@ -57,3 +57,8 @@ Breakers stop calling a dying dependency after a threshold, then half-open to pr
 ```bash
 ./scripts/run-lab.sh 16-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

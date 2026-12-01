@@ -30,3 +30,8 @@ Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict be
 
 Delete every lab body in this module. Rebuild from the test contracts only.
  Optional: swap helpers for real `hypothesis` strategies.
+
+## Standards
+
+**PRIMARY:** [Python Language Reference](https://docs.python.org/3/reference/) + key PEPs (8, 484, 492, 572, packaging).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -30,3 +30,8 @@ Most code never needs `unsafe`. Prefer safe abstractions. Reach for it for: FFI,
 
 1. What is unsound vs merely incorrect?
 2. Why is `transmute` almost always the wrong tool?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

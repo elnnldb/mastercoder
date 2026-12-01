@@ -42,3 +42,8 @@ After green: delete function/widget bodies (keep signatures + tests), wait 48h, 
 1. What does 15-01 ignore?
 2. Why per-item results?
 3. When does nextDelayMs return null?
+
+## Standards
+
+**PRIMARY:** Flutter framework docs + [Flutter style guide](https://github.com/flutter/flutter/wiki/Style-Guide-for-Flutter-Repo); language floor = Dart spec.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

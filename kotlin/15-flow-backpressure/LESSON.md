@@ -57,3 +57,8 @@ Unbounded queues hide overload until OOM. Bounded channels make producers suspen
 ```bash
 ./scripts/run-lab.sh 15-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

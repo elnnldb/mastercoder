@@ -55,3 +55,8 @@ Perl's fundamental foot-gun is **context**. The same expression returns differen
 ```bash
 ./scripts/run-lab.sh 00-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -30,3 +30,8 @@ All external systems (brokers, caches, vector stores, PLCs) are **in-process fak
 ## Extra Credit / Hard Mode
 
 Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Standards
+
+- **PRIMARY:** Industry practice (edge gateway); CoAP RFC 7252 when used
+- See also track [REFERENCES.md](../REFERENCES.md)

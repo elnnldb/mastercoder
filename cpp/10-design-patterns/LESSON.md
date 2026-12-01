@@ -23,3 +23,8 @@ make lab LAB=10-01
 1. When is a builder better than telescoping constructors?
 2. What heap cost does type erasure usually pay?
 3. YAGNI: when do you refuse to add a pattern?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

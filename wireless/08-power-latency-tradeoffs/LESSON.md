@@ -15,3 +15,8 @@ make lab ID=08-01
 
 1. Events/minute formula?
 2. When is batch=1 forced?
+
+## Standards
+
+- **PRIMARY:** Industry practice; BLE/Wi-Fi power-save parameters in SIG/IEEE docs
+- See also track [REFERENCES.md](../REFERENCES.md)

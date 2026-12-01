@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Name three async-signal-safe functions.
 2. Why is malloc unsafe in a handler?
 3. What does SA_RESTART change?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 signals (sigaction / async-signal-safety)
+- See also track [REFERENCES.md](../REFERENCES.md)

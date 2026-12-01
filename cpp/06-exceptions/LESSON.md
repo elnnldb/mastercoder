@@ -24,3 +24,8 @@ make lab LAB=06-01
 1. Why copy-then-swap gives a strong guarantee?
 2. When prefer `Result` over exceptions?
 3. What must never throw from a destructor used for cleanup?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

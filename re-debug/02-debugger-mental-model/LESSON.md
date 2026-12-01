@@ -15,3 +15,8 @@ make lab ID=02-01
 
 1. BP as data?
 2. Step vs continue?
+
+## Standards
+
+- **PRIMARY:** DWARF Debugging Information Format; debugger docs
+- See also track [REFERENCES.md](../REFERENCES.md)

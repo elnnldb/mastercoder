@@ -26,3 +26,8 @@ Shipping a library is part of the product: **semver, `pub` surface, docs, manife
 
 1. Is adding a public enum variant a breaking change?
 2. What belongs in `exclude` before publish?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

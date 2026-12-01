@@ -55,3 +55,8 @@ Regexes are maintainability hazards. Named captures and qr with /x are the produ
 ```bash
 ./scripts/run-lab.sh 03-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

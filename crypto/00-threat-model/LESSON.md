@@ -30,3 +30,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. What asset does this module protect?
 2. What fails if you skip authentication?
 3. Why is a teaching cipher unsafe in production?
+
+## Standards
+
+- Primary: NIST SP 800-57 Part 1 Rev. 5 (key management / crypto goals)
+- Full map: [REFERENCES.md](../REFERENCES.md)

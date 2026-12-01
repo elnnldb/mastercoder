@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. What does ru_maxrss mean on Darwin?
 2. Alternative to /proc/self/status?
 3. Cardinality of labels?
+
+## Standards
+
+- **PRIMARY:** Linux proc(5); industry observability practice
+- See also track [REFERENCES.md](../REFERENCES.md)

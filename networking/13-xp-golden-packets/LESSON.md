@@ -15,3 +15,8 @@ make lab ID=13-01
 
 1. Why golden vectors?
 2. Why mutate lengths?
+
+## Standards
+
+- **PRIMARY:** Industry practice (golden / differential packet tests)
+- See also track [REFERENCES.md](../REFERENCES.md)

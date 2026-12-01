@@ -69,3 +69,8 @@ npm run lab -- 00-01
 2. When does `obj.method()` lose `this` if passed as a callback?
 3. What does `Object.create(null)` buy you?
 4. Why is `[] == false` true but `[]` truthy?
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

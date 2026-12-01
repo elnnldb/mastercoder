@@ -58,3 +58,8 @@ Deterministic clocks make time-based logic host-testable.
 ```bash
 ./scripts/run-lab.sh 12-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -15,3 +15,8 @@ make lab ID=01-01
 
 1. What does SAK tell you?
 2. Where does NDEF length live in SR records?
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 14443 (proximity / NFC)
+- See also track [REFERENCES.md](../REFERENCES.md)

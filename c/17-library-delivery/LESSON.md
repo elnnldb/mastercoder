@@ -13,3 +13,8 @@ surface keep upgrades safe. Think ABI, not just API.
 1. What is an ABI break vs a source-compatible change?
 2. Why avoid exposing struct layouts in public headers?
 3. When do you bump major vs minor vs patch?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

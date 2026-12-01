@@ -13,3 +13,8 @@ X-macros keep enums/strings/tables in sync.
 1. Why wrap multi-statement macros in `do { } while (0)`?
 2. What does `#x` do in a macro?
 3. When should you prefer an `inline` function over a macro?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -24,3 +24,8 @@ make lab LAB=03-01
 1. Why can `Stack<int>` and `Stack<string>` have different codegen?
 2. When is a full specialization clearer than `if constexpr`?
 3. What does a concept buy you vs SFINAE?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -28,3 +28,8 @@ Test **user behavior**, not implementation details.
 ## Lab
 
 Build a small component with async fetch and cover the flows with RTL.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -15,3 +15,8 @@ make lab ID=02-01
 
 1. What does IHL mean?
 2. IPv6 fixed header size?
+
+## Standards
+
+- **PRIMARY:** RFC 791 (IPv4); RFC 8200 (IPv6)
+- See also track [REFERENCES.md](../REFERENCES.md)

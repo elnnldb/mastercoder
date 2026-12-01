@@ -15,3 +15,8 @@ make lab ID=14-01
 
 1. Partial read fix?
 2. Retry budget why?
+
+## Standards
+
+- **PRIMARY:** Industry practice; TCP concepts in RFC 9293
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -23,3 +23,8 @@ make lab LAB=12-01
 1. What is the smallest fizzbuzz step after “1 → 1”?
 2. Why keep `legacy_total` during a refactor?
 3. When is a test over-specifying implementation?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

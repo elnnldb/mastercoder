@@ -40,3 +40,8 @@ Content-Security-Policy reduces XSS blast radius. `'unsafe-inline'` for scripts 
 ## Labs
 
 Sanitize URL/href, safe deep merge (anti-pollution), dependency allowlist, **CSP** (17-04), and **ReDoS bounds** (17-05: size caps, no nested-quantifier user regex) — **defensive** only.
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

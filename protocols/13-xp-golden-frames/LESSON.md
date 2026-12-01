@@ -15,3 +15,8 @@ make lab ID=13-01
 
 1. Why keep golden vectors?
 2. What should mutation of length do?
+
+## Standards
+
+- **PRIMARY:** Industry practice (golden frame vectors)
+- See also track [REFERENCES.md](../REFERENCES.md)

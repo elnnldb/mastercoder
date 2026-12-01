@@ -27,3 +27,8 @@ reject new work while draining
 
 1. What still runs after `server.close()` returns?
 2. Why wire AbortSignal instead of a module-level `shuttingDown` bool?
+
+## Standards
+
+**PRIMARY:** [ECMA-262](https://tc39.es/ecma262/) (ECMAScript Language Specification).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

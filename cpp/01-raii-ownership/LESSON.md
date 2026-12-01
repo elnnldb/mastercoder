@@ -30,3 +30,8 @@ make lab LAB=01-01
 1. Does a thrown exception skip `ScopeGuard` cleanup? Why/why not?
 2. Why delete copy on an owning buffer?
 3. What happens if move forgets to null the source pointer?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

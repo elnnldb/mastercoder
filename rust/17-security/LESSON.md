@@ -22,3 +22,8 @@ Memory safety ≠ application security. Experts still bound, validate, and redac
 1. What is your max frame size and why?
 2. Would `{:?}` on an error type leak a password?
 3. Why is deriving `Clone` on a secret type a smell?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

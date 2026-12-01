@@ -59,3 +59,8 @@ Treat lifecycle as data you can unit-test, then wire observers on device.
 ```bash
 ./scripts/run-lab.sh 01-01
 ```
+
+## Standards
+
+**PRIMARY:** [Android CDD](https://source.android.com/docs/compatibility/cdd) + [Play policies](https://play.google.com/about/developer-content-policy/) + Jetpack guidelines.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

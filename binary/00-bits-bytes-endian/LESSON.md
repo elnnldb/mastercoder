@@ -18,3 +18,8 @@ make lab ID=00-01
 1. Why prefer explicit loads over cast?
 2. LE vs BE for 0x01020304?
 3. How do you extract bits `[hi:lo]` with a mask?
+
+## Standards
+
+- **PRIMARY:** Network byte order (Internet practice); IEEE 754 for floats
+- See also track [REFERENCES.md](../REFERENCES.md)

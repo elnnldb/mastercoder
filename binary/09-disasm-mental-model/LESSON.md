@@ -15,3 +15,8 @@ make lab ID=09-01
 
 1. Opcode field location?
 2. Why formatters sit on decode?
+
+## Standards
+
+- **PRIMARY:** CPU vendor ISA manuals (Intel SDM / ARM ARM)
+- See also track [REFERENCES.md](../REFERENCES.md)

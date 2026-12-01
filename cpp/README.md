@@ -5,6 +5,7 @@ Become an **expert production programmer** in modern C++ (C++20): value semantic
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md) ← **read this**
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 - Start: [START_HERE.md](./START_HERE.md)
+- Standards: [REFERENCES.md](./REFERENCES.md) (ISO C++20, Core Guidelines)
 
 ## How to use this (learn the hard way)
 

@@ -32,3 +32,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. Why must you KDF the ECDH output before using it as a key?
 2. What does “ephemeral” guarantee in `EphemeralPrivateKey`?
 3. How does `info` provide domain separation in HKDF?
+
+## Standards
+
+- Primary: RFC 7748 (X25519) / RFC 5869 (HKDF)
+- Full map: [REFERENCES.md](../REFERENCES.md)

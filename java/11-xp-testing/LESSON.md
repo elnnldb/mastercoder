@@ -57,3 +57,8 @@ XP testing is a design tool. Write the failing assertion first. Prefer fakes (in
 ```bash
 ./scripts/run-lab.sh 11-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

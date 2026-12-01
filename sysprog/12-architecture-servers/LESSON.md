@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Cost of a thread?
 2. C10k problem?
 3. Where does accept backlog fit?
+
+## Standards
+
+- **PRIMARY:** Industry practice; POSIX sockets APIs
+- See also track [REFERENCES.md](../REFERENCES.md)

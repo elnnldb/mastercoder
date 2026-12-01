@@ -57,3 +57,8 @@ Commit the Gradle wrapper. Use Java toolchains so CI JDK matches. Version catalo
 ```bash
 ./scripts/run-lab.sh 12-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

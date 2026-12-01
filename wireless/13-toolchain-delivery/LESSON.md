@@ -15,3 +15,8 @@ make lab ID=13-01
 
 1. Tag format?
 2. Why refuse mismatched CRC?
+
+## Standards
+
+- **PRIMARY:** Industry practice (firmware delivery); see security specs above
+- See also track [REFERENCES.md](../REFERENCES.md)

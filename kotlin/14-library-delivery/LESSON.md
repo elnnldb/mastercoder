@@ -57,3 +57,8 @@ Ship a tiny public API. Prefer `internal`/`private`. Binary compatibility matter
 ```bash
 ./scripts/run-lab.sh 14-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

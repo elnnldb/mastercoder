@@ -15,3 +15,8 @@ make lab ID=10-01
 
 1. Why vtables for radios?
 2. How do you unit-test scan without silicon?
+
+## Standards
+
+- **PRIMARY:** Industry practice (wireless HAL)
+- See also track [REFERENCES.md](../REFERENCES.md)

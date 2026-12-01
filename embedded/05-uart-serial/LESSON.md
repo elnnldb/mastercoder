@@ -18,3 +18,8 @@ overrun = producer faster than consumer with full buffer
 ```bash
 make lab ID=05-01
 ```
+
+## Standards
+
+- **PRIMARY:** EIA/TIA-232 concepts; vendor UART
+- See also track [REFERENCES.md](../REFERENCES.md)

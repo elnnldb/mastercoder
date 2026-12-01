@@ -61,3 +61,8 @@ Batches that use all-or-nothing APIs invent whole-job outcomes. `settleAll` retu
 ```bash
 ./scripts/run-lab.sh 15-01
 ```
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -15,3 +15,8 @@ kernel backlog is the only limit.
 1. What happens to a worker stuck in `read` with no timeout during shutdown?
 2. How does a full work queue protect memory vs just shrinking `listen` backlog?
 3. When would you refuse (`EAGAIN`-style) vs block the acceptor?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

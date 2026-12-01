@@ -16,3 +16,8 @@ CPU owns buffer → START DMA → hardware owns → COMPLETE → CPU owns again
 ```bash
 make lab ID=07-01
 ```
+
+## Standards
+
+- **PRIMARY:** Vendor DMA controller documentation
+- See also track [REFERENCES.md](../REFERENCES.md)

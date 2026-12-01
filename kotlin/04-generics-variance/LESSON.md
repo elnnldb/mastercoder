@@ -57,3 +57,8 @@ Kotlin has declaration-site variance: `out T` producers, `in T` consumers. Use `
 ```bash
 ./scripts/run-lab.sh 04-01
 ```
+
+## Standards
+
+**PRIMARY:** [Kotlin language specification](https://kotlinlang.org/spec/introduction.html) + [KEEP](https://github.com/Kotlin/KEEP).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

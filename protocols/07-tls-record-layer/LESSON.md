@@ -15,3 +15,8 @@ make lab ID=07-01
 
 1. Max TLS record payload?
 2. Handshake vs ApplicationData type?
+
+## Standards
+
+- **PRIMARY:** RFC 8446 (TLS 1.3)
+- See also track [REFERENCES.md](../REFERENCES.md)

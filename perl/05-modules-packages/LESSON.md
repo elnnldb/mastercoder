@@ -55,3 +55,8 @@ Export intentionally. Version your packages. Control @INC deliberately in apps a
 ```bash
 ./scripts/run-lab.sh 05-01
 ```
+
+## Standards
+
+**PRIMARY:** [perlpolicy](https://perldoc.perl.org/perlpolicy) + core [perldoc](https://perldoc.perl.org/) language pages.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

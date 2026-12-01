@@ -30,3 +30,8 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 1. Which tier of the hierarchy does this lab exercise?
 2. What metric proves an optimization worked?
 3. How does this show up in production?
+
+## Standards
+
+- **PRIMARY:** Industry practice; cache coherence in arch manuals
+- See also track [REFERENCES.md](../REFERENCES.md)

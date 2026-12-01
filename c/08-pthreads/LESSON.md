@@ -24,3 +24,8 @@ Compile with `-pthread` (the Makefile/script adds it automatically).
 1. Why is `++shared` without a mutex a bug even if it "usually works"?
 2. What must you hold when calling `pthread_cond_wait`?
 3. How do you avoid lost wakeups?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

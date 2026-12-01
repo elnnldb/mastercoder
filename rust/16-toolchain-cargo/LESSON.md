@@ -29,3 +29,8 @@ profiles → opt-level, LTO, strip, debuginfo
 
 1. What belongs in default features vs opt-in?
 2. When does fat LTO hurt more than it helps?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

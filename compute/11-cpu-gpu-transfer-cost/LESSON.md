@@ -19,3 +19,8 @@ make lab ID=11-01
 
 1. When does overlapping transfer with compute help?
 2. Why is pinned usually faster for large H2D?
+
+## Standards
+
+- **PRIMARY:** Industry practice; PCI-SIG PCIe for transfer bounds
+- See also track [REFERENCES.md](../REFERENCES.md)

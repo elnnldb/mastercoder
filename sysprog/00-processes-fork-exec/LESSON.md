@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. What does the child inherit?
 2. Who becomes a zombie if parent never waits?
 3. Why is execve argv[0] usually the program name?
+
+## Standards
+
+- **PRIMARY:** POSIX.1-2017 (IEEE Std 1003.1-2017) — fork/exec
+- See also track [REFERENCES.md](../REFERENCES.md)

@@ -13,3 +13,8 @@ Never ignore `ferror` after a short read.
 1. Why open binary files with `"rb"` / `"wb"` even on Unix?
 2. What does a short `fread` mean?
 3. How do you report both errno and a domain message?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.
+Track catalog: [REFERENCES.md](../REFERENCES.md).

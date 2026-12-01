@@ -74,3 +74,8 @@ once at the edge. Putting `status` fields on domain types couples you to HTTP fo
 ```bash
 ./scripts/run-lab.sh 07-01
 ```
+
+## Standards
+
+**PRIMARY:** [Dart language specification](https://spec.dart.dev/DartLangSpecDraft.pdf) + [Effective Dart](https://dart.dev/effective-dart).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

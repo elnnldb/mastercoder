@@ -39,3 +39,8 @@ Libraries often use `thiserror`; apps often use `anyhow` at the edge — know bo
 
 1. Is “scan not found” a `Result` or a panic?
 2. What belongs on every archive-job log line?
+
+## Standards
+
+**PRIMARY:** [The Rust Reference](https://doc.rust-lang.org/reference/).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

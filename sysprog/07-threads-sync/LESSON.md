@@ -31,3 +31,8 @@ See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_WAY.md).
 1. Why while not if on wait?
 2. PTHREAD_MUTEX_ERRORCHECK use?
 3. Atomic RMW vs mutex?
+
+## Standards
+
+- **PRIMARY:** POSIX.1 pthreads; C11 atomics memory model
+- See also track [REFERENCES.md](../REFERENCES.md)

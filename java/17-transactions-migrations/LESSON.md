@@ -57,3 +57,8 @@ Transactional boundaries keep multi-step writes atomic. Without them, partial fa
 ```bash
 ./scripts/run-lab.sh 17-01
 ```
+
+## Standards
+
+**PRIMARY:** [JLS](https://docs.oracle.com/javase/specs/jls/se21/html/index.html) + [JVMS](https://docs.oracle.com/javase/specs/jvms/se21/html/index.html).
+Track catalog: [REFERENCES.md](../REFERENCES.md).

@@ -24,3 +24,8 @@ make lab LAB=16-01
 1. What belongs in `detail::` vs the public namespace?
 2. Is adding an overload a minor or major for C++ API users?
 3. Why can a “private” inline in a public header still be ABI-visible?
+
+## Standards
+
+**PRIMARY:** ISO/IEC 14882 (C++20) + [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines).
+Track catalog: [REFERENCES.md](../REFERENCES.md).
