@@ -148,5 +148,6 @@ Each track folder is self-contained — see its `START_HERE.md`.
 | [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) | Per-track status audit |
 | [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) | Production coverage & gaps by topic group |
 | [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) | Hard-way / production gap history |
+| [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) | Full topic review: depth, diagrams, missing domains |
 
 Standards & RFCs: every track has `REFERENCES.md`; every `LESSON.md` cites a PRIMARY standard.

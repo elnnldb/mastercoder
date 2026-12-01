@@ -1,4 +1,4 @@
-# MasterCoder — track audit (39 tracks)
+# MasterCoder — track audit (51 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 

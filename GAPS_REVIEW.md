@@ -57,6 +57,10 @@ Missing `LEARN_THE_HARD_WAY.md` added for `js/`, `dart/`, `java/`, `kotlin/`.
 and `android/` (Kotlin/`kotlinc`, 16 modules) — platform app engineering beside language tracks
 `swift/` / `kotlin/` and cross-platform `flutter/`. No device/emulator required for `make test`.
 
+**Update 2026-12-01 (full topic review):** See [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) —
+51 tracks; **0 mermaid diagrams** in LESSONs; **297 BRIEF-only capstones**; thin template LESSONs
+on most C-domain + late Rust tracks; missing SQL/K8s/cloud/mesh/WebRTC/classical-ML tracks.
+
 ## Cross-cutting themes now covered
 
 - Graceful shutdown / cancel / drain
