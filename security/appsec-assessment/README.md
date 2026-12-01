@@ -22,7 +22,7 @@ Cross-links:
 - Standards: [REFERENCES.md](./REFERENCES.md)
 
 ```bash
-cd mastercoder/appsec-assessment
+cd mastercoder/security/appsec-assessment
 cargo test --workspace --lib   # or: make test
 make lab 00-01                 # one lab
 ./scripts/run-lab.sh 00-01
@@ -59,6 +59,12 @@ make lab 00                    # whole module
 | 13 | [Report writing](./13-report-writing/) | Report builder + exec summary |
 | 14 | [Retest verification](./14-retest-verification/) | Checklist + pass/fail |
 | 15 | [Program metrics](./15-program-metrics/) | Burndown + MTTR |
+| 16 | [Vuln catalog (core)](./16-vuln-catalog-core/) | Injection/XSS/CSRF/XXE/IDOR/… mechanisms |
+| 17 | [Vuln catalog (auth/session)](./17-vuln-catalog-auth-session/) | Authn, MFA classes, session checks, stuffing awareness |
+| 18 | [Vuln catalog (API/cloud)](./18-vuln-catalog-api-cloud/) | BOLA/BFLA, JWT/CORS checklists, metadata SSRF |
+| 19 | [WSTG coverage map](./19-wstg-coverage-map/) | WSTG → catalog coverage % + gaps |
+
+Human index: [VULN_CATALOG.md](./VULN_CATALOG.md).
 
 ## Capstones
 

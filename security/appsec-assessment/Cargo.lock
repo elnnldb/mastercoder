@@ -65,3 +65,19 @@ version = "0.1.0"
 [[package]]
 name = "m15_program_metrics"
 version = "0.1.0"
+
+[[package]]
+name = "m16_vuln_catalog_core"
+version = "0.1.0"
+
+[[package]]
+name = "m17_vuln_catalog_auth_session"
+version = "0.1.0"
+
+[[package]]
+name = "m18_vuln_catalog_api_cloud"
+version = "0.1.0"
+
+[[package]]
+name = "m19_wstg_coverage_map"
+version = "0.1.0"

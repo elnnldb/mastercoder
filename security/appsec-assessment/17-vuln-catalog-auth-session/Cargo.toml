@@ -1,0 +1,8 @@
+[package]
+name = "m17_vuln_catalog_auth_session"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

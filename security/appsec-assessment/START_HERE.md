@@ -21,7 +21,7 @@ Labs are **complete worked examples** with `#[cfg(test)]` contracts. No empty TO
 ## Session 1
 
 ```bash
-cd mastercoder/appsec-assessment
+cd mastercoder/security/appsec-assessment
 make lab 00-01
 # or: cargo test -p m00_ethics_authorization --lib
 ```
@@ -34,8 +34,11 @@ Confirm the RoE gate fails closed without authorization — then continue.
 00–05   ethics/RoE, scoping, phases, fixture recon, OWASP map, findings
 06–11   HTTP fixtures, authz gaps, input/session hygiene, abuse cases, CVSS
 12–15   evidence, reports, retest, program metrics
+16–19   vuln mechanism catalogs (core / auth / API) + WSTG coverage map
 projects/  proof
 ```
+
+Catalog index: [VULN_CATALOG.md](./VULN_CATALOG.md).
 
 Companion tracks: [`../controls/`](../controls/), [`../secure-sdlc/`](../secure-sdlc/).
 

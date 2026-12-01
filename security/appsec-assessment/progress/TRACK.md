@@ -66,6 +66,23 @@ Mark `[x]` when green (`cargo test`) **and** you can explain without looking.
 - [ ] 15-01 Findings burndown series
 - [ ] 15-02 Mean time to remediate (MTTR)
 
+## 16 — Vuln catalog (core mechanisms)
+- [ ] 16-01 VulnMechanism schema + completeness
+- [ ] 16-02 Injection family + XSS types
+- [ ] 16-03 Access / parse / misconfig mechanisms
+
+## 17 — Vuln catalog (auth & session)
+- [ ] 17-01 Authn failures, MFA classes, password storage
+- [ ] 17-02 Session fixation/hijack checks + stuffing awareness
+
+## 18 — Vuln catalog (API & cloud)
+- [ ] 18-01 BOLA / BFLA / exposure / rate limiting
+- [ ] 18-02 JWT checklist, metadata SSRF, CORS checklist
+
+## 19 — WSTG coverage map
+- [ ] 19-01 WSTG category → catalog/module map
+- [ ] 19-02 Coverage % helper + gap list
+
 ## Capstones
 - [ ] authorized-assessment-gate
 - [ ] openapi-recon-inventory

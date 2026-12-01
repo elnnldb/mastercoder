@@ -1,0 +1,8 @@
+[package]
+name = "m19_wstg_coverage_map"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -24,14 +24,21 @@ Primary portals: [PTES](http://www.pentest-standard.org/), [OWASP WSTG](https://
 | 13-report-writing | [PTES](http://www.pentest-standard.org/) Reporting; [OWASP](https://owasp.org/) reporting guidance (industry) | Exec summary, findings, remediation |
 | 14-retest-verification | [PTES](http://www.pentest-standard.org/) / retest practices (industry); [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) | Pass/fail verification of remediations |
 | 15-program-metrics | [OWASP SAMM](https://owaspsamm.org/); [PCI DSS](https://www.pcisecuritystandards.org/) (high-level reporting expectations) | Burndown, MTTR, program-level metrics |
+| 16-vuln-catalog-core | [CWE](https://cwe.mitre.org/); [OWASP Top 10](https://owasp.org/www-project-top-ten/); [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/latest/) Input Validation | Mechanism catalog: injection/XSS/CSRF/XXE/… — detect + remediate only |
+| 17-vuln-catalog-auth-session | [OWASP Top 10](https://owasp.org/www-project-top-ten/) A07; [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) V2–V3; [NIST SP 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html); [WSTG Authentication](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/04-Authentication_Testing/) | Authn/session checks; stuffing *awareness*; MFA *classes* |
+| 18-vuln-catalog-api-cloud | [OWASP API Security Top 10](https://owasp.org/API-Security/); [CWE](https://cwe.mitre.org/); [WSTG](https://owasp.org/www-project-web-security-testing-guide/latest/) | BOLA/BFLA, JWT/CORS checklists, metadata SSRF (no forge/exploit) |
+| 19-wstg-coverage-map | [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/latest/) (full guide) | Category → catalog coverage % + intentional gaps |
+
+Human catalog table: [VULN_CATALOG.md](./VULN_CATALOG.md).
 
 ## Cross-cutting
 
 | Topic | Standard | Notes |
 |-------|----------|-------|
 | Methodology | [PTES](http://www.pentest-standard.org/) | Penetration Testing Execution Standard |
-| Web testing | [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/) | Web Security Testing Guide |
+| Web testing | [OWASP WSTG](https://owasp.org/www-project-web-security-testing-guide/latest/) | Web Security Testing Guide (deep link: latest TOC) |
 | Risk classes | [OWASP Top 10](https://owasp.org/www-project-top-ten/); [CWE](https://cwe.mitre.org/) | Taxonomy for remediation, not attack recipes |
+| API risks | [OWASP API Security Top 10](https://owasp.org/API-Security/) | Object/function authz, exposure, rate limits |
 | Scoring | [CVSS v3.1 SPEC](https://www.first.org/cvss/v3.1/specification-document) | FIRST official metric definitions |
 | Verification | [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) | Expected secure behaviors to check |
 | Card data (overview) | [PCI DSS](https://www.pcisecuritystandards.org/) | High-level assessment/reporting expectations only |

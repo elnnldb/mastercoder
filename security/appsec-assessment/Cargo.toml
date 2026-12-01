@@ -17,6 +17,10 @@ members = [
     "13-report-writing",
     "14-retest-verification",
     "15-program-metrics",
+    "16-vuln-catalog-core",
+    "17-vuln-catalog-auth-session",
+    "18-vuln-catalog-api-cloud",
+    "19-wstg-coverage-map",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 
