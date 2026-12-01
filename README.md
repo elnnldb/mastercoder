@@ -98,6 +98,12 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Docker engine | [`systems/docker/`](./systems/docker/) | Rust | Dockerfile/cache/multi-stage → tag/digest → mounts/ports/Compose → non-root gates |
 | RPC systems | [`networks/rpc/`](./networks/rpc/) | Rust | JSON-RPC/gRPC frame → correlation/deadlines → retry/shed → auth/window/breaker |
 | Enterprise wire (P0–P2) | [`networks/enterprise-wire/`](./networks/enterprise-wire/) | Rust | RADIUS/Diameter → SOCKS5/RESP → VXLAN/Geneve → DoH/DoT/Syslog/ACME → LDAP/SMB2/NETCONF/Postgres |
+| P2P systems | [`networks/p2p/`](./networks/p2p/) | Rust | Peer ID/handshake → gossip/DHT → discovery/NAT → bitfield/rarest-first → reputation/eclipse |
+| BDD | [`engineering/bdd/`](./engineering/bdd/) | Rust | Gherkin parse → steps/hooks → examples → tags → living docs → delivery gate |
+| Extreme programming | [`engineering/extreme-programming/`](./engineering/extreme-programming/) | Rust | TDD red/green → YAGNI/simple design → CI feedback → pairing/collective → spike/delivery |
+| Memory management | [`systems/memory-management/`](./systems/memory-management/) | Rust | Arena/slab → bump/free-list → UAF tags → OOM/leak gates → ownership sketches |
+| Thread safety | [`systems/thread-safety/`](./systems/thread-safety/) | Rust | Mutex/ordering → deadlock → atomics/MPMC → cancel/barrier → ABA/Treiber → gate |
+| Async & parallel | [`engineering/async-parallel/`](./engineering/async-parallel/) | Rust | Futures/poll → cancel/timeout → work-steal → pipeline/backpressure → delivery |
 
 ## Quick start
 
