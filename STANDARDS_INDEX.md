@@ -67,5 +67,6 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | FFmpeg / media | **ISO/IEC 14496-12** (ISO BMFF); ITU-T H.264/H.265 NAL high-level; ISO/IEC 13818-1; ISO/IEC 14496-15; FFmpeg docs | [`media/ffmpeg/REFERENCES.md`](./media/ffmpeg/REFERENCES.md) |
 | Malware analysis (defensive) | NIST SP 800-61; PE/COFF; ELF; FIPS 180-4; ISO 32000 / MS-CFB triage; MITRE ATT&CK / Sigma (mapping) | [`security/malware-analysis/REFERENCES.md`](./security/malware-analysis/REFERENCES.md) |
 | Purple team (authorized) | MITRE ATT&CK; NIST SP 800-61; Cyber Kill Chain; PTES; NIST CSF | [`security/purple-team/REFERENCES.md`](./security/purple-team/REFERENCES.md) |
+| Game development (engine core) | **Glenn Fiedler Fix Your Timestep!**; **IEEE 754**; **glTF 2.0** (Khronos) asset IR; ECS/DOD (Mike Acton / Unity DOTS concepts); Valve Source snapshot interp (industry); RFC 3550 timing analogy | [`games/game-dev/REFERENCES.md`](./games/game-dev/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

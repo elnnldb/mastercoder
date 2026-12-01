@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-gamedev-mindset",
+    "01-game-loop-fixed-timestep",
+    "02-math-vectors-matrices",
+    "03-transforms-hierarchy",
+    "04-ecs-archetype-sketch",
+    "05-components-systems-queries",
+    "06-input-actions-mapping",
+    "07-collision-aabb-sat-sketch",
+    "08-physics-integration-verlet",
+    "09-animation-state-machines",
+    "10-audio-bus-sketch",
+    "11-asset-pipeline-ir",
+    "12-scene-prefab-spawn",
+    "13-netcode-snapshot-interp",
+    "14-ai-behavior-tree-sketch",
+    "15-perf-budgets-profiling-hooks",
+    "16-production-save-load-versioned",
+    "17-delivery-build-configs"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.gamedev]
+description = "Hardcore game development engine-core track (Rust) — host-testable without GPU/window"

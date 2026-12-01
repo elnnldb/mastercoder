@@ -1,0 +1,9 @@
+[package]
+name = "m01_game_loop_fixed_timestep"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

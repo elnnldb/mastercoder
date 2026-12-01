@@ -1,4 +1,4 @@
-# MasterCoder — track audit (38 tracks)
+# MasterCoder — track audit (39 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 
@@ -55,11 +55,12 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `media/ffmpeg/` | **NEW** FFmpeg / media pipeline (17 modules, C11): mindset → FourCC → NAL framing → MPEG-TS → ISO BMFF → AVCC/HVCC → ADTS → PTS/DTS → BSF → transcode → libav map → filters → hwaccel → goldens → partial → parser DoS caps → CLI/probe parity. Host `make test` **without** ffmpeg binary. Capstones BRIEF-only. |
 | `security/malware-analysis/` | **NEW** Defensive malware analysis / IR (16 modules, Rust): ethics → ext vs content → magic → polyglot → PE/ELF triage → PDF/OLE heuristics → entropy/strings → YARA-like → hashes → telemetry → findings → detection map → IR handoff. **No malware / exploits / samples.** Capstones BRIEF-only. |
 | `security/purple-team/` | **NEW** Authorized purple-team / adversarial simulation for defense (16 modules, Rust): RoE → kill-chain → ATT&CK catalog → red phases (no exploits) → blue detection → scenario packs → attack-path → purple loop → containment → tabletop → MTTD/MTTC → AAR. **No exploits / malware / phishing kits.** Capstones BRIEF-only. |
+| `games/game-dev/` | **NEW** Game development engine core (18 modules, Rust): mindset/frame budget → fixed timestep → Vec/Mat → transforms → ECS → systems → input → AABB/SAT → Verlet → anim FSM → audio bus → asset IR (glTF) → prefabs → snapshot interp → behavior trees → perf budgets → versioned save → build configs. Host-testable **without** GPU/window. Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **39/39** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `systems/assembly/` + `data/compression/` + `media/ffmpeg/` + `security/malware-analysis/` + `security/purple-team/`).
+- **40/40** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `systems/assembly/` + `data/compression/` + `media/ffmpeg/` + `security/malware-analysis/` + `security/purple-team/` + `games/game-dev/`).
 
 ## Remaining next-wave gaps
 
@@ -81,6 +82,7 @@ cd mastercoder/data/compression && cargo test --workspace --lib
 cd mastercoder/media/ffmpeg && make test
 cd mastercoder/security/malware-analysis && cargo test --workspace --lib
 cd mastercoder/security/purple-team && cargo test --workspace --lib
+cd mastercoder/games/game-dev && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

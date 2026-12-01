@@ -130,6 +130,27 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 
 ---
 
+## `games/`
+
+### Already covered
+
+| Concern | Examples |
+|---------|----------|
+| Fixed timestep / spiral-of-death | [`games/game-dev/01-game-loop-fixed-timestep`](./games/game-dev/01-game-loop-fixed-timestep/) |
+| Frame budgets / profiling hooks | [`games/game-dev/00-gamedev-mindset`](./games/game-dev/00-gamedev-mindset/), [`games/game-dev/15-perf-budgets-profiling-hooks`](./games/game-dev/15-perf-budgets-profiling-hooks/) |
+| Snapshot interpolation | [`games/game-dev/13-netcode-snapshot-interp`](./games/game-dev/13-netcode-snapshot-interp/) |
+| Versioned save migrate | [`games/game-dev/16-production-save-load-versioned`](./games/game-dev/16-production-save-load-versioned/) |
+| Build profile feature flags | [`games/game-dev/17-delivery-build-configs`](./games/game-dev/17-delivery-build-configs/) |
+
+### Critical remaining gaps (ranked)
+
+1. **GPU/device-lost / resize recovery** — intentional: labs are host-core only; wgpu/Vulkan/Metal delivery remains future work.
+2. **Rollback netcode / interest management** — snapshot lerp sketch present; full prediction-rollback and relevancy not drilled.
+3. **Asset cook pipeline CI** — magic→handle IR exists; no cook-graph / content-hash cache invalidation lab.
+4. **Audio thread realtime guarantees** — bus ducking is data-only; no lock-free ring / xrun budget harness.
+
+---
+
 ## `security/`
 
 **Note:** the old flat `security/` track is now [`security/controls/`](./security/controls/).
