@@ -1,0 +1,10 @@
+[package]
+name = "alert-router"
+version = "0.1.0"
+edition = "2021"
+description = "Alert expr/for fire → severity → pager/ticket route"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

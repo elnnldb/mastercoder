@@ -65,6 +65,8 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | IP protection (AI age) | SPDX; copyright/Berne (high-level); EU AI Act transparency; NIST AI RMF; OWASP LLM; model cards | [`security/ip-ai-protection/REFERENCES.md`](./security/ip-ai-protection/REFERENCES.md) |
 | Fast query parsers | RFC 4180 CSV; RFC 8259 JSON; SQL/JQL industry; Unicode TR#31 (light) | [`data/fast-query-parsers/REFERENCES.md`](./data/fast-query-parsers/REFERENCES.md) |
 | DPI pipeline (authorized) | RFC 791/8200/793; RFC 9110; RFC 8446; NIST SP 800-94; AEAD; PCAP | [`networks/dpi-pipeline/REFERENCES.md`](./networks/dpi-pipeline/REFERENCES.md) |
+| Unified logging | OpenTelemetry Logs; ECS concepts; RFC 5424; W3C Trace Context; RFC 8259; OWASP logging | [`engineering/unified-logging/REFERENCES.md`](./engineering/unified-logging/REFERENCES.md) |
+| Health & monitoring | K8s probes; Prometheus/OpenMetrics; Google SRE SLI/SLO; OpenTelemetry metrics | [`engineering/health-monitoring/REFERENCES.md`](./engineering/health-monitoring/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |

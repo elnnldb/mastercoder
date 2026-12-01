@@ -202,6 +202,8 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Incidents / postmortems | [`engineering/se-arch/13-production-incidents-postmortem`](./engineering/se-arch/13-production-incidents-postmortem/) |
 | SDK supply chain / publish | [`engineering/sdk-libraries/15-security-supply-chain`](./engineering/sdk-libraries/15-security-supply-chain/), [`engineering/sdk-libraries/16-delivery-publish`](./engineering/sdk-libraries/16-delivery-publish/) |
 | LLM / AI engineering | [`engineering/llm-ai/`](./engineering/llm-ai/) prompts → tools/RAG → eval → safety → cost → prompt versioning |
+| Unified logging | [`engineering/unified-logging/`](./engineering/unified-logging/) JSON/ECS/OTel → correlate → redact → route |
+| Health & monitoring | [`engineering/health-monitoring/`](./engineering/health-monitoring/) probes → Prom IR → SLI/SLO/burn → alerts |
 
 ### Critical remaining gaps (ranked)
 

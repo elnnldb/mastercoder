@@ -1,0 +1,9 @@
+[package]
+name = "m14_audit_vs_app_log_split"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-logging-mindset",
+    "01-log-record-core-fields",
+    "02-severity-levels-normalize",
+    "03-json-line-encode-lossless",
+    "04-ecs-like-field-set",
+    "05-otel-log-attributes",
+    "06-correlation-trace-span-ids",
+    "07-context-propagation-baggage",
+    "08-pii-redact-before-emit",
+    "09-sampling-and-rate-limit",
+    "10-multi-sink-routing",
+    "11-batch-flush-backpressure",
+    "12-clock-skew-ts-normalize",
+    "13-schema-version-compat",
+    "14-audit-vs-app-log-split",
+    "15-query-filter-field-index",
+    "16-delivery-log-conformance-gate",
+]
+# Capstones under projects/ are standalone — see projects/README.md.
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.unified_logging]
+description = "Hardcore unified format logging track (Rust) — structured/ECS-like/OTel log schemas, correlation, redaction, sampling, routing; host-testable; no SIEM vendor lock-in"

@@ -1,0 +1,10 @@
+[package]
+name = "probe-orchestrator"
+version = "0.1.0"
+edition = "2021"
+description = "Orchestrate startup → readiness → liveness probe policies"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

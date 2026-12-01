@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-health-monitoring-mindset",
+    "01-liveness-probe-contract",
+    "02-readiness-probe-contract",
+    "03-startup-probe-window",
+    "04-dependency-check-graph",
+    "05-health-json-payload",
+    "06-metrics-counter-gauge-histogram",
+    "07-prometheus-text-exposition-sketch",
+    "08-sli-definition",
+    "09-slo-objective-window",
+    "10-error-budget-burn",
+    "11-alert-rule-threshold",
+    "12-alert-routing-severity",
+    "13-heartbeat-watchdog",
+    "14-cardinality-label-cap",
+    "15-scrape-interval-staleness",
+    "16-delivery-monitoring-conformance",
+]
+# Capstones under projects/ are standalone (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.health_monitoring]
+description = "Hardcore standard health check & monitoring (Rust) — probes, dependency checks, Prometheus-style metrics IR, SLI/SLO/error budget, alert routing; host-testable sketches"

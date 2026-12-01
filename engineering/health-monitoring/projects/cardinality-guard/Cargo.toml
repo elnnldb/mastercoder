@@ -1,0 +1,10 @@
+[package]
+name = "cardinality-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Reject high-cardinality label/series explosion"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

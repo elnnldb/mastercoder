@@ -1,0 +1,10 @@
+[package]
+name = "prom-text-encoder"
+version = "0.1.0"
+edition = "2021"
+description = "Encode metric IR to Prometheus text exposition"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

@@ -1,0 +1,10 @@
+[package]
+name = "health-json-api"
+version = "0.1.0"
+edition = "2021"
+description = "Aggregate dependency checks into health JSON (no silent omit)"
+license = "MIT"
+
+[workspace]
+
+[dependencies]

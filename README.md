@@ -18,7 +18,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
 | [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
-| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
 ### Track focus (at a glance)
@@ -83,6 +83,8 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | IP protection (Age of AI) | [`security/ip-ai-protection/`](./security/ip-ai-protection/) | Rust | Provenance → SPDX → origin/output gates → RAG ACL → release |
 | Fast lossless query parsers | [`data/fast-query-parsers/`](./data/fast-query-parsers/) | Rust | Spans → CSV/SQL/JQL → streaming → bomb caps → bench gate |
 | DPI pipeline (authorized) | [`networks/dpi-pipeline/`](./networks/dpi-pipeline/) | Rust | Lossless parse → classify/rewrite → TLS/AEAD policy |
+| Unified format logging | [`engineering/unified-logging/`](./engineering/unified-logging/) | Rust | JSON/ECS/OTel logs → correlate → redact → route → gates |
+| Health & monitoring | [`engineering/health-monitoring/`](./engineering/health-monitoring/) | Rust | Probes → deps → Prom IR → SLI/SLO/burn → alerts |
 
 ## Quick start
 
@@ -150,6 +152,8 @@ cd networks/webrtc && cargo test --workspace --lib
 cd security/ip-ai-protection && cargo test --workspace --lib
 cd data/fast-query-parsers && cargo test --workspace --lib
 cd networks/dpi-pipeline && cargo test --workspace --lib
+cd engineering/unified-logging && cargo test --workspace --lib
+cd engineering/health-monitoring && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

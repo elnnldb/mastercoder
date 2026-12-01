@@ -1,0 +1,10 @@
+[package]
+name = "slo-budget-calc"
+version = "0.1.0"
+edition = "2021"
+description = "SLI → SLO compliance → error budget burn → severity"
+license = "MIT"
+
+[workspace]
+
+[dependencies]
