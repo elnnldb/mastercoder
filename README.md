@@ -40,6 +40,10 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Compute (mem/IO/CPU/GPU) | [`compute/`](./compute/) | C | Latency → caches → SIMD → GPU host sims |
 | Protocols (app-layer) | [`protocols/`](./protocols/) | C | HTTP/WS/MQTT/SIP/SSH → golden frames |
 | SDK / Libraries | [`sdk-libraries/`](./sdk-libraries/) | Rust | API surface → SemVer → HTTP SDK → FFI → publish |
+| Assembly (AArch64) | [`assembly/`](./assembly/) | C + `.S` | Registers → AAPCS64 → NEON → ABI delivery (darwin arm64) |
+| Compression | [`compression/`](./compression/) | Rust | RLE → Huffman → LZ → DEFLATE/zlib/gzip (RFC 1950–1952) |
+| FFmpeg / media pipeline | [`ffmpeg/`](./ffmpeg/) | C | Containers → NAL/BMFF → PTS/DTS → filters → parser caps (no ffmpeg binary required) |
+| Malware analysis (defensive) | [`malware-analysis/`](./malware-analysis/) | Rust | Safe handling → magic/PE/ELF triage → YARA-like → IR handoff (no malware) |
 
 ## Quick start
 
@@ -81,6 +85,10 @@ cd appsec-assessment && cargo test --workspace --lib
 cd data-formats && cargo test --workspace --lib
 cd schema-codegen && cargo test --workspace --lib
 cd sdk-libraries && cargo test --workspace --lib
+cd assembly && make test                 # darwin arm64; C harness + .S
+cd compression && cargo test --workspace --lib
+cd ffmpeg && make test
+cd malware-analysis && cargo test --workspace --lib
 ```
 
 Each folder is self-contained — see its `START_HERE.md`.

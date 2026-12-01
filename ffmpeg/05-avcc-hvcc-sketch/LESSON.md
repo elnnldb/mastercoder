@@ -1,0 +1,22 @@
+# 05 — AVCC / HVCC sketch
+
+Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
+
+## Labs
+
+- `05-01` — AVCC extradata sketch
+- `05-02` — HVCC NAL unit array
+
+```bash
+make lab ID=05-01
+```
+
+## Checkpoint
+
+1. Can you explain the lab without scrolling?
+2. What fails if length fields lie?
+
+## Standards
+
+- **PRIMARY:** ISO/IEC 14496-15 (AVC/HEVC in ISO BMFF) — AVCC/HVCC
+- See also track [REFERENCES.md](../REFERENCES.md)

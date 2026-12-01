@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-compression-mindset",
+    "01-rle",
+    "02-huffman-tree",
+    "03-canonical-huffman",
+    "04-lz77-window",
+    "05-lzss-sketch",
+    "06-deflate-blocks-mental",
+    "07-zlib-wrapper",
+    "08-gzip-members",
+    "09-dictionary-preset",
+    "10-integrity-crc",
+    "11-streaming-inflate-sketch",
+    "12-format-sniff",
+    "13-xp-golden-vectors",
+    "14-security-zip-bomb-awareness",
+    "15-delivery-codec-api",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.compressionmaster]
+description = "Hardcore data compression track (Rust, educational codecs + RFC framing)"

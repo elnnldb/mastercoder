@@ -1,0 +1,22 @@
+# 01 — FourCC & codec IDs
+
+Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
+
+## Labs
+
+- `01-01` — pack/unpack FourCC
+- `01-02` — codec id table lookup
+
+```bash
+make lab ID=01-01
+```
+
+## Checkpoint
+
+1. Can you explain the lab without scrolling?
+2. What fails if length fields lie?
+
+## Standards
+
+- **PRIMARY:** ISO BMFF FourCC practice; ITU-T H.264/H.265 codec naming
+- See also track [REFERENCES.md](../REFERENCES.md)

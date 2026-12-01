@@ -1,0 +1,6 @@
+[package]
+name = "m00_compression_mindset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

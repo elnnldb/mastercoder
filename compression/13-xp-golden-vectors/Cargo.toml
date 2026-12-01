@@ -1,0 +1,6 @@
+[package]
+name = "m13_xp_golden_vectors"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

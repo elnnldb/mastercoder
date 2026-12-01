@@ -1,0 +1,6 @@
+[package]
+name = "m14_security_zip_bomb_awareness"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

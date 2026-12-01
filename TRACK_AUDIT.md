@@ -1,4 +1,4 @@
-# MasterCoder — track audit (34 tracks)
+# MasterCoder — track audit (38 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 
@@ -48,13 +48,17 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 | `compute/` | Mem/IO/CPU/GPU sims (16). Some sketches. Capstones BRIEF-only. |
 | `protocols/` | App-layer frames (16). Short LESSONs; sketch modules. Capstones BRIEF-only. |
 | `sdk-libraries/` | **NEW** SDK & library engineering (17 modules, Rust): library mindset → API surface → SemVer detector → errors/builders → HTTP SDK → OpenAPI IR → FFI/wrappers → docs/features → contracts → SBOM/publish. Capstones BRIEF-only. Companion to `schema-codegen/` + `se-arch/`. |
+| `assembly/` | **NEW** AArch64 assembly (16 modules, C + `.S`): mindset → mov/add/cmp → AAPCS64 → frames → ldr/str → loops → bits → leaf/nonleaf → x86 mental decode → inline asm → NEON → nm → otool parse → canary awareness → ABI → lib delivery. `make test` on darwin arm64. Capstones BRIEF-only. |
+| `compression/` | **NEW** Data compression (16 modules, Rust): mindset → RLE → Huffman → canonical → LZ77/LZSS → DEFLATE blocks (RFC 1951) → zlib (RFC 1950) → gzip (RFC 1952) → dict → CRC → streaming → sniff → goldens → bomb caps → codec API. Capstones BRIEF-only. |
+| `ffmpeg/` | **NEW** FFmpeg / media pipeline (17 modules, C11): mindset → FourCC → NAL framing → MPEG-TS → ISO BMFF → AVCC/HVCC → ADTS → PTS/DTS → BSF → transcode → libav map → filters → hwaccel → goldens → partial → parser DoS caps → CLI/probe parity. Host `make test` **without** ffmpeg binary. Capstones BRIEF-only. |
+| `malware-analysis/` | **NEW** Defensive malware analysis / IR (16 modules, Rust): ethics → ext vs content → magic → polyglot → PE/ELF triage → PDF/OLE heuristics → entropy/strings → YARA-like → hashes → telemetry → findings → detection map → IR handoff. **No malware / exploits / samples.** Capstones BRIEF-only. |
 | `ios/` | Native iOS platform (16). SPM host tests; no device. Capstones BRIEF-only. |
 | `android/` | Native Android platform (16). kotlinc host tests; no SDK/emulator. Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **34/34** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `sdk-libraries/` 17).
+- **38/38** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `assembly/` + `compression/` + `ffmpeg/` + `malware-analysis/`).
 
 ## Remaining next-wave gaps
 
@@ -71,6 +75,10 @@ cd mastercoder/secure-sdlc && cargo test --workspace --lib
 cd mastercoder/appsec-assessment && cargo test --workspace --lib
 cd mastercoder/schema-codegen && cargo test --workspace --lib
 cd mastercoder/sdk-libraries && cargo test --workspace --lib
+cd mastercoder/assembly && make test
+cd mastercoder/compression && cargo test --workspace --lib
+cd mastercoder/ffmpeg && make test
+cd mastercoder/malware-analysis && cargo test --workspace --lib
 cd mastercoder/ios && make test
 cd mastercoder/android && make test
 ```

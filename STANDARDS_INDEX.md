@@ -34,6 +34,7 @@ Every module `LESSON.md` in these tracks ends with a **Standards** section: a **
 | OAuth 2.0 for native apps | [RFC 8252](https://www.rfc-editor.org/rfc/rfc8252) |
 | Floating-point | [IEEE Std 754](https://standards.ieee.org/ieee/754/6210/) |
 | Accessibility (web / multiplatform) | [WCAG 2.2](https://www.w3.org/TR/WCAG22/) |
+| zlib / DEFLATE / gzip | [RFC 1950](https://datatracker.ietf.org/doc/html/rfc1950), [RFC 1951](https://datatracker.ietf.org/doc/html/rfc1951), [RFC 1952](https://datatracker.ietf.org/doc/html/rfc1952) |
 
 ## Domain / systems tracks
 
@@ -59,5 +60,9 @@ Every domain track also has [`REFERENCES.md`](./networking/REFERENCES.md) at its
 | SE / Architecture | ISO/IEC/IEEE 42010; ISO 12207 | [`se-arch/REFERENCES.md`](./se-arch/REFERENCES.md) |
 | Data systems | RESP; Kafka protocol; OpenTelemetry; RFC 9111 | [`data-systems/REFERENCES.md`](./data-systems/REFERENCES.md) |
 | SDK / Libraries | SemVer 2.0; Cargo Book; OpenAPI; SPDX/REUSE; Keep a Changelog; RFC 9110/6750; JPMS/javadoc (light) | [`sdk-libraries/REFERENCES.md`](./sdk-libraries/REFERENCES.md) |
+| Assembly | AAPCS64; Apple ARM64 ABI; Arm ARM (A64/NEON); System V AMD64 ABI (mental); GCC/Clang extended asm | [`assembly/REFERENCES.md`](./assembly/REFERENCES.md) |
+| Compression | **RFC 1950** (zlib), **RFC 1951** (DEFLATE), **RFC 1952** (gzip); ISO 3309 CRC-32 | [`compression/REFERENCES.md`](./compression/REFERENCES.md) |
+| FFmpeg / media | **ISO/IEC 14496-12** (ISO BMFF); ITU-T H.264/H.265 NAL high-level; ISO/IEC 13818-1; ISO/IEC 14496-15; FFmpeg docs | [`ffmpeg/REFERENCES.md`](./ffmpeg/REFERENCES.md) |
+| Malware analysis (defensive) | NIST SP 800-61; PE/COFF; ELF; FIPS 180-4; ISO 32000 / MS-CFB triage; MITRE ATT&CK / Sigma (mapping) | [`malware-analysis/REFERENCES.md`](./malware-analysis/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

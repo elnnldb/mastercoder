@@ -1,0 +1,22 @@
+# 15 — Security: parser DoS caps
+
+Host-testable media/bitstream sketches in C11 — no ffmpeg binary required for the core suite.
+
+## Labs
+
+- `15-01` — box size DoS cap
+- `15-02` — NAL count cap
+
+```bash
+make lab ID=15-01
+```
+
+## Checkpoint
+
+1. Can you explain the lab without scrolling?
+2. What fails if length fields lie?
+
+## Standards
+
+- **PRIMARY:** Defensive parser caps (DoS awareness)
+- See also track [REFERENCES.md](../REFERENCES.md)

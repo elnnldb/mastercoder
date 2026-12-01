@@ -1,0 +1,6 @@
+[package]
+name = "m06_deflate_blocks_mental"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
