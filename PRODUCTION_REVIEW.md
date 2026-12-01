@@ -82,6 +82,8 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Golden frames / defensive parsing | protocols + networking packet labs |
 | Firewall / proxy control plane | [`networks/firewall-proxy/`](./networks/firewall-proxy/) ACL → stateful/NAT/zones → L7/WAF → proxy → change control |
 | API gateway edge | [`networks/api-gateway/`](./networks/api-gateway/) route → auth → rate limit → breaker → canary |
+| IP services protocols | [`networks/ip-services/`](./networks/ip-services/) DNS/DHCP/NTP/BGP/SNMP goldens |
+| Messaging / SMSC | [`networks/messaging/`](./networks/messaging/) SMPP → SMSC → TPDU → bus/webhooks |
 
 ### Critical remaining gaps (ranked)
 
@@ -168,13 +170,16 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Incident / vuln SLA | [`security/controls/15-incident-response-sketch`](./security/controls/15-incident-response-sketch/), [`security/secure-sdlc/15-incident-vuln-mgmt`](./security/secure-sdlc/15-incident-vuln-mgmt/) |
 | Crypto production misuse | [`security/crypto/13-production-issues`](./security/crypto/13-production-issues/) (+ ECC `16`–`19`) |
 | Rate-limit / DDoS defense | [`security/controls/09-ddos-rate-limit-defense`](./security/controls/09-ddos-rate-limit-defense/) |
+| Vault / HSM / SE | [`security/secrets-hsm/`](./security/secrets-hsm/) KV/lease → PKCS#11 → SE → rotation/zeroize |
+| Authorized VA (scanner workflow) | [`security/va-assessment/`](./security/va-assessment/) assets → scan IR → CVSS/SLA → FP → continuous VA |
 
 ### Critical remaining gaps (ranked)
 
 1. **Attestation consumers** — release attestation modules emit/check façades; missing verifier-in-deploy (admission) failure drills.
-2. **Secret-manager rotation under dual readers** — secrets scanning/path-jail exist; live rotate + stale-reader brownout is thin.
+2. **Secret-manager rotation under dual readers** — secrets-hsm covers dual-write windows; live rotate + stale-reader brownout vs real Vault/HSM still thin.
 3. **RoE scope creep / evidence chain** — ethics modules exist; chain-of-custody and out-of-scope handling under time pressure need more practice reps.
 4. **Malware analysis → detection deploy** — IR handoff maps exist; no Sigma/YARA promote-to-prod false-positive loop.
+5. **Live scanner integration** — va-assessment is fixture/IR; no Tenable/Nessus connector harness.
 
 ---
 

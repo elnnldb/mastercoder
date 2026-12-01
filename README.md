@@ -13,11 +13,11 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
 | [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`crypto`](./security/crypto/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
 | [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
@@ -67,6 +67,10 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Game development (engine core) | [`games/game-dev/`](./games/game-dev/) | Rust | Loop → ECS → math/physics → netcode → AI → save/delivery |
 | Firewall + proxy (defensive) | [`networks/firewall-proxy/`](./networks/firewall-proxy/) | Rust | ACL → stateful/NAT/zones → L7/WAF → proxy → appliance → change control |
 | API gateway (edge core) | [`networks/api-gateway/`](./networks/api-gateway/) | Rust | Route → LB → JWT/RBAC → rate limit → breaker → canary |
+| IP services protocols | [`networks/ip-services/`](./networks/ip-services/) | Rust | ICMP/DNS/DHCP/NTP/BGP/SNMP goldens (+ DNSSEC/LLDP/OSPF sketches) |
+| Messaging / SMSC | [`networks/messaging/`](./networks/messaging/) | Rust | SMPP → SMSC route → GSM TPDU → AMQP/MQTT/XMPP → webhooks |
+| Secrets / HSM / SE | [`security/secrets-hsm/`](./security/secrets-hsm/) | Rust | KV/lease → transit → PKCS#11 → SE APDU → rotation/zeroize |
+| VA assessment (authorized) | [`security/va-assessment/`](./security/va-assessment/) | Rust | RoE → assets → scan IR → CVSS/SLA → FP → continuous VA |
 
 ## Quick start
 
@@ -118,6 +122,10 @@ cd security/purple-team && cargo test --workspace --lib
 cd games/game-dev && cargo test --workspace --lib
 cd networks/firewall-proxy && cargo test --workspace --lib
 cd networks/api-gateway && cargo test --workspace --lib
+cd networks/ip-services && cargo test --workspace --lib
+cd networks/messaging && cargo test --workspace --lib
+cd security/secrets-hsm && cargo test --workspace --lib
+cd security/va-assessment && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

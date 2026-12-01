@@ -49,6 +49,10 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Wireless | ISO/IEC 14443, Bluetooth Core Spec, IEEE 802.11 | [`networks/wireless/REFERENCES.md`](./networks/wireless/REFERENCES.md) |
 | Firewall + proxy | NIST SP 800-41; RFC 791/8200/793/1918; RFC 7230/9110; PCI DSS segmentation (high-level) | [`networks/firewall-proxy/REFERENCES.md`](./networks/firewall-proxy/REFERENCES.md) |
 | API gateway | RFC 9110; RFC 7519 JWT; OpenAPI 3.x; OWASP API Security Top 10; Envoy/Kong concepts (industry) | [`networks/api-gateway/REFERENCES.md`](./networks/api-gateway/REFERENCES.md) |
+| IP services | RFC 792 ICMP; 1035 DNS; 4034 DNSSEC; 2131 DHCP; 8415 DHCPv6; 5905 NTP; 4271 BGP; 3416 SNMP | [`networks/ip-services/REFERENCES.md`](./networks/ip-services/REFERENCES.md) |
+| Messaging / SMSC | SMPP 3.4/5.0; 3GPP TS 23.040 / GSM 03.40; OASIS AMQP/MQTT; RFC 6120/6121 XMPP; RFC 2104 HMAC | [`networks/messaging/REFERENCES.md`](./networks/messaging/REFERENCES.md) |
+| Secrets / HSM / SE | NIST SP 800-57; PKCS#11; GlobalPlatform SE; FIPS 140-3 (high-level); Vault concepts (industry); RFC 7516 JWE | [`security/secrets-hsm/REFERENCES.md`](./security/secrets-hsm/REFERENCES.md) |
+| VA assessment | CVSS v3.1; NIST SP 800-115; CVE/NVD; CIS (high-level); Tenable.sc/VM workflow vocabulary (industry) | [`security/va-assessment/REFERENCES.md`](./security/va-assessment/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |

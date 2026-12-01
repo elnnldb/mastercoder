@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-secrets-mindset",
+    "01-secret-store-kv",
+    "02-lease-ttl-renew",
+    "03-dynamic-credentials-sketch",
+    "04-access-policy-acl",
+    "05-transit-encrypt-envelope",
+    "06-transit-sign-verify-sketch",
+    "07-hsm-pkcs11-session",
+    "08-hsm-key-attributes",
+    "09-hsm-wrap-unwrap",
+    "10-secure-element-apdu-sketch",
+    "11-se-key-slots-lifecycle",
+    "12-attestation-evidence-sketch",
+    "13-rotation-dual-write",
+    "14-break-glass-audit",
+    "15-delivery-secret-zeroize"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.secretshsm]
+description = "Hardcore Vault / secret store / HSM / Secure Element sketches (Rust) — defensive/correct-use only; no key extraction or bypass"

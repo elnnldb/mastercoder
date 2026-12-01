@@ -1,0 +1,6 @@
+[package]
+name = "m09_scan_job_lifecycle"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

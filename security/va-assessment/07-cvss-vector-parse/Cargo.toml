@@ -1,0 +1,6 @@
+[package]
+name = "m07_cvss_vector_parse"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

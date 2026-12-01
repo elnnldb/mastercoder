@@ -10,5 +10,7 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`crypto/`](./crypto/) | Correct-use crypto: KDF → AEAD → ECC → KMS | [START_HERE](./crypto/START_HERE.md) |
 | [`malware-analysis/`](./malware-analysis/) | Safe triage → magic/PE/ELF → YARA-like → IR handoff | [START_HERE](./malware-analysis/START_HERE.md) |
 | [`purple-team/`](./purple-team/) | Authorized purple: RoE → ATT&CK → scenarios → inject→detect → AAR | [START_HERE](./purple-team/START_HERE.md) |
+| [`secrets-hsm/`](./secrets-hsm/) | Vault/KV/lease → transit → PKCS#11 → SE APDU → rotation/audit/zeroize | [START_HERE](./secrets-hsm/START_HERE.md) |
+| [`va-assessment/`](./va-assessment/) | Authorized VA: RoE → inventory → scan IR → CVSS/SLA → FP → report | [START_HERE](./va-assessment/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

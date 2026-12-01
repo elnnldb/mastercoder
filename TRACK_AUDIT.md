@@ -58,11 +58,15 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `games/game-dev/` | **NEW** Game development engine core (18 modules, Rust): mindset/frame budget → fixed timestep → Vec/Mat → transforms → ECS → systems → input → AABB/SAT → Verlet → anim FSM → audio bus → asset IR (glTF) → prefabs → snapshot interp → behavior trees → perf budgets → versioned save → build configs. Host-testable **without** GPU/window. Capstones BRIEF-only. |
 | `networks/firewall-proxy/` | **NEW** Firewall + proxy defensive (16 modules, Rust): mindset → 5-tuple ACL → ordered rules → stateful → NAT → zones → L7 allowlist → forward/reverse proxy → TLS policy data → WAF eval (no evasion) → appliance caps → HA → flow logs → policy-as-code → change control. Capstones BRIEF-only. |
 | `networks/api-gateway/` | **NEW** API gateway edge core (18 modules, Rust): mindset → route match/priority → LB → health → JWT/RBAC → token bucket → transforms → retries → circuit breaker → CORS → versioning → access log → plugin order → hot-reload → canary. Capstones BRIEF-only. |
+| `networks/ip-services/` | **NEW** Classic IP services protocols (16 modules, Rust): ICMP/DNS/DNSSEC/DHCP/DHCPv6/NTP/BGP/SNMP/LLDP/OSPF sketches + bomb caps + goldens. Capstones BRIEF-only. |
+| `networks/messaging/` | **NEW** Messaging / SMSC (16 modules, Rust): SMPP PDUs → SMSC route → GSM 03.40 TPDU → AMQP/MQTT/XMPP → signed webhooks → dedup/throttle. **No spam/SS7 exploits.** Capstones BRIEF-only. |
+| `security/secrets-hsm/` | **NEW** Vault/secret store/HSM/SE (16 modules, Rust): KV/lease → dynamic creds → policy → transit → PKCS#11 → SE APDU → attestation → rotation → break-glass → zeroize. Capstones BRIEF-only. |
+| `security/va-assessment/` | **NEW** Authorized VA (17 modules, Rust): RoE → asset CMDB → discovery/policy → auth scan gate → plugin/finding/CVSS → Tenable.sc/VM-style repo/export vocabulary → FP → remediation → continuous VA. **No exploits.** Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **42/42** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `systems/assembly/` + `data/compression/` + `media/ffmpeg/` + `security/malware-analysis/` + `security/purple-team/` + `games/game-dev/` + `networks/firewall-proxy/` + `networks/api-gateway/`).
+- **46/46** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes newest: `networks/ip-services/`, `networks/messaging/`, `security/secrets-hsm/`, `security/va-assessment/`).
 
 ## Remaining next-wave gaps
 
@@ -87,6 +91,10 @@ cd mastercoder/security/purple-team && cargo test --workspace --lib
 cd mastercoder/games/game-dev && cargo test --workspace --lib
 cd mastercoder/networks/firewall-proxy && cargo test --workspace --lib
 cd mastercoder/networks/api-gateway && cargo test --workspace --lib
+cd mastercoder/networks/ip-services && cargo test --workspace --lib
+cd mastercoder/networks/messaging && cargo test --workspace --lib
+cd mastercoder/security/secrets-hsm && cargo test --workspace --lib
+cd mastercoder/security/va-assessment && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-va-ethics-authorization",
+    "01-asset-inventory-cmDB",
+    "02-discovery-scan-sketch",
+    "03-scan-policy-profiles",
+    "04-authenticated-scan-gate",
+    "05-plugin-catalog-index",
+    "06-finding-normalize",
+    "07-cvss-vector-parse",
+    "08-severity-sla-map",
+    "09-scan-job-lifecycle",
+    "10-tenable-sc-style-repo",
+    "11-tenable-vm-style-export",
+    "12-false-positive-workflow",
+    "13-remediation-tracking",
+    "14-compliance-audit-map",
+    "15-report-executive-ops",
+    "16-delivery-continuous-va"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.va_assessment]
+description = "Hardcore AUTHORIZED vulnerability assessment (Rust) — enterprise scanner workflow concepts; metadata-only findings; no exploits"

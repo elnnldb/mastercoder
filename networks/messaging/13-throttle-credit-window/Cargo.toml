@@ -1,0 +1,9 @@
+[package]
+name = "m13_throttle_credit_window"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

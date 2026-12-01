@@ -1,0 +1,29 @@
+# 07 — CVSS vector parse
+
+**AUTHORIZED VA ONLY — You only scan systems you own or have written authorization for. Findings are metadata only (plugin/CVE/CVSS/remediation). No exploit PoCs, weaponized plugins, WAF/scanner bypass, or real attack payloads.**
+
+## Mental model
+
+Enterprise vulnerability assessment workflows as **host-testable data and gates** —
+authorization, inventory, discovery, policy, plugins, findings, CVSS, SLA, jobs,
+exports, FP workflow, remediation, compliance map, reports, continuous cadence.
+Vendor vocabulary (e.g. scanner repository / export job) is **industry workflow**,
+not product lock-in. Synthetic fixtures only.
+
+## Labs
+
+- `07-01` — CVSS v3.1 vector → metrics map (`lab_07_01_vector_parse`)
+- `07-02` — Base score sketch from metrics (`lab_07_02_base_score_sketch`)
+
+```bash
+make lab 07-01
+```
+
+## Checkpoint
+
+1. Can you teach the lab without scrolling?
+2. Did you keep the ethics boundary (authorized VA / metadata only)?
+
+## Standards
+
+- See track [REFERENCES.md](../REFERENCES.md)

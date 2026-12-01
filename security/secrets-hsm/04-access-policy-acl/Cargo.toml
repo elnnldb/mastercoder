@@ -1,0 +1,6 @@
+[package]
+name = "m04_access_policy_acl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

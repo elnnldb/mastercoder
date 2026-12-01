@@ -1,0 +1,6 @@
+[package]
+name = "m01_secret_store_kv"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

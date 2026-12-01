@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ip-services-mindset",
+    "01-icmp-echo-parse",
+    "02-dns-message-header",
+    "03-dns-question-answer",
+    "04-dnssec-rrsig-sketch",
+    "05-dhcp-discover-offer",
+    "06-dhcpv6-solicit-advertise-sketch",
+    "07-ntp-packet",
+    "08-bgp-open-keepalive-sketch",
+    "09-bgp-update-nlri-sketch",
+    "10-snmp-ber-get-sketch",
+    "11-lldp-tlv-sketch",
+    "12-ospf-hello-sketch",
+    "13-validation-caps-bombs",
+    "14-goldens-roundtrip",
+    "15-delivery-conformance-matrix"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.ipservices]
+description = "Hardcore classic IP services / control-plane protocols (Rust) — DNS/DHCP/NTP/BGP/SNMP/ICMP depth; host-testable golden bytes; defensive fail-closed parse"

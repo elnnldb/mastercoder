@@ -1,0 +1,6 @@
+[package]
+name = "m10_tenable_sc_style_repo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

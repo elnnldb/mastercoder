@@ -1,0 +1,6 @@
+[package]
+name = "m08_hsm_key_attributes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-messaging-mindset",
+    "01-smpp-pdu-header",
+    "02-smpp-bind-transmit",
+    "03-smpp-submit-sm",
+    "04-smpp-deliver-sm-receipt",
+    "05-smsc-routing-sketch",
+    "06-gsm-03.40-tpdu-sketch",
+    "07-ussd-map-sketch",
+    "08-amqp-basic-publish-consume",
+    "09-mqtt-pub-sub-qos",
+    "10-xmpp-stanza-sketch",
+    "11-webhook-signed-delivery",
+    "12-idempotency-dedup",
+    "13-throttle-credit-window",
+    "14-partial-pdu-reassembly",
+    "15-delivery-conformance-receipts"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.messaging]
+description = "Hardcore messaging protocols / SMSC track (Rust) — SMPP PDUs, SMSC routing, GSM 03.40 TPDU, MAP/USSD sketches, AMQP/MQTT buses, XMPP, webhook delivery; host-testable interop, no spam/SS7 exploit kits"
