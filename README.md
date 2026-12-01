@@ -13,7 +13,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
 | [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`unix-programming`](./systems/unix-programming/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/), [`enterprise-wire`](./networks/enterprise-wire/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
@@ -97,6 +97,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Smart contracts (EVM façades) | [`security/smart-contracts/`](./security/smart-contracts/) | Rust | ABI/storage → CEI/reentrancy → ERC-20 invariants → proxy admin — defensive |
 | Docker engine | [`systems/docker/`](./systems/docker/) | Rust | Dockerfile/cache/multi-stage → tag/digest → mounts/ports/Compose → non-root gates |
 | RPC systems | [`networks/rpc/`](./networks/rpc/) | Rust | JSON-RPC/gRPC frame → correlation/deadlines → retry/shed → auth/window/breaker |
+| Enterprise wire (P0–P2) | [`networks/enterprise-wire/`](./networks/enterprise-wire/) | Rust | RADIUS/Diameter → SOCKS5/RESP → VXLAN/Geneve → DoH/DoT/Syslog/ACME → LDAP/SMB2/NETCONF/Postgres |
 
 ## Quick start
 
@@ -178,6 +179,7 @@ cd security/smart-contracts && cargo test --workspace --lib
 cd systems/docker && cargo test --workspace --lib
 cd systems/unix-programming && make test
 cd networks/rpc && cargo test --workspace --lib
+cd networks/enterprise-wire && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

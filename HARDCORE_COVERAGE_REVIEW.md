@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **72** (Wave I).
+Review date: **2026-12-01**. Tracks audited: **73** (Wave J).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
@@ -8,8 +8,8 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 
 | Metric | Value |
 |--------|------:|
-| Tracks | **72** |
-| Structural **HARDCORE** bar | **72/72** (Wave I: RPC systems @ SOLID depth) |
+| Tracks | **73** |
+| Structural **HARDCORE** bar | **73/73** (Wave J: enterprise-wire P0–P2 @ SOLID depth) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -89,6 +89,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `mobile/ios/` | 17 | 621 | 17/17 | 17/17 | 76 | 0 | 0 | **HARDCORE** |
 | `networks/api-gateway/` | 18 | 36 | 18/18 | 18/18 | 38 | 0 | 1 | **HARDCORE** |
 | `networks/dpi-pipeline/` | 17 | 34 | 17/17 | 17/17 | 37 | 0 | 6 | **HARDCORE** |
+| `networks/enterprise-wire/` | 16 | 33 | 16/16 | 16/16 | 46 | 0 | 1 | **HARDCORE** |
 | `networks/firewall-proxy/` | 16 | 32 | 16/16 | 16/16 | 38 | 1 | 1 | **HARDCORE** |
 | `networks/ip-services/` | 16 | 32 | 16/16 | 16/16 | 40 | 1 | 0 | **HARDCORE** |
 | `networks/messaging/` | 16 | 32 | 16/16 | 16/16 | 39 | 1 | 0 | **HARDCORE** |
@@ -172,6 +173,12 @@ Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 mo
 | Track | Focus |
 |-------|--------|
 | [`networks/rpc/`](./networks/rpc/) | JSON-RPC + gRPC framing, correlation/deadlines, idempotent retry, overload shed, auth/window/breaker, delivery semantics (14 mods, median lab LOC ≈47, adversarial harness). Companion to `protocols/08` sketch. |
+
+## Wave J remediation (enterprise-wire P0–P2)
+
+| Track | Focus |
+|-------|--------|
+| [`networks/enterprise-wire/`](./networks/enterprise-wire/) | RADIUS/Diameter, SOCKS5, Redis RESP, VXLAN/Geneve, DoH/DoT, Syslog 5424, ACME, LDAP, SMB2, NETCONF/RESTCONF, Postgres FE/BE (16 mods, median ≈46, wire-caps harness). |
 
 ## Residual (honest — not curriculum holes)
 

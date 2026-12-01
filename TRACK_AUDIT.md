@@ -84,10 +84,11 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `systems/docker/` | **NEW** Docker engine (14 modules, Rust): Dockerfile IR → layer cache/multi-stage → context/dockerignore → tag/digest → create/mounts/ports → Compose deps → registry scope → non-root delivery. **No live daemon / escape kits.** |
 | `systems/unix-programming/` | **NEW** Unix programming / APUE classic (16 modules, C): FD/open → partial I/O/lseek → stat/dirs/umask/links → dup2/fcntl/locks → env/getopt → rlimit/clocks/wait → delivery. Companion to `sysprog`. |
 | `networks/rpc/` | **NEW** RPC systems (14 modules, Rust, SOLID depth): JSON-RPC envelopes → correlation/deadlines → idempotent retry → overload shed → gRPC length-preface → status/auth/window → route/breaker/semantics → delivery. Companion to `protocols` gRPC sketch. |
+| `networks/enterprise-wire/` | **NEW** Enterprise wire P0–P2 (16 modules, Rust, SOLID): RADIUS/Diameter → SOCKS5/RESP → VXLAN/Geneve → DoH/DoT/Syslog/ACME → LDAP/SMB2/NETCONF/RESTCONF/Postgres FE/BE → delivery. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **72/72** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **73/73** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
 - Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
@@ -95,7 +96,8 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 1. **Capstones mostly BRIEF-only** — runnable harnesses exist on select tracks; most BRIEFs still placeholder.
 2. **Sketches** — **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
 3. **P0 depth debt:** Wave E–G TOY tracks (web2/chain/contracts/docker/…) still need SOLID deepen — see [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
-4. **Wave I (2026-12-01):** RPC systems track at SOLID lab depth — **72** tracks.
+4. **Wave I (2026-12-01):** RPC systems track at SOLID lab depth.
+5. **Wave J (2026-12-01):** Enterprise wire P0–P2 protocols — **73** tracks.
 
 ## Verify
 

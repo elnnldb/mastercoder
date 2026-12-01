@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-enterprise-wire-mindset",
+    "01-radius-access-request",
+    "02-diameter-avp",
+    "03-socks5-handshake",
+    "04-redis-resp",
+    "05-vxlan-header",
+    "06-geneve-header",
+    "07-doh-dns-json",
+    "08-dot-length-prefix",
+    "09-syslog-rfc5424",
+    "10-acme-order-challenge",
+    "11-ldap-bind-search",
+    "12-smb2-header",
+    "13-netconf-restconf",
+    "14-postgres-febe",
+    "15-delivery-enterprise-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

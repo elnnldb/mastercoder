@@ -1,0 +1,5 @@
+[package]
+name = "m00_enterprise_wire_mindset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

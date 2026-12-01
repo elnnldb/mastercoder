@@ -101,5 +101,6 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Docker engine | Dockerfile reference; BuildKit cache; Compose spec; Registry HTTP API V2; OCI Image/Runtime — no live daemon | [`systems/docker/REFERENCES.md`](./systems/docker/REFERENCES.md) |
 | Unix programming (APUE) | POSIX.1-2017 file I/O/stat/dirent/fcntl/wait/rlimit/clocks; Stevens & Rago APUE | [`systems/unix-programming/REFERENCES.md`](./systems/unix-programming/REFERENCES.md) |
 | RPC systems | JSON-RPC 2.0; gRPC over HTTP/2 (RFC 9113); RFC 6750 Bearer; status/retry/deadline practice | [`networks/rpc/REFERENCES.md`](./networks/rpc/REFERENCES.md) |
+| Enterprise wire (P0–P2) | RFC 2865/6733/1928/7348/8926/8484/7858/5424/8555/4511/6241/8040; RESP; MS-SMB2; Postgres FE/BE | [`networks/enterprise-wire/REFERENCES.md`](./networks/enterprise-wire/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

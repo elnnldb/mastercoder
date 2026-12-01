@@ -18,6 +18,7 @@ WebRTC real-time media/data peer engineering, and authorized DPI pipeline
 | [`webrtc/`](./webrtc/) | SDP/ICE → RTP/RTCP → jitter/NACK → SFU → BWE → call QoS | [START_HERE](./webrtc/START_HERE.md) |
 | [`dpi-pipeline/`](./dpi-pipeline/) | Authorized DPI: lossless parse → inspect/rewrite → TLS/AEAD policy | [START_HERE](./dpi-pipeline/START_HERE.md) |
 | [`rpc/`](./rpc/) | JSON-RPC/gRPC: correlation, deadlines, retry/shed, breaker (SOLID) | [START_HERE](./rpc/START_HERE.md) |
+| [`enterprise-wire/`](./enterprise-wire/) | P0–P2: RADIUS/SOCKS5/RESP/VXLAN/DoH/Syslog/ACME/LDAP/SMB2/NETCONF/Postgres | [START_HERE](./enterprise-wire/START_HERE.md) |
 | [`socket-programming/`](./socket-programming/) | Berkeley/POSIX sockets spine | [START_HERE](./socket-programming/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

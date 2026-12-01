@@ -1,0 +1,5 @@
+[package]
+name = "m02_diameter_avp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
