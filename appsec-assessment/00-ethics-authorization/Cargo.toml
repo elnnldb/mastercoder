@@ -1,0 +1,8 @@
+[package]
+name = "m00_ethics_authorization"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

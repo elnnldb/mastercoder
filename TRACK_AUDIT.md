@@ -1,4 +1,4 @@
-# MasterCoder — track audit (30 tracks)
+# MasterCoder — track audit (32 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 
@@ -37,7 +37,9 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 | `crypto/` | **00–19 complete** (ECC CRITICAL filled). Rust/`ring`. Capstones BRIEF-only. |
 | `data-systems/` | Messaging → HA (18). Sketch modules present. Capstones BRIEF-only. |
 | `iot-ot/` | Edge/OT (18). Several sketches. Capstones BRIEF-only. |
-| `security/` | Defensive SDL (18). Some sketches. Capstones BRIEF-only. |
+| `security/` | Defensive controls (18). Some sketches. Capstones BRIEF-only. |
+| `secure-sdlc/` | **NEW** AppSec Secure SDLC lifecycle/gates (17 modules, Rust). Capstones BRIEF-only. Overlaps `security/` as process vs controls. |
+| `appsec-assessment/` | **NEW** Authorized assessment methodology (16 modules, Rust): RoE gate → PTES-like phases → fixture recon → OWASP/findings → CVSS/report/retest/metrics. Capstones BRIEF-only. Companion to `secure-sdlc/` + `security/`. |
 | `data-formats/` | Streams → ASN.1 (17). Sketch modules. Capstones BRIEF-only. |
 | `networking/` | Packets → PCAP (17). Short LESSONs; sketches. Capstones BRIEF-only. |
 | `re-debug/` | Debug + educational RE (16). Short LESSONs; sketches. Capstones BRIEF-only. |
@@ -58,6 +60,8 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 
 ```bash
 cd mastercoder/crypto && cargo test --workspace --lib
+cd mastercoder/secure-sdlc && cargo test --workspace --lib
+cd mastercoder/appsec-assessment && cargo test --workspace --lib
 cd mastercoder/ios && make test
 cd mastercoder/android && make test
 ```

@@ -3,6 +3,10 @@
 Goal: **hardcore mastery** of defensive security for engineers — code, network, data —
 in **Rust**.
 
+For lifecycle **process + CI gates** (requirements → STRIDE → SAST/SBOM/secrets →
+attestation → vuln SLA), see sibling track [`../secure-sdlc/`](../secure-sdlc/).
+This track is broader **controls**; that one institutionalizes the SDLC.
+
 Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 

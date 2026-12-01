@@ -1,0 +1,8 @@
+[package]
+name = "m03_secure_design_reviews"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

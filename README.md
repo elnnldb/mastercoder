@@ -30,6 +30,8 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Data systems | [`data-systems/`](./data-systems/) | Rust | Messaging → cache → vectors → HA |
 | IoT + OT | [`iot-ot/`](./iot-ot/) | Rust | MQTT/edge → PLC/Modbus → safety → fleet |
 | Security (defensive) | [`security/`](./security/) | Rust | Threat model → SDL → auth → privacy → IR |
+| Secure SDLC (AppSec lifecycle) | [`secure-sdlc/`](./secure-sdlc/) | Rust | Requirements → gates → CI → attestation → vuln SLA |
+| AppSec assessment (authorized) | [`appsec-assessment/`](./appsec-assessment/) | Rust | RoE → PTES phases → OWASP map → report → retest |
 | Data formats | [`data-formats/`](./data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 |
 | Networking | [`networking/`](./networking/) | C | Packets → routing → PCAP → defensive |
 | RE & debug | [`re-debug/`](./re-debug/) | C | Debugger model → toy RE → safe scope |
@@ -72,6 +74,8 @@ cd se-arch && cargo test --workspace --lib
 cd compute && make test
 cd protocols && make test
 cd security && cargo test --workspace --lib
+cd secure-sdlc && cargo test --workspace --lib
+cd appsec-assessment && cargo test --workspace --lib
 cd data-formats && cargo test --workspace --lib
 ```
 

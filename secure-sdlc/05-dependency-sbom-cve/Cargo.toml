@@ -1,0 +1,8 @@
+[package]
+name = "m05_dependency_sbom_cve"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

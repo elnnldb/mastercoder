@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ethics-authorization",
+    "01-scoping-assets",
+    "02-methodology-phases",
+    "03-recon-inventory",
+    "04-threat-mapping-owasp",
+    "05-finding-schema",
+    "06-http-fixture-review",
+    "07-authz-gap-analysis",
+    "08-input-handling-review",
+    "09-session-token-hygiene",
+    "10-business-logic-abuse-cases",
+    "11-risk-scoring-cvss-sketch",
+    "12-evidence-handling",
+    "13-report-writing",
+    "14-retest-verification",
+    "15-program-metrics",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.appsec_assessment]
+description = "Authorized appsec assessment methodology (Rust) — defensive only, no exploits"

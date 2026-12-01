@@ -1,0 +1,8 @@
+[package]
+name = "m13_ci_security_pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

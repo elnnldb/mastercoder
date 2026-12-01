@@ -1,0 +1,10 @@
+[package]
+name = "m14_release_attestation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+sha2 = { workspace = true }
+hex = { workspace = true }
