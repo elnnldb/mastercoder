@@ -180,6 +180,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | IAM / identity | [`security/iam-identity/`](./security/iam-identity/) OAuth/JWT/FIDO → KYC → BYOD → SCIM → access review |
 | Digital forensics | [`security/digital-forensics/`](./security/digital-forensics/) custody → FS/timeline → memory/PCAP → report/seal |
 | IP protection (AI age) | [`security/ip-ai-protection/`](./security/ip-ai-protection/) provenance → SPDX → output/RAG ACL → release |
+| SCA / OSS risk (Black Duck–class) | [`security/sca-oss-risk/`](./security/sca-oss-risk/) inventory → license/CVE → SBOM → CI/ASPM gates |
 
 ### Critical remaining gaps (ranked)
 

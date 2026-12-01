@@ -16,5 +16,6 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`va-assessment/`](./va-assessment/) | Authorized VA: RoE → inventory → scan IR → CVSS/SLA → FP → report | [START_HERE](./va-assessment/START_HERE.md) |
 | [`digital-forensics/`](./digital-forensics/) | Authorized DF: custody → hash/image → FS/timeline → memory/PCAP → report/seal | [START_HERE](./digital-forensics/START_HERE.md) |
 | [`ip-ai-protection/`](./ip-ai-protection/) | IP in Age of AI: provenance → SPDX → origin/output gates → RAG ACL → TS egress → SBOM → weight ACL → release | [START_HERE](./ip-ai-protection/START_HERE.md) |
+| [`sca-oss-risk/`](./sca-oss-risk/) | SCA product core: inventory → PURL → license/CVE → SBOM → policy/CI gates → ASPM/AI risk → release report | [START_HERE](./sca-oss-risk/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

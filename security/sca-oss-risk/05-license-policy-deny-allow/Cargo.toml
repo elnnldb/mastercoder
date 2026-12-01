@@ -1,0 +1,6 @@
+[package]
+name = "m05_license_policy_deny_allow"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

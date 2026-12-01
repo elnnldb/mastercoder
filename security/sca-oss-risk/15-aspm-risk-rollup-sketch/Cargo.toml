@@ -1,0 +1,6 @@
+[package]
+name = "m15_aspm_risk_rollup_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

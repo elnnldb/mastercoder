@@ -1,0 +1,6 @@
+[package]
+name = "m10_policy_profile_security_legal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

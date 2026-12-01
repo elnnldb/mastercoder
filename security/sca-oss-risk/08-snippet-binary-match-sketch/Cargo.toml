@@ -1,0 +1,6 @@
+[package]
+name = "m08_snippet_binary_match_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

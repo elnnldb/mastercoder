@@ -1,0 +1,6 @@
+[package]
+name = "m12_ci_sca_gate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

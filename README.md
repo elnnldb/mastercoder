@@ -17,7 +17,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
 | [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
@@ -85,6 +85,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | DPI pipeline (authorized) | [`networks/dpi-pipeline/`](./networks/dpi-pipeline/) | Rust | Lossless parse → classify/rewrite → TLS/AEAD policy |
 | Unified format logging | [`engineering/unified-logging/`](./engineering/unified-logging/) | Rust | JSON/ECS/OTel logs → correlate → redact → route → gates |
 | Health & monitoring | [`engineering/health-monitoring/`](./engineering/health-monitoring/) | Rust | Probes → deps → Prom IR → SLI/SLO/burn → alerts |
+| SCA / OSS risk (Black Duck–class) | [`security/sca-oss-risk/`](./security/sca-oss-risk/) | Rust | Inventory → PURL → license/CVE → SBOM → CI gate → ASPM rollup |
 
 ## Quick start
 
@@ -154,6 +155,7 @@ cd data/fast-query-parsers && cargo test --workspace --lib
 cd networks/dpi-pipeline && cargo test --workspace --lib
 cd engineering/unified-logging && cargo test --workspace --lib
 cd engineering/health-monitoring && cargo test --workspace --lib
+cd security/sca-oss-risk && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

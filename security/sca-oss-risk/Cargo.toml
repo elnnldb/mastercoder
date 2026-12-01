@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-sca-product-mindset",
+"01-dependency-manifest-parse",
+"02-purl-package-identity",
+"03-transitive-graph-resolve",
+"04-license-spdx-detect",
+"05-license-policy-deny-allow",
+"06-vulnerability-db-match-sketch",
+"07-cvss-severity-rollups",
+"08-snippet-binary-match-sketch",
+"09-sbom-cyclonedx-minimal",
+"10-policy-profile-security-legal",
+"11-fix-ticket-remediation",
+"12-ci-sca-gate",
+"13-container-layer-deps-sketch",
+"14-ai-generated-code-oss-risk",
+"15-aspm-risk-rollup-sketch",
+"16-delivery-sca-release-report",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.sca_oss_risk]
+description = "Hardcore SCA / OSS risk product core (Rust) — dependency inventory, PURL identity, transitive graph, SPDX license detect + policy, synthetic CVE range match, CVSS rollups, snippet/binary KB match sketch, CycloneDX SBOM lite, security+legal policy AND, fix tickets, CI SCA gate, container layer deps, AI-code SCA required, ASPM rollup, SCA release report; defensive product engineering only — no exploit kits, pirate license bypass, or malware"

@@ -1,0 +1,6 @@
+[package]
+name = "m11_fix_ticket_remediation"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

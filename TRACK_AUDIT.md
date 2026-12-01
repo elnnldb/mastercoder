@@ -1,4 +1,4 @@
-# MasterCoder — track audit (60 tracks)
+# MasterCoder — track audit (61 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 
@@ -76,10 +76,11 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `networks/dpi-pipeline/` | **NEW** Authorized DPI (17 modules, Rust): ethics → lossless capture → L3–L7 parse → rewrite/checksum → TLS policy + lab-key decrypt → AEAD egress → drop metrics. **No unauthorized sniff/MITM kits.** |
 | `engineering/unified-logging/` | **NEW** Unified format logging (17 modules, Rust): core fields → JSON lines → ECS/OTel → correlation → redact → sample → multi-sink → schema version → audit split → conformance. |
 | `engineering/health-monitoring/` | **NEW** Health & monitoring (17 modules, Rust): liveness/readiness/startup → deps → metrics IR → Prom text → SLI/SLO/burn → alerts → cardinality/staleness → conformance. |
+| `security/sca-oss-risk/` | **NEW** Black Duck–class SCA/OSS risk product core (17 modules, Rust): lockfile inventory → PURL → license policy → CVE range match → snippet KB sketch → CycloneDX → CI gate → container/AI/ASPM → release report. **No exploits / license piracy.** |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **60/60** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **61/61** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
 - Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
@@ -123,6 +124,7 @@ cd mastercoder/data/fast-query-parsers && cargo test --workspace --lib
 cd mastercoder/networks/dpi-pipeline && cargo test --workspace --lib
 cd mastercoder/engineering/unified-logging && cargo test --workspace --lib
 cd mastercoder/engineering/health-monitoring && cargo test --workspace --lib
+cd mastercoder/security/sca-oss-risk && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

@@ -1,0 +1,6 @@
+[package]
+name = "m01_dependency_manifest_parse"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

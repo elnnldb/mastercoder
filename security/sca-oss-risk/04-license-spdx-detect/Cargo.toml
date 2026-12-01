@@ -1,0 +1,6 @@
+[package]
+name = "m04_license_spdx_detect"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
