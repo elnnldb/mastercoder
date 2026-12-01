@@ -1,9 +1,10 @@
-# Security Master — code, network, data (defensive)
+# Security Master — code, network, data (defensive, Rust)
 
 **Defensive only.** Secure coding, detection, hardening, privacy, compliance mapping,
 and secure release. No exploit development, no unauthorized hacking, no malware.
 
-Language: **Python 3** + pytest.
+Language: **Rust** (Cargo workspace). Labs are complete worked examples with
+`#[cfg(test)]` contracts — no empty TODOs.
 
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
@@ -11,10 +12,10 @@ Language: **Python 3** + pytest.
 
 ```bash
 cd mastercoder/security
-make venv
-make test
-make lab 00
+cargo test --workspace --lib   # or: make test
+make lab 00-01                 # one lab
 ./scripts/run-lab.sh 00-01
+make lab 00                    # whole module
 ```
 
 ## Curriculum map

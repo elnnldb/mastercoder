@@ -1,19 +1,14 @@
 #!/usr/bin/env bash
-# Run one lab (XX-YY) or all labs — C via compile+run, Python via pytest.
+# Run one lab (XX-YY) or all labs — portable C11 only.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 BIN_DIR="${ROOT}/.lab_bin"
 mkdir -p "$BIN_DIR"
 CC="${CC:-cc}"
-CFLAGS="${CFLAGS:--std=c11 -Wall -Wextra -Wpedantic -O0 -g}"
-if [[ -x "$ROOT/.venv/bin/python" ]]; then
-  PY="$ROOT/.venv/bin/python"
-else
-  PY="python3"
-fi
+CFLAGS="${CFLAGS:--std=c11 -Wall -Wextra -Wpedantic -O0 -g -I${ROOT}}"
 
-find_c_lab() {
+find_lab() {
   local id="$1"
   local mod="${id%%-*}"
   local num="${id##*-}"
@@ -22,60 +17,37 @@ find_c_lab() {
   while IFS= read -r -d '' f; do
     matches+=("$f")
   done < <(find "$ROOT" -path "$ROOT/projects" -prune -o -name "$pattern" -print0 2>/dev/null)
-  if [[ ${#matches[@]} -eq 1 ]]; then
-    echo "${matches[0]}"
-    return 0
+  if [[ ${#matches[@]} -eq 0 ]]; then
+    echo "Lab not found: $id (pattern $pattern)" >&2
+    return 1
   fi
-  return 1
-}
-
-find_py_lab() {
-  local id="$1"
-  local mod="${id%%-*}"
-  local num="${id##*-}"
-  local pattern="test_lab_${mod}_${num}_*.py"
-  local matches=()
-  while IFS= read -r -d '' f; do
-    matches+=("$f")
-  done < <(find "$ROOT" -path "$ROOT/projects" -prune -o -name "$pattern" -print0 2>/dev/null)
-  if [[ ${#matches[@]} -eq 1 ]]; then
-    echo "${matches[0]}"
-    return 0
+  if [[ ${#matches[@]} -gt 1 ]]; then
+    echo "Ambiguous lab $id:" >&2
+    printf '  %s\n' "${matches[@]}" >&2
+    return 1
   fi
-  return 1
+  echo "${matches[0]}"
 }
 
 run_one() {
   local id="$1"
   local src
-  if src="$(find_c_lab "$id")"; then
-    local base out
-    base="$(basename "$src" .c)"
-    out="${BIN_DIR}/${base}"
-    echo "==> $id  ($(basename "$(dirname "$src")")/$(basename "$src"))"
-    # shellcheck disable=SC2086
-    $CC $CFLAGS -o "$out" "$src"
-    "$out"
-    echo "    OK"
-    return 0
+  src="$(find_lab "$id")"
+  local base
+  base="$(basename "$src" .c)"
+  local out="${BIN_DIR}/${base}"
+  echo "==> $id  ($(basename "$(dirname "$src")")/$(basename "$src"))"
+  # shellcheck disable=SC2086
+  $CC $CFLAGS -o "$out" "$src" -lm
+  if ! "$out"; then
+    return 1
   fi
-  if src="$(find_py_lab "$id")"; then
-    echo "==> $id  ($(basename "$(dirname "$src")")/$(basename "$src"))"
-    local moddir
-    moddir="$(dirname "$src")"
-    PYTHONPATH="$moddir${PYTHONPATH:+:$PYTHONPATH}" "$PY" -m pytest -q "$src"
-    echo "    OK"
-    return 0
-  fi
-  echo "Lab not found: $id" >&2
-  return 1
+  echo "    OK"
 }
 
 list_ids() {
-  {
-    find "$ROOT" -path "$ROOT/projects" -prune -o -name 'lab_*.c' -print
-    find "$ROOT" -path "$ROOT/projects" -prune -o -name 'lab_*.py' -print
-  } | sed 's|.*/lab_||;s|\.[cp][ay]*$||' | awk -F_ '{printf "%s-%s\n", $1, $2}' | sort -u
+  find "$ROOT" -path "$ROOT/projects" -prune -o -name 'lab_*.c' -print | \
+    sed 's|.*/lab_||;s|\.c$||' | awk -F_ '{printf "%s-%s\n", $1, $2}' | sort -u
 }
 
 if [[ "${1:-}" == "--list" ]]; then

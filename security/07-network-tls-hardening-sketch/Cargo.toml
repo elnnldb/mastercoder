@@ -1,0 +1,8 @@
+[package]
+name = "m07_network_tls_hardening_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -15,7 +15,7 @@ All examples are **defensive** — secure coding, detection, hardening.
 ## Do This
 
 1. Read this lesson.
-2. Run the reference labs green: `make lab 07` or `pytest 07-network-tls-hardening-sketch/ -q`
+2. Run the reference labs green: `make lab 07` or `cargo test 07-network-tls-hardening-sketch/ -q`
 3. Study implementations + comments line by line.
 4. Wipe function/method bodies (keep signatures + tests).
 5. Reimplement blind until green; explain aloud.

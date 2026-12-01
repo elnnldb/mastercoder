@@ -20,7 +20,7 @@ make test
 
 | # | Module | Outcome |
 |---|--------|---------|
-| 00 | [Bits/bytes/endian](./00-bits-bytes-endian/) | Masks + LE/BE |
+| 00 | [Bits/bytes/endian](./00-bits-bytes-endian/) | Masks, rotate, bitfields, LE/BE |
 | 01 | [Integer packing](./01-integer-layout-packing/) | Fields + sext |
 | 02 | [Structs/ABI](./02-structs-abi-padding/) | Padding vs wire |
 | 03 | [TLV formats](./03-file-formats-tlv/) | Walk + nest |
@@ -35,6 +35,7 @@ make test
 | 12 | [Memory safety](./12-security-memory-safety/) | Detection labs |
 | 13 | [XP/fuzz](./13-xp-testing-fuzz-parsers/) | Tables + harness |
 | 14 | [Delivery](./14-production-delivery/) | Strip + repro |
+| 15 | [Bitwise advanced](./15-bitwise-advanced/) | Branchless + SWAR + packing |
 
 ## Rules
 

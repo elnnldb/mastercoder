@@ -6,7 +6,7 @@ Self-service catalog with maturity + cost.
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] Boundaries explicit (no god module)
 - [ ] Decisions / risks written down
 

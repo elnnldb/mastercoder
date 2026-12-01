@@ -1,21 +1,15 @@
-# Hardcore curriculum — C11 + Python GPU sims
+# Hardcore curriculum — portable C11 (GPU modules are host sims)
 CC      ?= cc
 CFLAGS  ?= -std=c11 -Wall -Wextra -Wpedantic -O0 -g
 BIN_DIR := .lab_bin
-PYTHON  ?= $(shell if [ -x .venv/bin/python ]; then echo .venv/bin/python; else echo python3; fi)
 
-.PHONY: venv lab test clean list help progress
+.PHONY: lab test clean list help progress
 
 help:
-	@echo "make venv            — create .venv + pytest (GPU labs)"
-	@echo "make lab ID=00-01    — run one lab (C or Python)"
-	@echo "make test            — run all labs"
-	@echo "make list            — list lab IDs"
-	@echo "make clean           — remove build artifacts"
-
-venv:
-	python3 -m venv .venv
-	.venv/bin/pip install -q pytest
+	@echo "make lab ID=00-01   — compile and run one lab"
+	@echo "make test           — run all labs"
+	@echo "make list           — list lab IDs"
+	@echo "make clean          — remove build artifacts"
 
 list:
 	@./scripts/run-lab.sh --list

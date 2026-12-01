@@ -15,6 +15,6 @@ GPU warp/coalesce/transfer models on the host.
 
 ## Explicit non-goals
 
-- Real CUDA/OpenCL driver work (use host sims)
+- Real CUDA/OpenCL driver work (use C11 host sims)
 - Vendor-specific asm required to pass labs
 - Premature optimization without a budget

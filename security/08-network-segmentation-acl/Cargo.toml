@@ -1,0 +1,8 @@
+[package]
+name = "m08_network_segmentation_acl"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -1,0 +1,8 @@
+[package]
+name = "m04_backpressure_flow_control"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -6,7 +6,7 @@ Percent rollout + shadow compare harness.
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] Boundaries explicit (no god module)
 - [ ] Decisions / risks written down
 

@@ -3,14 +3,14 @@
 ## Mental model
 
 ```
-Performance is hierarchy + locality + contention — measure before guessing.
+Warps are lockstep; divergence serializes lanes. Grids cover N with blocks.
 ```
 
 ## Rules that matter
 
 1. Know the latency ladder before optimizing code.
 2. Batch, coalesce, and keep critical sections short.
-3. Budgets and benches gate delivery (Python host sims (no CUDA)).
+3. Budgets and benches gate delivery (host sims — no CUDA required).
 
 ## Labs
 
@@ -27,6 +27,6 @@ Study, run green, blank, rebuild. See [LEARN_THE_HARD_WAY.md](../LEARN_THE_HARD_
 
 ## Checkpoint
 
-1. Which tier of the hierarchy does this lab exercise?
-2. What metric proves an optimization worked?
-3. How does this show up in production?
+1. Why does a half-diverged warp take two passes?
+2. How many blocks cover N=1000 with block_dim=256?
+3. What happens when global_id >= N?

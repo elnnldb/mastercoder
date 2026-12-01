@@ -15,7 +15,7 @@ All examples are **defensive** — secure coding, detection, hardening.
 ## Do This
 
 1. Read this lesson.
-2. Run the reference labs green: `make lab 17` or `pytest 17-delivery-secure-release/ -q`
+2. Run the reference labs green: `make lab 17` or `cargo test 17-delivery-secure-release/ -q`
 3. Study implementations + comments line by line.
 4. Wipe function/method bodies (keep signatures + tests).
 5. Reimplement blind until green; explain aloud.

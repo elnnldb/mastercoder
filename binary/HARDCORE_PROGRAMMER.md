@@ -2,7 +2,7 @@
 
 | Hardcore trait | How this track trains it |
 |----------------|--------------------------|
-| Mental models | Endian, padding, ELF/PE/Mach-O headers |
+| Mental models | Bitwise ops, endian, padding, ELF/PE/Mach-O headers |
 | Failure-first | Truncated TLV, bad magic, fuzz mutations |
 | Ownership | Explicit encode/decode — no struct casts on wire |
 | Testability | Golden vectors, table-driven, fuzz harness |

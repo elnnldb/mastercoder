@@ -1,10 +1,10 @@
 # Compute Master — memory, I/O, CPU, GPU
 
 Latency hierarchy → virtual memory → caches → arenas → I/O → CPU pipelines/SIMD →
-atomics → GPU warps/coalesce/transfers (simulated) → profiling → benches →
+atomics → GPU warps/coalesce/transfers (host-simulated in C) → profiling → benches →
 contention → delivery budgets.
 
-Language: **C11** for memory/CPU/IO; **Python 3** for GPU host sims (no CUDA).
+Language: **C11** throughout (GPU modules are host sims — no CUDA).
 
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
@@ -12,10 +12,9 @@ Language: **C11** for memory/CPU/IO; **Python 3** for GPU host sims (no CUDA).
 
 ```bash
 cd mastercoder/compute
-make venv                       # once — pytest for GPU modules
-make test                       # all C + Python labs
-make lab ID=00-01               # one C lab
-make lab ID=09-01               # one Python lab
+make test                       # all C labs
+make lab ID=00-01               # one lab
+make lab ID=09-01               # GPU host sim
 ```
 
 ## Curriculum map
@@ -31,7 +30,7 @@ make lab ID=09-01               # one Python lab
 | 06 | [Branches](./06-cpu-pipelines-branch/) | Branchy vs branchless |
 | 07 | [SIMD model](./07-simd-mental-model/) | Width + portable loops |
 | 08 | [Concurrency](./08-concurrency-cpu/) | Atomics + release/acquire |
-| 09 | [GPU execution](./09-gpu-execution-model/) | Warps + grids (Python) |
+| 09 | [GPU execution](./09-gpu-execution-model/) | Warps + grids (C host) |
 | 10 | [GPU coalesce](./10-gpu-memory-coalesce-sketch/) | Transactions + banks |
 | 11 | [CPU↔GPU cost](./11-cpu-gpu-transfer-cost/) | PCIe + pinned |
 | 12 | [Profiling](./12-profiling-counters-sketch/) | Rates + roofline |

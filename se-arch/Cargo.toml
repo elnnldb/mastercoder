@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-eng-mindset-quality",
+    "01-requirements-adrs",
+    "02-modular-boundaries",
+    "03-solid-deep",
+    "04-hexagonal-clean",
+    "05-ddd-tactical-sketch",
+    "06-event-driven-arch",
+    "07-api-design-versioning",
+    "08-testing-pyramid-contracts",
+    "09-ci-cd-quality-gates",
+    "10-observability-sre-sketch",
+    "11-evolution-strangler",
+    "12-tradeoff-records",
+    "13-production-incidents-postmortem",
+    "14-team-practices-xp",
+    "15-delivery-platform-think",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.se_arch]
+description = "Hardcore software engineering & architecture track (Rust)"

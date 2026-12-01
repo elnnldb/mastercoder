@@ -1,0 +1,8 @@
+[package]
+name = "m09_ddos_rate_limit_defense"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

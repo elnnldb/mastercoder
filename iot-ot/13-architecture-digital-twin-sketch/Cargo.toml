@@ -1,0 +1,8 @@
+[package]
+name = "m13_architecture_digital_twin_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

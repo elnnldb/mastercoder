@@ -15,7 +15,7 @@ All examples are **defensive** — secure coding, detection, hardening.
 ## Do This
 
 1. Read this lesson.
-2. Run the reference labs green: `make lab 16` or `pytest 16-compliance-controls-map/ -q`
+2. Run the reference labs green: `make lab 16` or `cargo test 16-compliance-controls-map/ -q`
 3. Study implementations + comments line by line.
 4. Wipe function/method bodies (keep signatures + tests).
 5. Reimplement blind until green; explain aloud.

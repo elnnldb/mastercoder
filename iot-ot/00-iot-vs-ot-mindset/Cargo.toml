@@ -1,0 +1,8 @@
+[package]
+name = "m00_iot_vs_ot_mindset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

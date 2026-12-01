@@ -1,0 +1,17 @@
+# 09 — AMQP framing sketch
+
+AMQP framing sketch.
+
+## Labs
+
+- `09-01` — Frame header
+- `09-02` — Method class/id
+
+```bash
+make lab ID=09-01
+```
+
+## Checkpoint
+
+1. AMQP frame end octet?
+2. What is a method frame type?

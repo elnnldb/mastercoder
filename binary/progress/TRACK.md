@@ -3,8 +3,10 @@
 Mark `[x]` when green **and** you can explain without looking.
 
 ## 00 — Bits / bytes / endian
-- [ ] 00-01 Bit ops
+- [ ] 00-01 Bit ops (set/clear/toggle/test)
 - [ ] 00-02 Endian load
+- [ ] 00-03 Rotate / popcount / CLZ / bswap
+- [ ] 00-04 Extract / deposit + flag packing
 
 ## 01 — Integer layout / packing
 - [ ] 01-01 Packed fields
@@ -61,6 +63,10 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 14 — Production delivery
 - [ ] 14-01 Strip check
 - [ ] 14-02 Repro checksum
+
+## 15 — Bitwise advanced
+- [ ] 15-01 Branchless select + SWAR
+- [ ] 15-02 Dense flag packing
 
 - [ ] tlv-toolkit
 - [ ] elf64-inspector

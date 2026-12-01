@@ -1,14 +1,14 @@
 # Start here
 
 Goal: **hardcore mastery** of compute performance — memory hierarchy, I/O,
-CPU pipelines/SIMD/concurrency, and GPU execution models (host-simulated).
+CPU pipelines/SIMD/concurrency, and GPU execution models (host-simulated in C).
 
 Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 
 ## How this track teaches
 
-Labs are **complete worked examples**. C labs assert in `main`; GPU modules use pytest.
+Labs are **complete worked examples** with asserts in `main`.
 No empty TODOs. No real CUDA required.
 
 1. Read `LESSON.md`
@@ -21,7 +21,6 @@ No empty TODOs. No real CUDA required.
 
 ```bash
 cd mastercoder/compute
-make venv          # for GPU python labs
 make lab ID=00-01
 ```
 
@@ -30,7 +29,7 @@ make lab ID=00-01
 ```
 00–05   latency, VM, caches, arenas, I/O
 06–08   branches, SIMD mental model, atomics
-09–11   GPU warps/coalesce/PCIe (Python sims)
+09–11   GPU warps/coalesce/PCIe (C host sims)
 12–15   profiling, benches, contention, budgets
 projects/  proof
 ```

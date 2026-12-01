@@ -2,21 +2,45 @@
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-TARGET="${1:-}"
-if [[ -z "$TARGET" ]]; then
-  echo "usage: ./scripts/run-lab.sh <module-or-lab>   e.g. 00  |  00-01  |  lab_00_01_..."
+
+declare -A PKG=(
+  [00]="m00_data_intensive_mindset"
+  [01]="m01_async_messaging"
+  [02]="m02_queues_semantics"
+  [03]="m03_pubsub_topics"
+  [04]="m04_backpressure_flow_control"
+  [05]="m05_caching_strategies"
+  [06]="m06_cache_consistency"
+  [07]="m07_indexing_search_basics"
+  [08]="m08_vector_db_sketch"
+  [09]="m09_ann_hnsw_sketch"
+  [10]="m10_batch_vs_stream"
+  [11]="m11_replication_ha"
+  [12]="m12_partitioning_sharding"
+  [13]="m13_transactions_sagas"
+  [14]="m14_observability_slos"
+  [15]="m15_xp_testing_load_sketch"
+  [16]="m16_production_failures"
+  [17]="m17_delivery_ops"
+)
+
+if [[ "${1:-}" == "--list" ]]; then
+  for k in $(printf '%s\n' "${!PKG[@]}" | sort); do echo "$k"; done
+  exit 0
+fi
+
+if [[ $# -lt 1 ]]; then
+  echo "Usage: $0 XX | XX-YY | --list" >&2
   exit 1
 fi
-if [[ "$TARGET" =~ ^[0-9]{2}$ ]]; then
-  DIR=$(ls -d ${TARGET}-* 2>/dev/null | head -1)
-  pytest -q "$DIR"
-  exit 0
+
+ID="$1"
+if [[ "$ID" =~ ^[0-9]{2}$ ]]; then
+  cargo test -p "${PKG[$ID]}"
+elif [[ "$ID" =~ ^[0-9]{2}-[0-9]{2}$ ]]; then
+  mod="${ID%%-*}"
+  num="${ID##*-}"
+  cargo test -p "${PKG[$mod]}" "lab_${mod}_${num}"
+else
+  cargo test "$@"
 fi
-if [[ "$TARGET" =~ ^([0-9]{2})-([0-9]{2})$ ]]; then
-  MOD="${BASH_REMATCH[1]}"
-  LAB="${BASH_REMATCH[2]}"
-  DIR=$(ls -d ${MOD}-* 2>/dev/null | head -1)
-  pytest -q "$DIR"/test_lab_${MOD}_${LAB}_*.py
-  exit 0
-fi
-pytest -q -k "$TARGET"

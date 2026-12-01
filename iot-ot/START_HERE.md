@@ -7,8 +7,10 @@ Alignment map: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 
 ## How this track teaches
 
-Each lab carries **WHY** / **WORKED EXAMPLE** / **HARD MODE**, plus a complete implementation (no empty TODOs).
-External systems are **in-process fakes** (queues, brokers, vector stores, PLC images).
+Labs are **complete worked examples** with `#[cfg(test)]` contracts. No empty TODOs.
+External systems are **in-process fakes** (MQTT broker, PLC I/O image, Modbus ADU).
+
+**Defensive / educational only** for OT protocol labs.
 
 **Protocol (non-negotiable):**
 
@@ -22,9 +24,8 @@ External systems are **in-process fakes** (queues, brokers, vector stores, PLC i
 ## Session 1 — ~60–90 min
 
 ```bash
-cd iot-ot
-python3 -m venv .venv && source .venv/bin/activate
-pip install pytest pytest-asyncio
+cd mastercoder/iot-ot
+cargo test -p m00_iot_vs_ot_mindset
 make lab 00
 ```
 
@@ -42,4 +43,4 @@ projects/  proof
 
 ## Next action
 
-Open `00-iot-vs-ot-mindset/`, run green, then wipe bodies and re-solve without scrolling.
+Open `00-iot-vs-ot-mindset/src/lab_00_01_it_ot_boundary.rs`, run green, then wipe and rebuild.

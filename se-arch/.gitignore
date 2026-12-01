@@ -1,5 +1,6 @@
-__pycache__/
-.pytest_cache/
-.venv/
-*.pyc
+/target/
 .DS_Store
+.venv/
+.pytest_cache/
+__pycache__/
+*.pyc

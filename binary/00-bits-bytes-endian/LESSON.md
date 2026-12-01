@@ -1,11 +1,13 @@
 # 00 — Bits / bytes / endian
 
-Masks, shifts, and explicit endian loads.
+Masks, shifts, rotates, bitfields, and explicit endian loads.
 
 ## Labs
 
-- `00-01` — Bit ops
+- `00-01` — Bit ops (set/clear/toggle/test)
 - `00-02` — Endian load
+- `00-03` — Rotate / popcount / CLZ / bswap
+- `00-04` — Extract / deposit + flag packing
 
 ```bash
 make lab ID=00-01
@@ -15,3 +17,4 @@ make lab ID=00-01
 
 1. Why prefer explicit loads over cast?
 2. LE vs BE for 0x01020304?
+3. How do you extract bits `[hi:lo]` with a mask?

@@ -1,0 +1,9 @@
+[package]
+name = "m11_encryption_at_rest_transit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+getrandom = { workspace = true }

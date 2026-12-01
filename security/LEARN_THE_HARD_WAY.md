@@ -6,7 +6,7 @@ This track is **not** empty TODO stubs. Every lab is a complete annotated exampl
 
 ```
 1. READ   LESSON.md + lab WHY header
-2. RUN    pytest / make lab → GREEN
+2. RUN    cargo test / make lab → GREEN
 3. TRACE  assets, trust edges, fail-closed paths on paper
 4. BLANK  delete bodies (keep tests)
 5. BUILD  re-implement until green

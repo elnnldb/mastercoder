@@ -1,0 +1,8 @@
+[package]
+name = "m04_hexagonal_clean"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

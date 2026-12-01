@@ -38,15 +38,15 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 08-01 Atomic counter
 - [ ] 08-02 Memory order sketch
 
-## 09 — GPU execution model (PY)
+## 09 — GPU execution model (C host)
 - [ ] 09-01 Warp sim
 - [ ] 09-02 Block/grid
 
-## 10 — GPU memory coalesce (PY)
+## 10 — GPU memory coalesce (C host)
 - [ ] 10-01 Coalesce access
 - [ ] 10-02 Bank conflict
 
-## 11 — CPU↔GPU transfer cost (PY)
+## 11 — CPU↔GPU transfer cost (C host)
 - [ ] 11-01 PCIe budget
 - [ ] 11-02 Pinned vs pageable
 

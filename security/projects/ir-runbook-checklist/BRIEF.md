@@ -6,7 +6,7 @@ Triage + containment order
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] Defensive only — no exploit code
 - [ ] Secrets never logged
 

@@ -1,0 +1,10 @@
+[package]
+name = "m03_authn_authz_sessions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+ring = { workspace = true }
+getrandom = { workspace = true }

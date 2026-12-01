@@ -1,0 +1,8 @@
+[package]
+name = "m10_airgap_zones_purdue"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

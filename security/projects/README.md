@@ -1,4 +1,6 @@
-# Capstones
+# Capstones (Rust)
+
+Implement in **Rust**; defensive only.
 
 | Project | Proves | Depends |
 |---------|--------|---------|

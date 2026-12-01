@@ -1,9 +1,10 @@
-# SE / Architecture Master — software engineering & architecture
+# SE / Architecture Master — software engineering & architecture (Rust)
 
 Requirements → modular boundaries → SOLID/hexagonal/DDD sketches → events & APIs →
 testing/CI → SRE → evolutionary architecture → incidents → team XP → platforms.
 
-Language: **Python 3** with pytest self-tests.
+Language: **Rust** (Cargo workspace). Labs are complete worked examples with
+`#[cfg(test)]` contracts — no empty TODOs.
 
 - Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 - Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
@@ -11,10 +12,10 @@ Language: **Python 3** with pytest self-tests.
 
 ```bash
 cd mastercoder/se-arch
-make venv                       # once — .venv + pytest
-make test                       # all labs
-make lab 00                     # one module
-./scripts/run-lab.sh 00-01      # one lab
+cargo test --workspace --lib   # or: make test
+make lab 00-01                 # one lab
+./scripts/run-lab.sh 00-01
+make lab 00                    # whole module
 ```
 
 ## Curriculum map

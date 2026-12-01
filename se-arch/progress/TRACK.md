@@ -1,6 +1,7 @@
 # Progress tracker
 
-Mark `[x]` when green **and** you can explain without looking.
+Mark `[x]` when green (`cargo test`) **and** you can explain without looking.
+
 
 ## 00 — Engineering mindset & quality
 - [ ] 00-01 Definition of Done

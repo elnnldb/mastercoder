@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-threat-modeling",
+    "01-secure-sdl",
+    "02-input-validation-injection-defense",
+    "03-authn-authz-sessions",
+    "04-secrets-management",
+    "05-memory-safe-patterns",
+    "06-supply-chain-sbom",
+    "07-network-tls-hardening-sketch",
+    "08-network-segmentation-acl",
+    "09-ddos-rate-limit-defense",
+    "10-data-classification",
+    "11-encryption-at-rest-transit",
+    "12-privacy-minimization-pii",
+    "13-logging-redaction-audit",
+    "14-xp-security-tests",
+    "15-incident-response-sketch",
+    "16-compliance-controls-map",
+    "17-delivery-secure-release",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+ring = "0.17"
+getrandom = "0.2"
+
+[workspace.metadata.security]
+description = "Hardcore defensive security track (Rust) — no exploits"

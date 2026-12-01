@@ -1,11 +1,7 @@
-.PHONY: venv test lab progress
-
-venv:
-	python3 -m venv .venv
-	.venv/bin/pip -q install -U pip pytest
+.PHONY: test lab progress
 
 test:
-	@if [ -x .venv/bin/pytest ]; then .venv/bin/pytest -q; else pytest -q; fi
+	cargo test --workspace --lib
 
 lab:
 	@./scripts/run-lab.sh $(filter-out $@,$(MAKECMDGOALS))

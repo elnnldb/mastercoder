@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-iot-vs-ot-mindset",
+    "01-device-identity-provisioning",
+    "02-mqtt-telemetry",
+    "03-edge-gateway-sketch",
+    "04-time-series-buffers",
+    "05-ota-device-update-sketch",
+    "06-ot-plc-scan-cycle-sketch",
+    "07-ot-modbus-sketch",
+    "08-ot-opcua-mental-model",
+    "09-safety-interlocks",
+    "10-airgap-zones-purdue",
+    "11-protocols-security",
+    "12-anomaly-basics",
+    "13-architecture-digital-twin-sketch",
+    "14-xp-testing-hardware-in-loop-fake",
+    "15-production-issues",
+    "16-compliance-logging",
+    "17-delivery-fleet",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.iotot]
+description = "Hardcore IoT + OT track — MQTT/PLC/Modbus sketches, safety (defensive/educational)"

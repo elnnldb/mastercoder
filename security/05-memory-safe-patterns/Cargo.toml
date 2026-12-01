@@ -1,0 +1,8 @@
+[package]
+name = "m05_memory_safe_patterns"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
