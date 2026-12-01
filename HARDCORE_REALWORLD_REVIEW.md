@@ -12,7 +12,7 @@ Companions: [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (stru
 |-----------|------:|----------|
 | Advanced (beyond tutorials) | **B+** | Former TOY tracks now SOLID/DEEP algorithms; DEEP exemplars retained |
 | Hardcore (LTHW wipe/rebuild + failure modes) | **A−** | Structural 80/80; P0 medians 80–117 LOC with named failure modes |
-| Real-world problem solving | **B** | P0 predicate façades replaced; runnable harnesses **58** (was ~32); BRIEF-only still majority |
+| Real-world problem solving | **B+** | P0 façades cleared; residual &lt;25 LOC labs cleared; runnable harnesses **~75**; BRIEF-only still majority |
 | Standards / ethics grounding | **A−** | `REFERENCES` + dual-use banners strong on sensitive tracks |
 
 ```text
@@ -71,10 +71,10 @@ A lab qualifies only if it has **all** of:
 | Metric | Count |
 |--------|------:|
 | `BRIEF.md` under `projects/` | 375 |
-| With nearby runnable code | **58** |
-| BRIEF-only | ~317 |
+| With nearby runnable code | **~75** |
+| BRIEF-only | ~301 |
 
-Wave M converted priority BRIEF-only harnesses on `firewall-proxy`, `api-gateway`, and `sql-rdbms` (conntrack, zone matrix, circuit breaker, JWT gate, WAL redo, joins, etc.). Remaining BRIEF-only are stretch goals — labs are the hardcore proof.
+Wave M–O converted priority BRIEF harnesses across firewall/api-gateway/sql, crypto/secrets, messaging/WebRTC/IP services, LLM, and SDK tracks. Residual `lab_*.rs` &lt;25 LOC cleared (Wave O). Remaining BRIEF-only are stretch goals — labs are the hardcore proof.
 
 ## Raised hardcore bar (enforce)
 
@@ -87,8 +87,8 @@ Wave M converted priority BRIEF-only harnesses on `firewall-proxy`, `api-gateway
 
 | Pri | Action |
 |-----|--------|
-| **P1** | Continue converting BRIEF-only capstones → runnable harnesses (target top DEEP tracks) |
-| **P1** | Spot-check Wave E–K SOLID tracks for any residual assert-toys |
+| **P1** | Continue converting remaining ~301 BRIEF-only capstones → runnable harnesses |
+| **P1** | ~~Spot-check residual assert-toys~~ **done (Wave O: 0 labs &lt;25 LOC)** |
 | **P2** | Cross-track incident drills on DEEP tracks |
 | **P2** | CI gate: median LOC + fail if TOY regressions |
 
@@ -99,3 +99,7 @@ Topic checklist coverage without problem density is rejected. Each module should
 ## Wave N note
 
 Added `security/otp-captcha` at SOLID depth (RFC HOTP/TOTP vectors + defensive CAPTCHA). Companion to `security/iam-identity` MFA step-up.
+
+## Wave O note
+
+P1 pass: cleared residual thin labs repo-wide; added runnable harnesses for crypto nonce/manifest, secrets KV/rotation, messaging dedup/webhook/AMQP, WebRTC ICE/RTP/BWE, DNS/NTP, LLM safety/cost, SDK HTTP/OpenAPI IR.

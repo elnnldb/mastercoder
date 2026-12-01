@@ -110,6 +110,7 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 7. **Wave L (2026-12-01):** Error handling & exceptions — **81** tracks.
 8. **Wave M (2026-12-01):** P0 TOY deepen (web2/chain/contracts/ml-cv/windows/chaos/ledger/docker) + unix FD I/O + priority harnesses.
 9. **Wave N (2026-12-01):** HOTP/TOTP/CAPTCHA — **81** tracks.
+10. **Wave O (2026-12-01):** Residual thin-lab clear + priority BRIEF harnesses (crypto/secrets/messaging/webrtc/ip/llm/sdk).
 
 ## Verify
 

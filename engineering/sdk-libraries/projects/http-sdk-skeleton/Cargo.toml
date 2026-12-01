@@ -1,0 +1,10 @@
+[package]
+name = "http_sdk_skeleton"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace]
+
+[lib]
+path = "src/lib.rs"

@@ -1,22 +1,38 @@
-//! Lab 18-02 — outbound timeout/retry budget
-//! WHY: Retries without budget amplify outages.
-//! WORKED EXAMPLE: timeout_ms=100; retries=2 → max_budget 300.
-//! HARD MODE: Wipe; jittered backoff.
+//! Lab 18-02 — Sidecar timeout budget split
+//! Failure modes: zero-budget · over-alloc · empty-hop
 
-pub fn max_budget_ms(timeout_ms: u32, retries: u32) -> Option<u32> {
-    if timeout_ms == 0 { return None; }
-    timeout_ms.checked_mul(retries.saturating_add(1))
+#[derive(Debug, Clone)]
+#[derive(PartialEq, Eq)]
+pub struct HopBudget { pub name: String, pub ms: u64 }
+
+pub fn allocate(total_ms: u64, hops: &[(&str, u64)]) -> Result<Vec<HopBudget>, &'static str> {
+    if total_ms == 0 { return Err("zero-budget"); }
+    if hops.is_empty() { return Err("empty-hop"); }
+    let mut out = Vec::new();
+    let mut sum = 0u64;
+    for (name, ms) in hops {
+        if name.is_empty() { return Err("empty-hop"); }
+        if *ms == 0 { return Err("zero-budget"); }
+        sum = sum.saturating_add(*ms);
+        out.push(HopBudget { name: (*name).into(), ms: *ms });
+    }
+    if sum > total_ms { return Err("over-alloc"); }
+    Ok(out)
+}
+
+pub fn remaining(total_ms: u64, used_ms: u64) -> Result<u64, &'static str> {
+    if used_ms > total_ms { return Err("over-alloc"); }
+    Ok(total_ms - used_ms)
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
     #[test]
-    fn budget() {
-        assert_eq!(max_budget_ms(100, 2), Some(300));
-    }
-    #[test]
-    fn zero_timeout() {
-        assert_eq!(max_budget_ms(0, 2), None);
+    fn budgets() {
+        let hops = allocate(300, &[("auth", 50), ("upstream", 200)]).unwrap();
+        assert_eq!(hops.len(), 2);
+        assert_eq!(allocate(100, &[("a", 80), ("b", 40)]), Err("over-alloc"));
+        assert_eq!(remaining(300, 50).unwrap(), 250);
     }
 }

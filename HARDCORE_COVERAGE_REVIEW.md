@@ -223,3 +223,7 @@ Cleared all eight TOY tracks + `systems/unix-programming` THIN debt. Medians 80â
 | Track | Focus |
 |-------|--------|
 | [`security/otp-captcha/`](./security/otp-captcha/) | RFC 4226/6238 vectors + CAPTCHA bind/rate/PoW |
+
+## Wave O â€” thin-lab clear + harness batch
+
+Cleared remaining `lab_*.rs` &lt;25 LOC; +16 priority runnable capstones (crypto/secrets/messaging/WebRTC/IP/LLM/SDK).
