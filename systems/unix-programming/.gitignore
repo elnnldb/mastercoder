@@ -1,0 +1,4 @@
+projects/safe-tempfile/safe_tempfile
+projects/safe-tempfile/*.dSYM/
+*.o
+.lab_bin/
