@@ -53,6 +53,10 @@ ops-facing runtime (signals, drain, observability, resilience beyond retry, fuzz
 **Update 2026-12-01:** CRITICAL crypto ECC gap filled (`16`–`19` via `ring`). See [`TRACK_AUDIT.md`](./TRACK_AUDIT.md).
 Missing `LEARN_THE_HARD_WAY.md` added for `js/`, `dart/`, `java/`, `kotlin/`.
 
+**Update 2026-12-01 (mobile platforms):** New host-testable tracks `ios/` (Swift SPM, 16 modules)
+and `android/` (Kotlin/`kotlinc`, 16 modules) — platform app engineering beside language tracks
+`swift/` / `kotlin/` and cross-platform `flutter/`. No device/emulator required for `make test`.
+
 ## Cross-cutting themes now covered
 
 - Graceful shutdown / cancel / drain
@@ -62,3 +66,4 @@ Missing `LEARN_THE_HARD_WAY.md` added for `js/`, `dart/`, `java/`, `kotlin/`.
 - Property/fuzz mindset (Python)
 - Sockets + backpressure (C)
 - Ops scripting (Perl + Shell tracks)
+- Native mobile platform engineering (iOS SPM + Android JVM host labs)

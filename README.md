@@ -11,6 +11,8 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Data structures & algorithms | [`ds/`](./ds/) | Rust | Complexity → graphs → DP |
 | Dart | [`dart/`](./dart/) | Dart | Null safety → isolates → packages |
 | Flutter | [`flutter/`](./flutter/) | Dart | Widgets → architecture → plugins |
+| iOS (native platform) | [`ios/`](./ios/) | Swift | Lifecycle → nav → net → push → App Store |
+| Android (native platform) | [`android/`](./android/) | Kotlin | Lifecycle → Compose state → Play delivery |
 | C | [`c/`](./c/) | C | Pointers → UB → libraries |
 | C++ | [`cpp/`](./cpp/) | C++ | RAII → templates → STL |
 | Java | [`java/`](./java/) | Java | JVM → concurrency → delivery |
@@ -53,6 +55,8 @@ cd zig && zig test 00-basics-comptime/lab_00_01_*.zig
 cd swift && swift test
 cd dart && dart test
 cd flutter && flutter test
+cd ios && make test          # SPM; no device
+cd android && make test      # kotlinc; no emulator
 
 # Domain tracks (Rust / C)
 cd embedded && make test

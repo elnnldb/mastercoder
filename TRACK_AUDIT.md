@@ -1,4 +1,4 @@
-# MasterCoder — track audit (28 tracks)
+# MasterCoder — track audit (30 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 
@@ -19,6 +19,8 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 | `ds/` | Full DSA Rust track (19). Many short templated LESSONs. Capstones BRIEF-only. |
 | `dart/` | Deep Dart track (20). **LTHW.md added.** Capstones BRIEF-only. |
 | `flutter/` | Deep UI/architecture (20). LTHW present. Capstones BRIEF-only. |
+| `ios/` | Native iOS platform (16). Host SPM/`swift test`. Capstones BRIEF-only. |
+| `android/` | Native Android platform (16). Host `kotlinc`/`make test`. Capstones BRIEF-only. |
 | `c/` | Deep systems C (20). LTHW present. Some short LESSONs. Capstones BRIEF-only. |
 | `cpp/` | Deep modern C++ (19). LTHW present. Capstones BRIEF-only. |
 | `java/` | JVM → delivery (18). **LTHW.md added.** Capstones BRIEF-only. |
@@ -42,6 +44,8 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 | `se-arch/` | ADRs → platforms (16). Some sketches. Capstones BRIEF-only. |
 | `compute/` | Mem/IO/CPU/GPU sims (16). Some sketches. Capstones BRIEF-only. |
 | `protocols/` | App-layer frames (16). Short LESSONs; sketch modules. Capstones BRIEF-only. |
+| `ios/` | Native iOS platform (16). SPM host tests; no device. Capstones BRIEF-only. |
+| `android/` | Native Android platform (16). kotlinc host tests; no SDK/emulator. Capstones BRIEF-only. |
 
 ## Remaining next-wave gaps
 
@@ -50,8 +54,10 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 3. **Sketches** — intentional teaching façades (`*-sketch*`, host-sim, toy parsers). Keep labeled; promote selected ones when needed (TLS pinning, real OTel exporters, fuzz CI, KMP depth, Flutter crash/symbolication).
 4. **Ops façades vs real exporters** — observability / fuzz / secret-manager labs remain in-process on thinner tracks (see `GAPS_REVIEW.md`).
 
-## Verify (crypto ECC)
+## Verify
 
 ```bash
 cd mastercoder/crypto && cargo test --workspace --lib
+cd mastercoder/ios && make test
+cd mastercoder/android && make test
 ```
