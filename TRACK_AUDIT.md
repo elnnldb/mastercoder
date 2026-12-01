@@ -78,17 +78,21 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `engineering/health-monitoring/` | **NEW** Health & monitoring (17 modules, Rust): liveness/readiness/startup → deps → metrics IR → Prom text → SLI/SLO/burn → alerts → cardinality/staleness → conformance. |
 | `networks/socket-programming/` | **NEW** Berkeley/POSIX socket programming (16 modules, C): API map → sockaddr → listen/accept/connect → partial I/O → nonblock/select/poll → options → UDP/Unix → shutdown → getaddrinfo → accept caps.
 | `security/sca-oss-risk/` | **NEW** Black Duck–class SCA/OSS risk product core (17 modules, Rust): lockfile inventory → PURL → license policy → CVE range match → snippet KB sketch → CycloneDX → CI gate → container/AI/ASPM → release report. **No exploits / license piracy.** |
+| `engineering/web2/` | **NEW** Web2 platform (14 modules, Rust): origin/SameSite → cookies/sessions → CSRF/CORS → REST/cache/ETag → SPA auth → rate/upload/headers → delivery. |
+| `security/blockchain/` | **NEW** Blockchain fundamentals (14 modules, Rust): hash-link/Merkle → PoW/PoS sketches → UTXO/account → sig gate → fees/reorg/light client/bridge caps. **No mainnet keys.** |
+| `security/smart-contracts/` | **NEW** Smart contracts / EVM façades (14 modules, Rust): ABI/calldata/storage → msg.sender → CEI/reentrancy → ERC-20 invariants → proxy admin. **Defensive only — no exploit kits.** |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **61/61** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **69/69** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
 - Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
 
 1. **Capstones mostly BRIEF-only** — runnable harnesses exist on select tracks; most BRIEFs still placeholder.
 2. **Sketches** — **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
-3. **Wave E (2026-12-01):** closed residual curriculum gaps — eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh modules + new tracks `data/ledger-payments`, `engineering/chaos-load`, `engineering/ml-cv`, `systems/windows-sysprog` — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (**65** tracks).
+3. **Wave E (2026-12-01):** closed residual curriculum gaps — eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh + ledger/chaos/ML-CV/Windows — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
+4. **Wave F (2026-12-01):** Web2 + blockchain + smart-contracts tracks — **69** tracks.
 
 ## Verify
 

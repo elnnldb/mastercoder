@@ -1,0 +1,30 @@
+# Progress
+
+- [ ] `00-01` blockchain-mindset
+- [ ] `00-02` blockchain-mindset
+- [ ] `01-01` hash-link-block
+- [ ] `01-02` hash-link-block
+- [ ] `02-01` merkle-tx-root
+- [ ] `02-02` merkle-tx-root
+- [ ] `03-01` pow-difficulty-sketch
+- [ ] `03-02` pow-difficulty-sketch
+- [ ] `04-01` pos-stake-weight-sketch
+- [ ] `04-02` pos-stake-weight-sketch
+- [ ] `05-01` utxo-spend-rules
+- [ ] `05-02` utxo-spend-rules
+- [ ] `06-01` account-nonce-model
+- [ ] `06-02` account-nonce-model
+- [ ] `07-01` tx-signature-gate
+- [ ] `07-02` tx-signature-gate
+- [ ] `08-01` wallet-address-format
+- [ ] `08-02` wallet-address-format
+- [ ] `09-01` mempool-fee-priority
+- [ ] `09-02` mempool-fee-priority
+- [ ] `10-01` reorg-depth-policy
+- [ ] `10-02` reorg-depth-policy
+- [ ] `11-01` light-client-header
+- [ ] `11-02` light-client-header
+- [ ] `12-01` bridge-message-cap
+- [ ] `12-02` bridge-message-cap
+- [ ] `13-01` delivery-chain-gate
+- [ ] `13-02` delivery-chain-gate

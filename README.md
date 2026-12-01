@@ -17,8 +17,8 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
-| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
 ### Track focus (at a glance)
@@ -91,6 +91,9 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Chaos & load | [`engineering/chaos-load/`](./engineering/chaos-load/) | Rust | Load profiles → fault inject → bulkhead/retry → soak gates |
 | Classical ML & CV | [`engineering/ml-cv/`](./engineering/ml-cv/) | Rust | Metrics → linear/k-means → image/NMS → model card |
 | Windows sysprog (façades) | [`systems/windows-sysprog/`](./systems/windows-sysprog/) | Rust | HANDLE/path/ACL/job/PE host sketches |
+| Web2 platform | [`engineering/web2/`](./engineering/web2/) | Rust | Origin/cookies/sessions → CSRF/CORS → REST/cache → SPA auth → headers |
+| Blockchain fundamentals | [`security/blockchain/`](./security/blockchain/) | Rust | Hash-link/Merkle → PoW/PoS → UTXO/account → fees/reorg — no mainnet keys |
+| Smart contracts (EVM façades) | [`security/smart-contracts/`](./security/smart-contracts/) | Rust | ABI/storage → CEI/reentrancy → ERC-20 invariants → proxy admin — defensive |
 
 ## Quick start
 
@@ -166,6 +169,9 @@ cd data/ledger-payments && cargo test --workspace --lib
 cd engineering/chaos-load && cargo test --workspace --lib
 cd engineering/ml-cv && cargo test --workspace --lib
 cd systems/windows-sysprog && cargo test --workspace --lib
+cd engineering/web2 && cargo test --workspace --lib
+cd security/blockchain && cargo test --workspace --lib
+cd security/smart-contracts && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

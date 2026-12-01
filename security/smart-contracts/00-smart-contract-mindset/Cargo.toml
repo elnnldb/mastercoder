@@ -1,0 +1,8 @@
+[package]
+name = "m00_smart_contract_mindset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

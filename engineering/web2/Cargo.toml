@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-web2-mindset",
+    "01-origin-same-site",
+    "02-cookie-jar-policy",
+    "03-session-store",
+    "04-csrf-token-gate",
+    "05-cors-preflight",
+    "06-rest-resource-verbs",
+    "07-cache-control-headers",
+    "08-etag-conditional",
+    "09-spa-auth-redirect",
+    "10-rate-limit-edge",
+    "11-upload-size-cap",
+    "12-security-headers",
+    "13-delivery-web2-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

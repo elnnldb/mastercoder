@@ -1,0 +1,30 @@
+# Progress
+
+- [ ] `00-01` smart-contract-mindset
+- [ ] `00-02` smart-contract-mindset
+- [ ] `01-01` abi-selector
+- [ ] `01-02` abi-selector
+- [ ] `02-01` calldata-decode-sketch
+- [ ] `02-02` calldata-decode-sketch
+- [ ] `03-01` storage-slot-map
+- [ ] `03-02` storage-slot-map
+- [ ] `04-01` msg-sender-auth
+- [ ] `04-02` msg-sender-auth
+- [ ] `05-01` reentrancy-guard
+- [ ] `05-02` reentrancy-guard
+- [ ] `06-01` checks-effects-interactions
+- [ ] `06-02` checks-effects-interactions
+- [ ] `07-01` erc20-transfer-invariants
+- [ ] `07-02` erc20-transfer-invariants
+- [ ] `08-01` erc20-allowance
+- [ ] `08-02` erc20-allowance
+- [ ] `09-01` gas-stipend-cap
+- [ ] `09-02` gas-stipend-cap
+- [ ] `10-01` event-log-topics
+- [ ] `10-02` event-log-topics
+- [ ] `11-01` upgrade-proxy-admin
+- [ ] `11-02` upgrade-proxy-admin
+- [ ] `12-01` invariant-test-harness
+- [ ] `12-02` invariant-test-harness
+- [ ] `13-01` delivery-contract-gate
+- [ ] `13-02` delivery-contract-gate

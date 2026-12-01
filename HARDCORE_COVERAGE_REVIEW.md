@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **66** (Wave E).
+Review date: **2026-12-01**. Tracks audited: **69** (Wave F).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
 
@@ -8,12 +8,12 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 
 | Metric | Value |
 |--------|------:|
-| Tracks | **65** |
-| Structural **HARDCORE** bar | **66/66** (Wave E added 4 tracks; prior spine intact) |
+| Tracks | **69** |
+| Structural **HARDCORE** bar | **69/69** (Wave F: Web2 + blockchain + smart-contracts) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
-| Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics |
-| Runnable capstone harness crates | 24 |
+| Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts |
+| Runnable capstone harness crates | 27 |
 
 ### Hardcore bar
 
@@ -56,14 +56,18 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `data/data-formats/` | 23 | 51 | 23/23 | 23/23 | 48 | 0 | 0 | **HARDCORE** |
 | `data/data-systems/` | 19 | 39 | 19/19 | 19/19 | 46 | 0 | 0 | **HARDCORE** |
 | `data/fast-query-parsers/` | 17 | 34 | 17/17 | 17/17 | 62 | 0 | 6 | **HARDCORE** |
+| `data/ledger-payments/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `data/schema-codegen/` | 16 | 32 | 16/16 | 16/16 | 54 | 0 | 0 | **HARDCORE** |
 | `data/sql-rdbms/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
+| `engineering/chaos-load/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `engineering/cicd-supply-chain/` | 16 | 32 | 16/16 | 16/16 | 42 | 0 | 0 | **HARDCORE** |
 | `engineering/health-monitoring/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 6 | **HARDCORE** |
 | `engineering/llm-ai/` | 18 | 36 | 18/18 | 18/18 | 38 | 1 | 1 | **HARDCORE** |
+| `engineering/ml-cv/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `engineering/sdk-libraries/` | 17 | 34 | 17/17 | 17/17 | 57 | 0 | 0 | **HARDCORE** |
 | `engineering/se-arch/` | 17 | 34 | 17/17 | 17/17 | 49 | 0 | 0 | **HARDCORE** |
 | `engineering/unified-logging/` | 17 | 34 | 17/17 | 17/17 | 44 | 0 | 0 | **HARDCORE** |
+| `engineering/web2/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `games/game-dev/` | 18 | 36 | 18/18 | 18/18 | 38 | 2 | 1 | **HARDCORE** |
 | `iot/iot-ot/` | 18 | 36 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
 | `languages/c/` | 20 | 162 | 20/20 | 20/20 | 36 | 5 | 0 | **HARDCORE** |
@@ -89,11 +93,13 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `networks/ip-services/` | 16 | 32 | 16/16 | 16/16 | 40 | 1 | 0 | **HARDCORE** |
 | `networks/messaging/` | 16 | 32 | 16/16 | 16/16 | 39 | 1 | 0 | **HARDCORE** |
 | `networks/messaging-ext/` | 17 | 34 | 17/17 | 17/17 | 38 | 1 | 0 | **HARDCORE** |
-| `networks/networking/` | 19 | 152 | 19/19 | 19/19 | 56 | 0 | 0 | **HARDCORE** |
+| `networks/networking/` | 26 | 208 | 26/26 | 26/26 | 56 | 0 | 0 | **HARDCORE** |
 | `networks/protocols/` | 17 | 136 | 17/17 | 17/17 | 51 | 0 | 0 | **HARDCORE** |
+| `networks/socket-programming/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
 | `networks/webrtc/` | 16 | 32 | 16/16 | 16/16 | 43 | 0 | 0 | **HARDCORE** |
 | `networks/wireless/` | 14 | 112 | 14/14 | 14/14 | 38 | 1 | 0 | **HARDCORE** |
 | `security/appsec-assessment/` | 20 | 41 | 20/20 | 20/20 | 51 | 0 | 0 | **HARDCORE** |
+| `security/blockchain/` | 14 | 28 | 14/14 | 14/14 | 40 | 0 | 1 | **HARDCORE** |
 | `security/controls/` | 18 | 36 | 18/18 | 18/18 | 49 | 0 | 0 | **HARDCORE** |
 | `security/crypto/` | 21 | 42 | 21/21 | 21/21 | 48 | 0 | 0 | **HARDCORE** |
 | `security/digital-forensics/` | 18 | 36 | 18/18 | 18/18 | 41 | 0 | 1 | **HARDCORE** |
@@ -105,6 +111,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `security/sca-oss-risk/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 0 | **HARDCORE** |
 | `security/secrets-hsm/` | 17 | 34 | 17/17 | 17/17 | 39 | 1 | 0 | **HARDCORE** |
 | `security/secure-sdlc/` | 17 | 34 | 17/17 | 17/17 | 49 | 0 | 0 | **HARDCORE** |
+| `security/smart-contracts/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `security/va-assessment/` | 17 | 34 | 17/17 | 17/17 | 41 | 0 | 0 | **HARDCORE** |
 | `systems/assembly/` | 16 | 146 | 16/16 | 16/16 | 49 | 0 | 0 | **HARDCORE** |
 | `systems/binary/` | 16 | 136 | 16/16 | 16/16 | 53 | 0 | 0 | **HARDCORE** |
@@ -113,6 +120,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `systems/embedded/` | 17 | 136 | 17/17 | 17/17 | 56 | 0 | 0 | **HARDCORE** |
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
+| `systems/windows-sysprog/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 
 ## TCP/IP depth (networking)
 
@@ -135,6 +143,14 @@ Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 mo
 | Chaos / load | **new** [`engineering/chaos-load/`](./engineering/chaos-load/) |
 | Classical ML / CV | **new** [`engineering/ml-cv/`](./engineering/ml-cv/) |
 | Windows sysprog | **new** [`systems/windows-sysprog/`](./systems/windows-sysprog/) |
+
+## Wave F remediation (Web2 / chain / contracts)
+
+| Track | Focus |
+|-------|--------|
+| [`engineering/web2/`](./engineering/web2/) | Origin/cookies/sessions/CSRF/CORS/REST/cache/SPA/rate/headers (14 mods + csrf-gate harness) |
+| [`security/blockchain/`](./security/blockchain/) | Hash-link/Merkle/PoW/PoS/UTXO/account/fees/reorg — no mainnet keys (14 mods + hash-link harness) |
+| [`security/smart-contracts/`](./security/smart-contracts/) | ABI/CEI/reentrancy/ERC-20/proxy — defensive façades only (14 mods + erc20-invariant harness) |
 
 ## Residual (honest — not curriculum holes)
 

@@ -1,0 +1,30 @@
+# Progress
+
+- [ ] `00-01` web2-mindset
+- [ ] `00-02` web2-mindset
+- [ ] `01-01` origin-same-site
+- [ ] `01-02` origin-same-site
+- [ ] `02-01` cookie-jar-policy
+- [ ] `02-02` cookie-jar-policy
+- [ ] `03-01` session-store
+- [ ] `03-02` session-store
+- [ ] `04-01` csrf-token-gate
+- [ ] `04-02` csrf-token-gate
+- [ ] `05-01` cors-preflight
+- [ ] `05-02` cors-preflight
+- [ ] `06-01` rest-resource-verbs
+- [ ] `06-02` rest-resource-verbs
+- [ ] `07-01` cache-control-headers
+- [ ] `07-02` cache-control-headers
+- [ ] `08-01` etag-conditional
+- [ ] `08-02` etag-conditional
+- [ ] `09-01` spa-auth-redirect
+- [ ] `09-02` spa-auth-redirect
+- [ ] `10-01` rate-limit-edge
+- [ ] `10-02` rate-limit-edge
+- [ ] `11-01` upload-size-cap
+- [ ] `11-02` upload-size-cap
+- [ ] `12-01` security-headers
+- [ ] `12-02` security-headers
+- [ ] `13-01` delivery-web2-gate
+- [ ] `13-02` delivery-web2-gate

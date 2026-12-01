@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-blockchain-mindset",
+    "01-hash-link-block",
+    "02-merkle-tx-root",
+    "03-pow-difficulty-sketch",
+    "04-pos-stake-weight-sketch",
+    "05-utxo-spend-rules",
+    "06-account-nonce-model",
+    "07-tx-signature-gate",
+    "08-wallet-address-format",
+    "09-mempool-fee-priority",
+    "10-reorg-depth-policy",
+    "11-light-client-header",
+    "12-bridge-message-cap",
+    "13-delivery-chain-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

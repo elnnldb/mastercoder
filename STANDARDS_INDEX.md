@@ -95,5 +95,8 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Windows sysprog (façades) | Win32 conceptual docs; PE/COFF; ACL/SID; path limits — host sketches | [`systems/windows-sysprog/REFERENCES.md`](./systems/windows-sysprog/REFERENCES.md) |
 | Socket programming | POSIX.1 sockets/poll/getaddrinfo; RFC 3493; Stevens UNP | [`networks/socket-programming/REFERENCES.md`](./networks/socket-programming/REFERENCES.md) |
 | Networking / TCP/IP (deep) | RFC 791/8200; RFC 9293; RFC 5681; RFC 1191/8201; RFC 7323 | [`networks/networking/REFERENCES.md`](./networks/networking/REFERENCES.md) |
+| Web2 platform | RFC 6454 Origin; RFC 6265bis cookies; RFC 9110/9111; Fetch CORS; OWASP CSRF/Secure Headers | [`engineering/web2/REFERENCES.md`](./engineering/web2/REFERENCES.md) |
+| Blockchain fundamentals | Hash chaining / Merkle; Bitcoin/Ethereum conceptual models; NIST hash; fee/reorg practice — no mainnet keys | [`security/blockchain/REFERENCES.md`](./security/blockchain/REFERENCES.md) |
+| Smart contracts (EVM façades) | Solidity ABI/storage; EIP-20; EIP-1967 proxy; CEI/reentrancy patterns — defensive host façades | [`security/smart-contracts/REFERENCES.md`](./security/smart-contracts/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

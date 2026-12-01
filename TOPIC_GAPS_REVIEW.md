@@ -82,7 +82,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md), [`PRODUCTION_REVIEW.md`](./PRO
 1. **Most capstones still BRIEF-only** — expand harnesses when needed.
 2. **Façades remain façades** — labeled, but still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
 
-Wave E closed prior “optional” curriculum holes (ledger, chaos/load, ML/CV, Windows façades, eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh) — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
+Wave E closed prior “optional” curriculum holes (ledger, chaos/load, ML/CV, Windows façades, eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh). Wave F added Web2, blockchain, and smart-contracts — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
 
 ---
 
@@ -90,10 +90,10 @@ Wave E closed prior “optional” curriculum holes (ledger, chaos/load, ML/CV, 
 
 | Metric | Count |
 |--------|------:|
-| Tracks | **65** |
+| Tracks | **69** |
 | `LESSON.md` with ASCII `## Diagram` | 100% |
 | Mermaid in LESSONs | 0 |
 | FIDELITY banners on `*sketch*` modules | 100% |
-| Runnable capstone crates | select tracks (incl. new Wave E harnesses) |
+| Runnable capstone crates | select tracks (incl. Wave E/F harnesses) |
 
 Hub: [`README.md`](./README.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`TRACK_AUDIT.md`](./TRACK_AUDIT.md)

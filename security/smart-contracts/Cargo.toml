@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-smart-contract-mindset",
+    "01-abi-selector",
+    "02-calldata-decode-sketch",
+    "03-storage-slot-map",
+    "04-msg-sender-auth",
+    "05-reentrancy-guard",
+    "06-checks-effects-interactions",
+    "07-erc20-transfer-invariants",
+    "08-erc20-allowance",
+    "09-gas-stipend-cap",
+    "10-event-log-topics",
+    "11-upgrade-proxy-admin",
+    "12-invariant-test-harness",
+    "13-delivery-contract-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

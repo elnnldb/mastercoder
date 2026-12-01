@@ -1,0 +1,8 @@
+[package]
+name = "m09_spa_auth_redirect"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"
