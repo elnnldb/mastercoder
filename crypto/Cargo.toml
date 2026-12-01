@@ -17,6 +17,10 @@ members = [
     "13-production-issues",
     "14-secure-protocols",
     "15-kms-envelope",
+    "16-ecdsa-p256",
+    "17-ed25519",
+    "18-x25519-ecdh",
+    "19-ecc-threat-model",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

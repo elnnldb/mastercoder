@@ -1,0 +1,57 @@
+# MasterCoder — track audit (28 tracks)
+
+Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
+
+## CRITICAL — crypto ECC
+
+**Was:** applied-crypto track stopped at KMS envelope (00–15); **no production ECC**
+(ECDSA / Ed25519 / X25519) despite being the usual signature + ECDH path.
+
+**Now filled:** `crypto/16-ecdsa-p256`, `17-ed25519`, `18-x25519-ecdh`, `19-ecc-threat-model`
+— complete labs + `#[cfg(test)]`, correct-use via `ring` only (no DIY curve math).
+
+## Per-track status
+
+| Track | Status |
+|-------|--------|
+| `js/` | Strong LTHW spine (23 modules). **LTHW.md added.** Capstones BRIEF-only. |
+| `rust/` | Deep language + production (22). LTHW present. Capstones BRIEF-only. |
+| `ds/` | Full DSA Rust track (19). Many short templated LESSONs. Capstones BRIEF-only. |
+| `dart/` | Deep Dart track (20). **LTHW.md added.** Capstones BRIEF-only. |
+| `flutter/` | Deep UI/architecture (20). LTHW present. Capstones BRIEF-only. |
+| `c/` | Deep systems C (20). LTHW present. Some short LESSONs. Capstones BRIEF-only. |
+| `cpp/` | Deep modern C++ (19). LTHW present. Capstones BRIEF-only. |
+| `java/` | JVM → delivery (18). **LTHW.md added.** Capstones BRIEF-only. |
+| `kotlin/` | Null → coroutines → delivery (17). **LTHW.md added.** Capstones BRIEF-only. |
+| `python/` | Data model → async → ops (20). LTHW present. Capstones BRIEF-only. |
+| `perl/` | Full ops/scripting track (15). LTHW present. Capstones BRIEF-only. |
+| `shell/` | POSIX/Bash ops (14). LTHW present. Capstones BRIEF-only. |
+| `zig/` | Comptime → resilience (15). LTHW present. Capstones BRIEF-only. |
+| `swift/` | Optionals → concurrency (16). LTHW present. Capstones BRIEF-only. |
+| `embedded/` | Host-sim HAL track (17). Short LESSONs common. Capstones BRIEF-only. |
+| `wireless/` | NFC/BLE/Wi-Fi host-sim (14). Short LESSONs; several sketches. Capstones BRIEF-only. |
+| `binary/` | Bits → formats → parsers (16). Short LESSONs; sketch modules. Capstones BRIEF-only. |
+| `sysprog/` | Unix sysprog (17). Sketch-heavy reactor/IPC. Capstones BRIEF-only. |
+| `crypto/` | **00–19 complete** (ECC CRITICAL filled). Rust/`ring`. Capstones BRIEF-only. |
+| `data-systems/` | Messaging → HA (18). Sketch modules present. Capstones BRIEF-only. |
+| `iot-ot/` | Edge/OT (18). Several sketches. Capstones BRIEF-only. |
+| `security/` | Defensive SDL (18). Some sketches. Capstones BRIEF-only. |
+| `data-formats/` | Streams → ASN.1 (17). Sketch modules. Capstones BRIEF-only. |
+| `networking/` | Packets → PCAP (17). Short LESSONs; sketches. Capstones BRIEF-only. |
+| `re-debug/` | Debug + educational RE (16). Short LESSONs; sketches. Capstones BRIEF-only. |
+| `se-arch/` | ADRs → platforms (16). Some sketches. Capstones BRIEF-only. |
+| `compute/` | Mem/IO/CPU/GPU sims (16). Some sketches. Capstones BRIEF-only. |
+| `protocols/` | App-layer frames (16). Short LESSONs; sketch modules. Capstones BRIEF-only. |
+
+## Remaining next-wave gaps
+
+1. **Templated / short `LESSON.md`** — deepen on 2-lab / C-domain tracks (`binary`, `networking`, `protocols`, `re-debug`, `wireless`, `embedded`, `ds`, parts of `c`) toward JS/Dart depth.
+2. **Capstones BRIEF-only** — all tracks: `projects/*/BRIEF.md` without starter harnesses.
+3. **Sketches** — intentional teaching façades (`*-sketch*`, host-sim, toy parsers). Keep labeled; promote selected ones when needed (TLS pinning, real OTel exporters, fuzz CI, KMP depth, Flutter crash/symbolication).
+4. **Ops façades vs real exporters** — observability / fuzz / secret-manager labs remain in-process on thinner tracks (see `GAPS_REVIEW.md`).
+
+## Verify (crypto ECC)
+
+```bash
+cd mastercoder/crypto && cargo test --workspace --lib
+```

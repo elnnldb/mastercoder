@@ -237,6 +237,34 @@ dependencies = [
 ]
 
 [[package]]
+name = "m16_ecdsa_p256"
+version = "0.1.0"
+dependencies = [
+ "ring",
+]
+
+[[package]]
+name = "m17_ed25519"
+version = "0.1.0"
+dependencies = [
+ "ring",
+]
+
+[[package]]
+name = "m18_x25519_ecdh"
+version = "0.1.0"
+dependencies = [
+ "ring",
+]
+
+[[package]]
+name = "m19_ecc_threat_model"
+version = "0.1.0"
+dependencies = [
+ "ring",
+]
+
+[[package]]
 name = "opaque-debug"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"

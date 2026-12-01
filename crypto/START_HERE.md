@@ -30,6 +30,7 @@ make lab 00-01
 00–04   threat model, hash, MAC, KDF, RNG
 05–09   AEAD, nonce misuse, sign/verify, PKI, TLS model
 10–15   lifecycle, side channels, XP, production, protocols, KMS
+16–19   ECC correct-use: ECDSA P-256, Ed25519, X25519+HKDF, threat model
 projects/  proof
 ```
 

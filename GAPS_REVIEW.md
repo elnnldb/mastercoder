@@ -50,6 +50,9 @@ ops-facing runtime (signals, drain, observability, resilience beyond retry, fuzz
 4. `ds/19-concurrent-probabilistic`, Flutter crash/symbolication module, KMP depth.
 5. Expand templated `LESSON.md` files on 2-lab tracks toward JS/Dart depth.
 
+**Update 2026-12-01:** CRITICAL crypto ECC gap filled (`16`–`19` via `ring`). See [`TRACK_AUDIT.md`](./TRACK_AUDIT.md).
+Missing `LEARN_THE_HARD_WAY.md` added for `js/`, `dart/`, `java/`, `kotlin/`.
+
 ## Cross-cutting themes now covered
 
 - Graceful shutdown / cancel / drain

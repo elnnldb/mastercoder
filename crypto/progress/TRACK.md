@@ -66,6 +66,22 @@ Mark `[x]` when green **and** you can explain without looking.
 - [ ] 15-01 Envelope wrap
 - [ ] 15-02 DEK unwrap flow
 
+## 16 — ECDSA P-256 (`ring`)
+- [ ] 16-01 P-256 keygen + pubkey export
+- [ ] 16-02 P-256 sign / verify
+
+## 17 — Ed25519 (`ring`)
+- [ ] 17-01 Ed25519 keygen + pubkey export
+- [ ] 17-02 Ed25519 sign / verify
+
+## 18 — X25519 ECDH + HKDF (`ring`)
+- [ ] 18-01 X25519 ephemeral agreement
+- [ ] 18-02 HKDF derive from shared secret
+
+## 19 — ECC threat model
+- [ ] 19-01 Curve choice matrix
+- [ ] 19-02 Pubkey checklist + misuse awareness
+
 ## Capstones
 - [ ] password-vault-kdf
 - [ ] signed-manifest

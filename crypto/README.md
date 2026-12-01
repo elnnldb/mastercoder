@@ -39,6 +39,10 @@ make lab 00                 # whole module
 | 13 | [Production issues](./13-production-issues/) | Keys in logs, RNG fail, clock skew |
 | 14 | [Secure protocol design](./14-secure-protocols/) | Transcript hash; domain separation |
 | 15 | [HSM / KMS sketch](./15-kms-envelope/) | Envelope encryption |
+| 16 | [ECDSA P-256](./16-ecdsa-p256/) | Sign/verify via `ring` (no DIY curves) |
+| 17 | [Ed25519](./17-ed25519/) | Sign/verify via `ring` |
+| 18 | [X25519 ECDH](./18-x25519-ecdh/) | Agreement + HKDF session derive |
+| 19 | [ECC threat model](./19-ecc-threat-model/) | Curve matrix; pubkey/nonce awareness |
 
 ## Capstones
 
@@ -48,5 +52,7 @@ See [`projects/`](./projects/).
 
 - Correct use > clever crypto. Prefer `ring` / OS TLS for real systems.
 - Teaching ciphers are labeled **NOT FOR PROD** and use tiny parameters.
+- Never implement custom ECC curve math for production claims — use `ring`.
 - Never log secrets. Scope keys tightly.
 - Constant-time compare for authenticators — not `==`.
+- Always HKDF (or equivalent) after ECDH; never reuse ECDSA nonces.

@@ -24,7 +24,7 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Wireless (NFC/BLE/Wi-Fi) | [`wireless/`](./wireless/) | C | RF → NFC/SE → BLE → 802.11 → coex |
 | Binary | [`binary/`](./binary/) | C | Bitwise → ELF/PE/Mach-O → parsers |
 | Unix system programming | [`sysprog/`](./sysprog/) | C | fork → IPC → portable reactor |
-| Applied cryptography | [`crypto/`](./crypto/) | Rust | Correct-use: KDF → AEAD → keys → KMS |
+| Applied cryptography | [`crypto/`](./crypto/) | Rust | Correct-use: KDF → AEAD → ECC (`ring`) → keys → KMS |
 | Data systems | [`data-systems/`](./data-systems/) | Rust | Messaging → cache → vectors → HA |
 | IoT + OT | [`iot-ot/`](./iot-ot/) | Rust | MQTT/edge → PLC/Modbus → safety → fleet |
 | Security (defensive) | [`security/`](./security/) | Rust | Threat model → SDL → auth → privacy → IR |
@@ -73,4 +73,4 @@ cd data-formats && cargo test --workspace --lib
 
 Each folder is self-contained — see its `START_HERE.md`.
 
-Gap review: [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
+Gap review: [`GAPS_REVIEW.md`](./GAPS_REVIEW.md). Track audit: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md).
