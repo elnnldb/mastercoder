@@ -21,6 +21,10 @@ declare -A PKG=(
   [14]="m14_production_partial_messages"
   [15]="m15_security_parser_dos"
   [16]="m16_delivery_schema_registry_sketch"
+  [17]="m17_asn1_encoding_rules_map"
+  [18]="m18_asn1_cer_canonical"
+  [19]="m19_asn1_oer_coer"
+  [20]="m20_asn1_per_aligned"
 )
 
 if [[ "${1:-}" == "--list" ]]; then

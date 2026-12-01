@@ -27,10 +27,14 @@ make lab 00
 
 ```
 00–05   streams, framing, JSON, protobuf floor
-06–11   ASN.1, CSV, evolution, zero-copy, backpressure
+06–07   ASN.1 BER TLV + DER strict
+08–11   CSV, evolution, zero-copy, backpressure
 12–16   fuzz, goldens, partial msgs, DoS limits, registry
+17–20   ASN.1 rules map, CER, OER/COER, PER/UPER
 projects/  proof
 ```
+
+ASN.1 encoding-rules overview: [ASN1_ENCODING.md](./ASN1_ENCODING.md).
 
 ## Next action
 

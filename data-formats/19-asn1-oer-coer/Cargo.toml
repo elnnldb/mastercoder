@@ -1,0 +1,8 @@
+[package]
+name = "m19_asn1_oer_coer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

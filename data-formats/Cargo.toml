@@ -18,6 +18,10 @@ members = [
     "14-production-partial-messages",
     "15-security-parser-dos",
     "16-delivery-schema-registry-sketch",
+    "17-asn1-encoding-rules-map",
+    "18-asn1-cer-canonical",
+    "19-asn1-oer-coer",
+    "20-asn1-per-aligned",
 ]
 
 [workspace.package]

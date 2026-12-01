@@ -49,7 +49,7 @@ Every domain track also has [`REFERENCES.md`](./networking/REFERENCES.md) at its
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`sysprog/REFERENCES.md`](./sysprog/REFERENCES.md) |
 | Compute | IEEE 754, Khronos Vulkan/OpenCL | [`compute/REFERENCES.md`](./compute/REFERENCES.md) |
 | RE & debug | DWARF, System V AMD64 ABI | [`re-debug/REFERENCES.md`](./re-debug/REFERENCES.md) |
-| Data formats | RFC 8259 JSON, 4180 CSV; X.680/X.690 ASN.1 | [`data-formats/REFERENCES.md`](./data-formats/REFERENCES.md) |
+| Data formats | RFC 8259 JSON, 4180 CSV; X.680/X.690 ASN.1 BER/CER/DER; X.691 PER; X.693 XER; X.696 OER/COER; X.697 JER — see also [`data-formats/ASN1_ENCODING.md`](./data-formats/ASN1_ENCODING.md) | [`data-formats/REFERENCES.md`](./data-formats/REFERENCES.md) |
 | IoT + OT | OASIS MQTT; Modbus; OPC UA / IEC 62541; IEC 62443 | [`iot-ot/REFERENCES.md`](./iot-ot/REFERENCES.md) |
 | Crypto | FIPS 180-4/186-5/198-1; RFC 5869/7748/8032/8446; NIST SP 800-186 | [`crypto/REFERENCES.md`](./crypto/REFERENCES.md) |
 | Security | OWASP ASVS/Top 10; NIST SSDF SP 800-218; CWE | [`security/REFERENCES.md`](./security/REFERENCES.md) |

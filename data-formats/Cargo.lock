@@ -69,3 +69,19 @@ version = "0.1.0"
 [[package]]
 name = "m16_delivery_schema_registry_sketch"
 version = "0.1.0"
+
+[[package]]
+name = "m17_asn1_encoding_rules_map"
+version = "0.1.0"
+
+[[package]]
+name = "m18_asn1_cer_canonical"
+version = "0.1.0"
+
+[[package]]
+name = "m19_asn1_oer_coer"
+version = "0.1.0"
+
+[[package]]
+name = "m20_asn1_per_aligned"
+version = "0.1.0"

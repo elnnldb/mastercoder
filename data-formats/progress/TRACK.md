@@ -29,10 +29,14 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 06 — ASN.1 BER TLV
 - [ ] 06-01 Parse BER TLV
 - [ ] 06-02 Nested SEQUENCE walk
+- [ ] 06-03 Tag class decode
+- [ ] 06-04 Indefinite length walk
 
 ## 07 — ASN.1 DER strict
 - [ ] 07-01 Reject indefinite length
 - [ ] 07-02 Enforce shortest DER length
+- [ ] 07-03 INTEGER minimal form
+- [ ] 07-04 SET OF sorted check
 
 ## 08 — CSV edge cases
 - [ ] 08-01 Quoted CSV fields
@@ -69,6 +73,23 @@ Mark `[x]` when green **and** you can explain without looking.
 ## 16 — Schema registry sketch
 - [ ] 16-01 Schema id lookup
 - [ ] 16-02 Compat check on register
+
+## 17 — ASN.1 encoding rules map
+- [ ] 17-01 Rules catalog
+- [ ] 17-02 Pick rule for use-case
+
+## 18 — ASN.1 CER canonical
+- [ ] 18-01 CER vs DER forms
+- [ ] 18-02 CER string fragments
+
+## 19 — ASN.1 OER / COER
+- [ ] 19-01 OER fixed vs variable
+- [ ] 19-02 COER canonical checks
+- [ ] 19-03 OPTIONAL presence bitmap
+
+## 20 — ASN.1 PER / UPER
+- [ ] 20-01 OPTIONAL preamble bits
+- [ ] 20-02 Constrained INTEGER bits
 
 ## Capstones
 - [ ] length-prefix-codec
