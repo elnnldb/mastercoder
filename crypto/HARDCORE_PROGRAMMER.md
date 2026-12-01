@@ -1,8 +1,9 @@
-# Hardcore programmer alignment — Crypto
+# Hardcore programmer alignment — Crypto (Rust)
 
 Not “implement AES.” **Ship systems that use crypto correctly** — threat models,
 primitive selection, nonce discipline, KDFs, AEAD, key lifecycle, side-channel
-awareness, and envelope encryption with KMS/HSM mental models.
+awareness, and envelope encryption with KMS/HSM mental models. Labs are Rust
+(`ring` + light crates); teaching stubs are labeled **NOT FOR PROD**.
 
 | Hardcore trait | How this track trains it |
 |----------------|--------------------------|

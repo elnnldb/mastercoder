@@ -1,0 +1,11 @@
+[package]
+name = "m03_kdf"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+ring = { workspace = true }
+scrypt = { workspace = true }
+subtle = { workspace = true }

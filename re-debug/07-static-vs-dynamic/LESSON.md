@@ -1,0 +1,17 @@
+# 07 — Static vs dynamic
+
+Static vs dynamic.
+
+## Labs
+
+- `07-01` — Static reachability
+- `07-02` — Dynamic coverage
+
+```bash
+make lab ID=07-01
+```
+
+## Checkpoint
+
+1. CFG reachability?
+2. Coverage bitmap?

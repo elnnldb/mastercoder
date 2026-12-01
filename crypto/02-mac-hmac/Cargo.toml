@@ -1,0 +1,9 @@
+[package]
+name = "m02_mac_hmac"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+ring = { workspace = true }

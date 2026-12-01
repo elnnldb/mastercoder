@@ -6,7 +6,7 @@ Seal/open files via AEAD interface with unique nonces.
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] No production crypto inventions without warnings
 - [ ] Secrets never logged
 

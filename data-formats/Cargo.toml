@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-streaming-mindset",
+    "01-framing-length-prefix",
+    "02-json-tokenizer",
+    "03-json-dom-vs-sax",
+    "04-protobuf-wire-types",
+    "05-protobuf-decode-sketch",
+    "06-asn1-ber-tlv",
+    "07-asn1-der-strict",
+    "08-csv-edge-cases",
+    "09-schema-evolution",
+    "10-zero-copy-views",
+    "11-backpressure-parsers",
+    "12-fuzz-reject-garbage",
+    "13-xp-golden-vectors",
+    "14-production-partial-messages",
+    "15-security-parser-dos",
+    "16-delivery-schema-registry-sketch",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.dataformats]
+description = "Hardcore data formats / streaming parsers track"

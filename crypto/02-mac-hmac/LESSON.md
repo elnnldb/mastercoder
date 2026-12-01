@@ -8,16 +8,16 @@ HMAC provides authenticity with a key; compare in constant time.
 
 ## Rules that matter
 
-1. hmac.compare_digest.
-2. Prefer vetted libraries for production crypto.
-3. Teaching stubs carry **NOT FOR PROD** warnings — treat them as mental models.
+1. Verify tags with constant-time compare (`ring::constant_time`).
+2. Prefer vetted libraries for production.
+3. Teaching stubs carry **NOT FOR PROD** warnings.
 
 ## Labs
 
-- `02-01` / `02-02` — see files in this folder
+- `02-01` / `02-02` — see `src/lab_*.rs`
 
 ```bash
-make lab 02
+make lab 02-01
 ```
 
 ## Lab protocol

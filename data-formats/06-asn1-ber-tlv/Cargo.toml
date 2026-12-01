@@ -1,0 +1,8 @@
+[package]
+name = "m06_asn1_ber_tlv"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

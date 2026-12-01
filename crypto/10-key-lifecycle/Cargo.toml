@@ -1,0 +1,10 @@
+[package]
+name = "m10_key_lifecycle"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+ring = { workspace = true }
+subtle = { workspace = true }

@@ -1,0 +1,8 @@
+[package]
+name = "m02_json_tokenizer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -1,0 +1,8 @@
+[package]
+name = "m10_zero_copy_views"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

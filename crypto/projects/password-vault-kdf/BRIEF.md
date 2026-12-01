@@ -6,7 +6,7 @@ Derive verifier with scrypt/PBKDF2; never store raw passwords.
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] No production crypto inventions without warnings
 - [ ] Secrets never logged
 

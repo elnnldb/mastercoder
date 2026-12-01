@@ -1,0 +1,17 @@
+# 03 — UDP / TCP segments
+
+UDP / TCP segments.
+
+## Labs
+
+- `03-01` — UDP header parse
+- `03-02` — TCP flags + seq
+
+```bash
+make lab ID=03-01
+```
+
+## Checkpoint
+
+1. UDP header size?
+2. Which bits are SYN+ACK?

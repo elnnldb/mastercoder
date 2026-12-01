@@ -1,0 +1,10 @@
+[package]
+name = "m15_kms_envelope"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+m05_aead = { path = "../05-aead" }
+ring = { workspace = true }

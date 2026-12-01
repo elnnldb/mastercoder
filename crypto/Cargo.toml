@@ -1,0 +1,34 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-threat-model",
+    "01-hashing",
+    "02-mac-hmac",
+    "03-kdf",
+    "04-rng",
+    "05-aead",
+    "06-nonce-misuse",
+    "07-sign-verify",
+    "08-certs-pki-sketch",
+    "09-tls-mental-model",
+    "10-key-lifecycle",
+    "11-sidechannel",
+    "12-xp-oracles",
+    "13-production-issues",
+    "14-secure-protocols",
+    "15-kms-envelope",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+ring = "0.17"
+scrypt = "0.5"
+subtle = "2.5"
+
+[workspace.metadata.cryptomaster]
+description = "Hardcore applied cryptography track (Rust, defensive / correct-use)"

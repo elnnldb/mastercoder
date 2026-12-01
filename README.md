@@ -22,9 +22,15 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Wireless (NFC/BLE/Wi-Fi) | [`wireless/`](./wireless/) | RF → NFC/SE → BLE → 802.11 → coex |
 | Binary formats | [`binary/`](./binary/) | Bits → ELF/PE/Mach-O → parsers → delivery |
 | Unix system programming | [`sysprog/`](./sysprog/) | fork → IPC → portable reactor → security |
-| Applied cryptography | [`crypto/`](./crypto/) | Correct-use: KDF → AEAD → keys → KMS |
+| Applied cryptography (Rust) | [`crypto/`](./crypto/) | Correct-use: KDF → AEAD → keys → KMS |
 | Data systems | [`data-systems/`](./data-systems/) | Messaging → cache → vectors → HA → SLOs |
 | IoT + OT | [`iot-ot/`](./iot-ot/) | MQTT/edge → PLC/Modbus sketches → safety → fleet |
+| Security (defensive) | [`security/`](./security/) | Threat model → SDL → auth → TLS/ACL → privacy → IR → release |
+| Data formats | [`data-formats/`](./data-formats/) | Streams → JSON → protobuf → ASN.1 → evolution → DoS limits |
+| Networking | [`networking/`](./networking/) | Packets → routing → PCAP → defensive spoof detect |
+| RE & debug | [`re-debug/`](./re-debug/) | Debugger model → backtrace → toy RE → safe scope |
+| SE / Architecture | [`se-arch/`](./se-arch/) | Requirements → hexagonal/DDD → SRE → platforms |
+| Compute (mem/IO/CPU/GPU) | [`compute/`](./compute/) | Latency → caches → arenas → SIMD → GPU host sims |
 
 ## Quick start
 
@@ -37,9 +43,15 @@ cd embedded && make test
 cd wireless && make test
 cd binary && make test
 cd sysprog && make test
-cd crypto && make venv && make test
+cd crypto && cargo test --workspace   # or: make test
 cd data-systems && make venv && make test
 cd iot-ot && make venv && make test
+cd networking && make test
+cd re-debug && make test
+cd se-arch && make venv && make test
+cd compute && make venv && make test
+cd security && make venv && make test
+cd data-formats && cargo test --workspace
 cd cpp && make test
 cd java && ./scripts/run-lab.sh 00-01
 cd kotlin && ./scripts/run-lab.sh 00-01

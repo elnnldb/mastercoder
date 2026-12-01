@@ -6,7 +6,7 @@ API that refuses reuse; persists seen nonces for tests.
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] No production crypto inventions without warnings
 - [ ] Secrets never logged
 

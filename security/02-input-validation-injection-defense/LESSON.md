@@ -1,0 +1,32 @@
+# 02 — Input validation / injection defense
+
+Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
+
+## Mental model
+
+Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
+All examples are **defensive** — secure coding, detection, hardening.
+
+## Labs
+
+- `lab_02_01_parameterized_query` — Parameterized query defense
+- `lab_02_02_command_allowlist` — Command-arg allowlist defense
+
+## Do This
+
+1. Read this lesson.
+2. Run the reference labs green: `make lab 02` or `pytest 02-input-validation-injection-defense/ -q`
+3. Study implementations + comments line by line.
+4. Wipe function/method bodies (keep signatures + tests).
+5. Reimplement blind until green; explain aloud.
+6. 48h later: HARD MODE redo.
+
+## Common Mistakes
+
+- Skimming green tests without reconstructing the design.
+- Treating allowlists as optional.
+- Logging secrets “just for debug.”
+
+## Extra Credit / Hard Mode
+
+Delete every lab body in this module. Rebuild from the test contracts only.

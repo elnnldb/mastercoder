@@ -18,9 +18,15 @@ ops-facing runtime (signals, drain, observability, resilience beyond retry, fuzz
 | `wireless/` | NFC / BLE / Wi-Fi contactless+RF (host-sim) — new |
 | `binary/` | Bits → ELF/PE/Mach-O → parsers — new |
 | `sysprog/` | Unix system programming (portable reactor) — new |
-| `crypto/` | Applied cryptography (correct-use / defensive) — new |
+| `crypto/` | Applied cryptography — **migrated to Rust** (was Python) |
 | `data-systems/` | Queues, cache, vector DB, HA, data-intensive — new |
 | `iot-ot/` | IoT + OT (MQTT, PLC/Modbus sketches, safety) — new |
+| `se-arch/` | Software engineering & architecture — new |
+| `compute/` | Memory / I/O / CPU / GPU host sims — new |
+| `networking/` | Packets, routing, PCAP (self-made), defensive — new |
+| `re-debug/` | Debugging & educational RE (toy/authorized) — new |
+| `security/` | Code / network / data security (defensive) — new |
+| `data-formats/` | Streams, JSON, protobuf, ASN.1 (Rust) — new |
 | `c/` | `18-signals-shutdown`, `19-sockets-backpressure` |
 | `cpp/` | `17-stop-token-shutdown`, `18-resilience` |
 | `zig/` | `13-io-evented-shutdown`, `14-resilience` |

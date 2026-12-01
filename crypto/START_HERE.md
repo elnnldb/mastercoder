@@ -1,17 +1,17 @@
 # Start here
 
 Goal: **hardcore mastery** of applied cryptography for engineers — defensive,
-correct-use, production-minded.
+correct-use, production-minded — in **Rust**.
 
 Method: [LEARN_THE_HARD_WAY.md](./LEARN_THE_HARD_WAY.md)
 Alignment: [HARDCORE_PROGRAMMER.md](./HARDCORE_PROGRAMMER.md)
 
 ## How this track teaches
 
-Labs are **complete worked examples** with pytest contracts. No empty TODOs.
+Labs are **complete worked examples** with `#[cfg(test)]` contracts. No empty TODOs.
 
 1. Read `LESSON.md`
-2. Run tests green
+2. Run tests green (`cargo test` / `make lab`)
 3. Study WHY comments
 4. Blank bodies; rebuild blind
 5. Mark `progress/TRACK.md` only when you can teach
@@ -20,8 +20,8 @@ Labs are **complete worked examples** with pytest contracts. No empty TODOs.
 
 ```bash
 cd mastercoder/crypto
-make venv          # creates .venv + pytest
-make lab 00
+make lab 00-01
+# or: cargo test -p m00_threat_model
 ```
 
 ## Path
@@ -35,4 +35,4 @@ projects/  proof
 
 ## Next action
 
-Open `00-threat-model-crypto/lab_00_01_assets_attackers.py`, run green, then wipe and rebuild.
+Open `00-threat-model/src/lab_00_01_assets_attackers.rs`, run green, then wipe and rebuild.

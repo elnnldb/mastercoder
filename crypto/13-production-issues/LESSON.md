@@ -9,15 +9,15 @@ Keys in logs, RNG failures, clock skew break security assumptions.
 ## Rules that matter
 
 1. Redact + fail closed.
-2. Prefer vetted libraries for production crypto.
-3. Teaching stubs carry **NOT FOR PROD** warnings — treat them as mental models.
+2. Never silently weaken CSPRNG.
+3. Teaching stubs carry **NOT FOR PROD** warnings.
 
 ## Labs
 
-- `13-01` / `13-02` — see files in this folder
+- `13-01` / `13-02` — see `src/lab_*.rs`
 
 ```bash
-make lab 13
+make lab 13-01
 ```
 
 ## Lab protocol

@@ -1,0 +1,17 @@
+# 00 — Debug mindset
+
+Debug mindset.
+
+## Labs
+
+- `00-01` — Repro minimize
+- `00-02` — Hypothesis table
+
+```bash
+make lab ID=00-01
+```
+
+## Checkpoint
+
+1. Why minimize repro?
+2. What is a hypothesis table?

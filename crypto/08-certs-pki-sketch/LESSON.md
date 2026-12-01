@@ -8,16 +8,16 @@ PEM armor + chain: leaf → intermediates → trust anchor.
 
 ## Rules that matter
 
-1. Parse headers; mental model.
-2. Prefer vetted libraries for production crypto.
-3. Teaching stubs carry **NOT FOR PROD** warnings — treat them as mental models.
+1. Parse headers; mental model only.
+2. Real X.509: use OS trust stores / rustls / webpki.
+3. Teaching stubs carry **NOT FOR PROD** warnings.
 
 ## Labs
 
-- `08-01` / `08-02` — see files in this folder
+- `08-01` / `08-02` — see `src/lab_*.rs`
 
 ```bash
-make lab 08
+make lab 08-01
 ```
 
 ## Lab protocol

@@ -6,7 +6,7 @@ Hash file list + HMAC or toy-sign teaching seal.
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] No production crypto inventions without warnings
 - [ ] Secrets never logged
 

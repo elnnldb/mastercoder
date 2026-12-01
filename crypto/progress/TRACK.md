@@ -12,7 +12,7 @@ Mark `[x]` when green **and** you can explain without looking.
 
 ## 02 — MAC / HMAC
 - [ ] 02-01 HMAC-SHA256 tag
-- [ ] 02-02 compare_digest gate
+- [ ] 02-02 Constant-time verify gate
 
 ## 03 — KDF / password
 - [ ] 03-01 PBKDF2 derive

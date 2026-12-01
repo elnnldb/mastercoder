@@ -6,7 +6,7 @@ DEK encrypt data; KEK wrap DEK (fake KMS).
 
 ## Acceptance
 
-- [ ] Tests with pytest
+- [ ] Tests with `cargo test`
 - [ ] No production crypto inventions without warnings
 - [ ] Secrets never logged
 

@@ -1,0 +1,6 @@
+.lab_bin/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store

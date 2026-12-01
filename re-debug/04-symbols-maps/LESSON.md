@@ -1,0 +1,17 @@
+# 04 — Symbols / maps
+
+Symbols / maps.
+
+## Labs
+
+- `04-01` — Symbol lookup
+- `04-02` — Maps parse
+
+```bash
+make lab ID=04-01
+```
+
+## Checkpoint
+
+1. Nearest symbol?
+2. Maps line fields?
