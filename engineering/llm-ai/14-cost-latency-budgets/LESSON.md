@@ -1,0 +1,26 @@
+# 14 — Cost & latency budgets
+
+Host-testable LLM **systems** engineering (fixtures/mocks; no GPU training).
+**Safety:** defense filters/allowlists only — no jailbreak cookbooks.
+
+## Mental model
+
+Cost & latency budgets.
+
+## Labs
+
+- `14-01` — Token cost (`lab_14_01_token_cost`)
+- `14-02` — Timeout abort (`lab_14_02_timeout_abort`)
+
+```bash
+make lab 14-01
+```
+
+## Checkpoint
+
+1. Can you teach the lab without scrolling?
+2. Did you keep ethics (defense-only safety; no bypass recipes)?
+
+## Standards
+
+- See track [REFERENCES.md](../REFERENCES.md)

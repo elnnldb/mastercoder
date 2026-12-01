@@ -174,6 +174,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Vault / HSM / SE | [`security/secrets-hsm/`](./security/secrets-hsm/) KV/lease → PKCS#11 → SE → rotation/zeroize |
 | Authorized VA (scanner workflow) | [`security/va-assessment/`](./security/va-assessment/) assets → scan IR → CVSS/SLA → FP → continuous VA |
 | PKI + V2X PKI | [`security/pki-v2x/`](./security/pki-v2x/) X.509/CRL/OCSP/CT → 1609.2/ETSI/SCMS → trust-store |
+| IAM / identity | [`security/iam-identity/`](./security/iam-identity/) OAuth/JWT/FIDO → KYC → BYOD → SCIM → access review |
 
 ### Critical remaining gaps (ranked)
 
@@ -195,6 +196,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Observability / SRE sketch | [`engineering/se-arch/10-observability-sre-sketch`](./engineering/se-arch/10-observability-sre-sketch/) |
 | Incidents / postmortems | [`engineering/se-arch/13-production-incidents-postmortem`](./engineering/se-arch/13-production-incidents-postmortem/) |
 | SDK supply chain / publish | [`engineering/sdk-libraries/15-security-supply-chain`](./engineering/sdk-libraries/15-security-supply-chain/), [`engineering/sdk-libraries/16-delivery-publish`](./engineering/sdk-libraries/16-delivery-publish/) |
+| LLM / AI engineering | [`engineering/llm-ai/`](./engineering/llm-ai/) prompts → tools/RAG → eval → safety → cost → prompt versioning |
 
 ### Critical remaining gaps (ranked)
 
@@ -202,6 +204,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 2. **Partial dependency outage in SDK clients** — HTTP SDK retries/hooks exist; hedge/timeouts under dependency brownout need explicit labs.
 3. **Platform golden signals** — SRE sketch is light vs real SLI/SLO error-budget burn alerting.
 4. **FFI ABI freeze tests** — FFI sketch present; no automated ABI diff gate across releases.
+5. **Live model providers** — llm-ai is fixture/mock; no OpenAI/vLLM integration harness or red-team eval against real models.
 
 ---
 

@@ -1,0 +1,6 @@
+[package]
+name = "m08_fido_webauthn_ceremony_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

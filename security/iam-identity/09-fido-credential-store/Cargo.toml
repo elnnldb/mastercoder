@@ -1,0 +1,6 @@
+[package]
+name = "m09_fido_credential_store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

@@ -12,6 +12,7 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`purple-team/`](./purple-team/) | Authorized purple: RoE → ATT&CK → scenarios → inject→detect → AAR | [START_HERE](./purple-team/START_HERE.md) |
 | [`secrets-hsm/`](./secrets-hsm/) | Vault/KV/lease → transit → PKCS#11 → SE APDU → rotation/audit/zeroize | [START_HERE](./secrets-hsm/START_HERE.md) |
 | [`pki-v2x/`](./pki-v2x/) | PKI + V2X: X.509/CRL/OCSP/CT → 1609.2/ETSI/SCMS → trust-store pin | [START_HERE](./pki-v2x/START_HERE.md) |
+| [`iam-identity/`](./iam-identity/) | IAM: principals → OAuth/OIDC/JWT → FIDO → MFA → KYC → BYOD → SCIM → access review | [START_HERE](./iam-identity/START_HERE.md) |
 | [`va-assessment/`](./va-assessment/) | Authorized VA: RoE → inventory → scan IR → CVSS/SLA → FP → report | [START_HERE](./va-assessment/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

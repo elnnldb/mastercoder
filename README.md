@@ -17,8 +17,8 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
-| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
 ### Track focus (at a glance)
@@ -73,6 +73,8 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | VA assessment (authorized) | [`security/va-assessment/`](./security/va-assessment/) | Rust | RoE → assets → scan IR → CVSS/SLA → FP → continuous VA |
 | PKI + V2X PKI | [`security/pki-v2x/`](./security/pki-v2x/) | Rust | X.509/CRL/OCSP/CT → IEEE 1609.2 / ETSI ITS → SCMS → trust-store |
 | Messaging protocols (ext) | [`networks/messaging-ext/`](./networks/messaging-ext/) | Rust | SMTP/IMAP/MIME → STOMP/NATS/Kafka → FIX/Matrix/IRC/push |
+| IAM / identity | [`security/iam-identity/`](./security/iam-identity/) | Rust | OAuth/OIDC/JWT → FIDO → MFA → KYC → BYOD → SCIM → access review |
+| LLM / AI engineering | [`engineering/llm-ai/`](./engineering/llm-ai/) | Rust | Prompts → tools → RAG → eval → safety → budgets → tracing |
 
 ## Quick start
 
@@ -130,6 +132,8 @@ cd security/secrets-hsm && cargo test --workspace --lib
 cd security/va-assessment && cargo test --workspace --lib
 cd security/pki-v2x && cargo test --workspace --lib
 cd networks/messaging-ext && cargo test --workspace --lib
+cd security/iam-identity && cargo test --workspace --lib
+cd engineering/llm-ai && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

@@ -1,0 +1,6 @@
+[package]
+name = "m12_kyc_verification_states"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

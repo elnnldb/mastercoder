@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-llm-ai-mindset",
+    "01-tokens-context-window",
+    "02-chat-message-schema",
+    "03-prompt-templates-vars",
+    "04-structured-output-json-schema",
+    "05-tool-calling-contract",
+    "06-rag-chunking",
+    "07-rag-retrieve-rank-sketch",
+    "08-embeddings-interface",
+    "09-agents-planner-loop",
+    "10-memory-scratchpad",
+    "11-eval-golden-set",
+    "12-safety-input-filters",
+    "13-safety-output-filters",
+    "14-cost-latency-budgets",
+    "15-observability-trace-spans",
+    "16-model-routing-fallback",
+    "17-delivery-prompt-versioning",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.llm_ai]
+description = "Hardcore LLM / AI engineering track (Rust) — tokenization sketches, prompts, tools, RAG interfaces, eval, safety filters, budgets, tracing; fixtures/mocks only — no GPU training or jailbreak cookbooks"

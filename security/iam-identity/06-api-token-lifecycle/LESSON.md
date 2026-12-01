@@ -1,0 +1,26 @@
+# 06 — API token lifecycle
+
+**DEFENSIVE / GATES / VALIDATE / FAIL-CLOSED / LIFECYCLE ONLY — no credential stuffing, token theft PoCs, KYC fraud, or MFA bypass.**
+
+## Mental model
+
+Issue once, store a hash, rotate by issuing a new secret, revoke by tombstone — never store plaintext secrets at rest.
+
+## Labs
+
+- `06-01` — Issue + hash-at-rest (`lab_06_01_issue_hash_at_rest`)
+- `06-02` — Rotate + revoke (`lab_06_02_rotate_revoke`)
+
+```bash
+make lab 06-01
+```
+
+## Checkpoint
+
+1. Can you teach the lab without scrolling?
+2. Did you keep the ethics boundary (defensive / gates / fail-closed only)?
+
+## Standards
+
+- **PRIMARY:** RFC 6750 Bearer; RFC 7662 introspection (high-level) — lifecycle
+- See also track [REFERENCES.md](../REFERENCES.md)

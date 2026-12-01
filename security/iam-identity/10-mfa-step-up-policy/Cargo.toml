@@ -1,0 +1,6 @@
+[package]
+name = "m10_mfa_step_up_policy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

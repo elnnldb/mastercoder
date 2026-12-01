@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-iam-mindset",
+    "01-principal-subject-model",
+    "02-rbac-abac-policy",
+    "03-oauth2-flows-catalog",
+    "04-oidc-id-token-claims",
+    "05-jwt-structure-validate",
+    "06-api-token-lifecycle",
+    "07-pat-scoped-tokens",
+    "08-fido-webauthn-ceremony-sketch",
+    "09-fido-credential-store",
+    "10-mfa-step-up-policy",
+    "11-session-cookie-binding",
+    "12-kyc-verification-states",
+    "13-kyc-document-check-sketch",
+    "14-byod-device-trust",
+    "15-federation-saml-oidc-map",
+    "16-scim-provision-deprovision",
+    "17-delivery-access-review"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.iamidentity]
+description = "Hardcore IAM / identity track (Rust) — principals, RBAC/ABAC, OAuth/OIDC/JWT, API tokens, FIDO/WebAuthn, MFA, KYC, BYOD, federation, SCIM, access review; defensive gates/validate/fail-closed/lifecycle only"
