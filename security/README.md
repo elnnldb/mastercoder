@@ -19,3 +19,4 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`sca-oss-risk/`](./sca-oss-risk/) | SCA product core: inventory → PURL → license/CVE → SBOM → policy/CI gates → ASPM/AI risk → release report | [START_HERE](./sca-oss-risk/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)
+| [`otp-captcha/`](./otp-captcha/) | HOTP/TOTP (RFC 4226/6238) + defensive CAPTCHA (SOLID) | [START_HERE](./otp-captcha/START_HERE.md) |

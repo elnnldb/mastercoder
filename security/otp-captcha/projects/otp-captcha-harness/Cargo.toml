@@ -1,0 +1,10 @@
+[package]
+name = "otp_captcha_harness"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace]
+
+[lib]
+path = "src/lib.rs"

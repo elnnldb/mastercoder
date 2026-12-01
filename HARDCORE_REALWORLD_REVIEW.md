@@ -1,6 +1,6 @@
 # MasterCoder — advanced / hardcore / real-world review
 
-Review date: **2026-12-01** (Wave M remediation). Tracks: **80**.
+Review date: **2026-12-01** (Wave M remediation). Tracks: **81**.
 
 Companions: [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (structural bar) · canvas: `mastercoder-hardcore-realworld-review`.
 
@@ -95,3 +95,7 @@ Wave M converted priority BRIEF-only harnesses on `firewall-proxy`, `api-gateway
 ## Policy implication
 
 Topic checklist coverage without problem density is rejected. Each module should hurt when wrong (short I/O, bad cache key, double-spend, reentrancy, ACL deny, CSRF mismatch) and go green only when the real invariant holds.
+
+## Wave N note
+
+Added `security/otp-captcha` at SOLID depth (RFC HOTP/TOTP vectors + defensive CAPTCHA). Companion to `security/iam-identity` MFA step-up.

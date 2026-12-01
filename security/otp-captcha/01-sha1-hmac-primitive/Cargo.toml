@@ -1,0 +1,8 @@
+[package]
+name = "m01_sha1_hmac_primitive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

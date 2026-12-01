@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **80** (Wave M — P0 TOY deepen).
+Review date: **2026-12-01**. Tracks audited: **81** (Wave M — P0 TOY deepen).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
@@ -9,7 +9,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | Metric | Value |
 |--------|------:|
 | Tracks | **79** |
-| Structural **HARDCORE** bar | **80/80** (Wave L: error-handling @ SOLID; Wave K retained) |
+| Structural **HARDCORE** bar | **81/81** (Wave L: error-handling @ SOLID; Wave K retained) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -217,3 +217,9 @@ Hub: [`README.md`](./README.md)
 ## Wave M remediation (P0 TOY → SOLID/DEEP)
 
 Cleared all eight TOY tracks + `systems/unix-programming` THIN debt. Medians 80–117 LOC; **0** labs &lt;25 LOC on remediated set. Priority runnable harnesses added under firewall-proxy / api-gateway / sql-rdbms. See [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
+
+## Wave N — HOTP/TOTP/CAPTCHA
+
+| Track | Focus |
+|-------|--------|
+| [`security/otp-captcha/`](./security/otp-captcha/) | RFC 4226/6238 vectors + CAPTCHA bind/rate/PoW |
