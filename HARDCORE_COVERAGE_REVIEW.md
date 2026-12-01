@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **81** (Wave M — P0 TOY deepen).
+Review date: **2026-12-01**. Tracks audited: **82** (Wave M — P0 TOY deepen).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
@@ -9,7 +9,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | Metric | Value |
 |--------|------:|
 | Tracks | **79** |
-| Structural **HARDCORE** bar | **81/81** (Wave L: error-handling @ SOLID; Wave K retained) |
+| Structural **HARDCORE** bar | **82/82** (Wave L: error-handling @ SOLID; Wave K retained) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -227,3 +227,9 @@ Cleared all eight TOY tracks + `systems/unix-programming` THIN debt. Medians 80�
 ## Wave O — thin-lab clear + harness batch
 
 Cleared remaining `lab_*.rs` &lt;25 LOC; +16 priority runnable capstones (crypto/secrets/messaging/WebRTC/IP/LLM/SDK).
+
+## Wave P — runtime debugging
+
+| Track | Focus |
+|-------|--------|
+| [`systems/runtime-debug/`](./systems/runtime-debug/) | PID attach SM · stacktraces · dumps · Valgrind/ASan |

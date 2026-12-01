@@ -18,3 +18,4 @@ Low-level systems programming, binaries, compute, and debug/RE (mostly portable 
 | [`windows-sysprog/`](./windows-sysprog/) | Win32 HANDLE/path/ACL/job/PE host sketches | [START_HERE](./windows-sysprog/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)
+| [`runtime-debug/`](./runtime-debug/) | PID attach / Valgrind / dumps / stacktraces (SOLID) | [START_HERE](./runtime-debug/START_HERE.md) |

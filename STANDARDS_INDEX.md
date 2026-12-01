@@ -112,3 +112,4 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Async & parallel | Futures/structured concurrency; work-stealing; backpressure | [`engineering/async-parallel/REFERENCES.md`](./engineering/async-parallel/REFERENCES.md) |
 | Error handling & exceptions | Result/errno/envelopes/redaction/breakers — host façades | [`engineering/error-handling/REFERENCES.md`](./engineering/error-handling/REFERENCES.md) |
 | HOTP / TOTP / CAPTCHA | RFC 4226/6238 OTP; defensive CAPTCHA issue/verify/lockout | [`security/otp-captcha/REFERENCES.md`](./security/otp-captcha/REFERENCES.md) |
+| Runtime debugging | ptrace attach SM; Valgrind/ASan reports; core/minidump; dump redaction | [`systems/runtime-debug/REFERENCES.md`](./systems/runtime-debug/REFERENCES.md) |

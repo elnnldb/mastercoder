@@ -90,6 +90,7 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `systems/memory-management/` | **NEW** Memory management (14 modules, Rust, SOLID): arena/freelist/slab → align → UAF/double-free tags → leak/NUMA/OOM → delivery. |
 | `systems/thread-safety/` | **NEW** Thread safety (14 modules, Rust, SOLID): deadlock wait-for → RwLock/atomics → MPMC/barrier → Treiber ABA → delivery. |
 | `engineering/async-parallel/` | **NEW** Async & parallel (14 modules, Rust, SOLID): poll/cancel/select → nursery/backpressure → work-steal/pipeline → shutdown drain → delivery. |
+| `systems/runtime-debug/` | **NEW** Runtime debug (14 modules, Rust, SOLID): attach SM → unwind → core/minidump → Valgrind/ASan → redact.
 | `security/otp-captcha/` | **NEW** HOTP/TOTP/CAPTCHA (14 modules, Rust, SOLID): SHA1/HMAC → RFC 4226/6238 → replay/skew → CAPTCHA bind/PoW/lockout.
 | `engineering/error-handling/` | **NEW** Error handling (14 modules, Rust, SOLID): panic/Result → taxonomy/chains → errno/retry → envelopes/redact → breaker/delivery. |
 | `networks/enterprise-wire/` | **NEW** Enterprise wire P0–P2 (16 modules, Rust, SOLID): RADIUS/Diameter → SOCKS5/RESP → VXLAN/Geneve → DoH/DoT/Syslog/ACME → LDAP/SMB2/NETCONF/RESTCONF/Postgres FE/BE → delivery. |
@@ -107,10 +108,11 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 4. **Wave I (2026-12-01):** RPC systems track at SOLID lab depth.
 5. **Wave J (2026-12-01):** Enterprise wire P0–P2 protocols.
 6. **Wave K (2026-12-01):** P2P + BDD + XP + memory + thread-safety + async/parallel — **79** tracks.
-7. **Wave L (2026-12-01):** Error handling & exceptions — **81** tracks.
+7. **Wave L (2026-12-01):** Error handling & exceptions — **82** tracks.
 8. **Wave M (2026-12-01):** P0 TOY deepen (web2/chain/contracts/ml-cv/windows/chaos/ledger/docker) + unix FD I/O + priority harnesses.
-9. **Wave N (2026-12-01):** HOTP/TOTP/CAPTCHA — **81** tracks.
+9. **Wave N (2026-12-01):** HOTP/TOTP/CAPTCHA — **82** tracks.
 10. **Wave O (2026-12-01):** Residual thin-lab clear + priority BRIEF harnesses (crypto/secrets/messaging/webrtc/ip/llm/sdk).
+11. **Wave P (2026-12-01):** Runtime debugging (attach/Valgrind/dumps) — **82** tracks.
 
 ## Verify
 

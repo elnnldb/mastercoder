@@ -12,7 +12,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 |-------|--------------------|
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
-| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`unix-programming`](./systems/unix-programming/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/), [`memory-management`](./systems/memory-management/), [`thread-safety`](./systems/thread-safety/) |
+| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`unix-programming`](./systems/unix-programming/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/), [`memory-management`](./systems/memory-management/), [`thread-safety`](./systems/thread-safety/), [`runtime-debug`](./systems/runtime-debug/) |
 | [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/), [`enterprise-wire`](./networks/enterprise-wire/), [`p2p`](./networks/p2p/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
@@ -106,6 +106,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Async & parallel | [`engineering/async-parallel/`](./engineering/async-parallel/) | Rust | Futures/poll → cancel/timeout → work-steal → pipeline/backpressure → delivery |
 | Error handling & exceptions | [`engineering/error-handling/`](./engineering/error-handling/) | Rust | Panic vs Result → typed codes/chains → errno/retry → envelopes/redact → breaker/gate |
 | HOTP / TOTP / CAPTCHA | [`security/otp-captcha/`](./security/otp-captcha/) | Rust | HMAC-SHA1 → HOTP/TOTP RFC vectors → replay/skew → CAPTCHA bind/PoW/lockout |
+| Runtime debugging | [`systems/runtime-debug/`](./systems/runtime-debug/) | Rust | ptrace attach SM → unwind/symbolicate → core/minidump → Valgrind/ASan → dump redact |
 
 ## Quick start
 
@@ -196,6 +197,7 @@ cd systems/thread-safety && cargo test --workspace --lib
 cd engineering/async-parallel && cargo test --workspace --lib
 cd engineering/error-handling && cargo test --workspace --lib
 cd security/otp-captcha && cargo test --workspace --lib
+cd systems/runtime-debug && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

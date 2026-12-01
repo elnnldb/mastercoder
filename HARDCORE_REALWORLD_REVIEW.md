@@ -1,6 +1,6 @@
 # MasterCoder — advanced / hardcore / real-world review
 
-Review date: **2026-12-01** (Wave M remediation). Tracks: **81**.
+Review date: **2026-12-01** (Wave M remediation). Tracks: **82**.
 
 Companions: [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (structural bar) · canvas: `mastercoder-hardcore-realworld-review`.
 
@@ -103,3 +103,7 @@ Added `security/otp-captcha` at SOLID depth (RFC HOTP/TOTP vectors + defensive C
 ## Wave O note
 
 P1 pass: cleared residual thin labs repo-wide; added runnable harnesses for crypto nonce/manifest, secrets KV/rotation, messaging dedup/webhook/AMQP, WebRTC ICE/RTP/BWE, DNS/NTP, LLM safety/cost, SDK HTTP/OpenAPI IR.
+
+## Wave P note
+
+Added `systems/runtime-debug` (SOLID) for authorized PID-attach SMs, stack unwind/symbolicate, core/minidump, Valgrind memcheck/leaks, ASan/TSan parse, dump redaction. Companion to `systems/re-debug`.

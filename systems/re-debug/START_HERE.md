@@ -27,6 +27,8 @@ make lab ID=00-01
 projects/  proof
 ```
 
+Companion (attach / Valgrind / dumps / ASan): [`../runtime-debug/`](../runtime-debug/).
+
 ## Next action
 
 Open `00-debug-mindset/lab_00_01_repro_minimize.c`, run `make lab ID=00-01`, blank and rebuild.
