@@ -90,6 +90,7 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `systems/memory-management/` | **NEW** Memory management (14 modules, Rust, SOLID): arena/freelist/slab → align → UAF/double-free tags → leak/NUMA/OOM → delivery. |
 | `systems/thread-safety/` | **NEW** Thread safety (14 modules, Rust, SOLID): deadlock wait-for → RwLock/atomics → MPMC/barrier → Treiber ABA → delivery. |
 | `engineering/async-parallel/` | **NEW** Async & parallel (14 modules, Rust, SOLID): poll/cancel/select → nursery/backpressure → work-steal/pipeline → shutdown drain → delivery. |
+| `engineering/error-handling/` | **NEW** Error handling (14 modules, Rust, SOLID): panic/Result → taxonomy/chains → errno/retry → envelopes/redact → breaker/delivery. |
 | `networks/enterprise-wire/` | **NEW** Enterprise wire P0–P2 (16 modules, Rust, SOLID): RADIUS/Diameter → SOCKS5/RESP → VXLAN/Geneve → DoH/DoT/Syslog/ACME → LDAP/SMB2/NETCONF/RESTCONF/Postgres FE/BE → delivery. |
 
 ## Standards / RFC coverage (2026-12-01)
@@ -105,6 +106,7 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 4. **Wave I (2026-12-01):** RPC systems track at SOLID lab depth.
 5. **Wave J (2026-12-01):** Enterprise wire P0–P2 protocols.
 6. **Wave K (2026-12-01):** P2P + BDD + XP + memory + thread-safety + async/parallel — **79** tracks.
+7. **Wave L (2026-12-01):** Error handling & exceptions — **80** tracks.
 
 ## Verify
 

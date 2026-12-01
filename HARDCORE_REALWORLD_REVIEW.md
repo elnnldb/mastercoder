@@ -1,6 +1,6 @@
 # MasterCoder — advanced / hardcore / real-world review
 
-Review date: **2026-12-01**. Tracks: **71**.
+Review date: **2026-12-01**. Tracks: **80** (structural count; depth review still applies to TOY/THIN).
 
 Companions: [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (structural bar) · canvas: `mastercoder-hardcore-realworld-review`.
 
@@ -111,3 +111,7 @@ BRIEF-only is fine as a stretch goal **after** module labs are SOLID — it is n
 ## Policy implication
 
 Stop optimizing for **topic checklist coverage**. Optimize for **problem density**: each module should hurt when wrong (short I/O, bad cache key, double-spend, reentrancy, ACL deny) and go green only when the real invariant holds.
+
+## Wave L note
+
+Added `engineering/error-handling` at SOLID depth (median lab LOC ~74). **Does not** clear the eight P0 TOY deepen items above — topic was required; shipped at SOLID per policy.

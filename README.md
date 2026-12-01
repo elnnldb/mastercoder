@@ -18,7 +18,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
 | [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/) |
-| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/), [`bdd`](./engineering/bdd/), [`extreme-programming`](./engineering/extreme-programming/), [`async-parallel`](./engineering/async-parallel/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/), [`bdd`](./engineering/bdd/), [`extreme-programming`](./engineering/extreme-programming/), [`async-parallel`](./engineering/async-parallel/), [`error-handling`](./engineering/error-handling/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
 ### Track focus (at a glance)
@@ -104,6 +104,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Memory management | [`systems/memory-management/`](./systems/memory-management/) | Rust | Arena/slab → bump/free-list → UAF tags → OOM/leak gates → ownership sketches |
 | Thread safety | [`systems/thread-safety/`](./systems/thread-safety/) | Rust | Mutex/ordering → deadlock → atomics/MPMC → cancel/barrier → ABA/Treiber → gate |
 | Async & parallel | [`engineering/async-parallel/`](./engineering/async-parallel/) | Rust | Futures/poll → cancel/timeout → work-steal → pipeline/backpressure → delivery |
+| Error handling & exceptions | [`engineering/error-handling/`](./engineering/error-handling/) | Rust | Panic vs Result → typed codes/chains → errno/retry → envelopes/redact → breaker/gate |
 
 ## Quick start
 
@@ -192,6 +193,7 @@ cd engineering/extreme-programming && cargo test --workspace --lib
 cd systems/memory-management && cargo test --workspace --lib
 cd systems/thread-safety && cargo test --workspace --lib
 cd engineering/async-parallel && cargo test --workspace --lib
+cd engineering/error-handling && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

@@ -110,3 +110,4 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Memory management | Allocator/arena practice; generation-tag UAF sketches | [`systems/memory-management/REFERENCES.md`](./systems/memory-management/REFERENCES.md) |
 | Thread safety | Mutex ordering; atomics memory-order labels; ABA | [`systems/thread-safety/REFERENCES.md`](./systems/thread-safety/REFERENCES.md) |
 | Async & parallel | Futures/structured concurrency; work-stealing; backpressure | [`engineering/async-parallel/REFERENCES.md`](./engineering/async-parallel/REFERENCES.md) |
+| Error handling & exceptions | Result/errno/envelopes/redaction/breakers — host façades | [`engineering/error-handling/REFERENCES.md`](./engineering/error-handling/REFERENCES.md) |

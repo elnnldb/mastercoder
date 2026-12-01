@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **79** (Wave K).
+Review date: **2026-12-01**. Tracks audited: **80** (Wave L).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
@@ -9,7 +9,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | Metric | Value |
 |--------|------:|
 | Tracks | **79** |
-| Structural **HARDCORE** bar | **79/79** (Wave K: P2P/BDD/XP/memory/threads/async @ SOLID) |
+| Structural **HARDCORE** bar | **80/80** (Wave L: error-handling @ SOLID; Wave K retained) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -60,6 +60,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `data/schema-codegen/` | 16 | 32 | 16/16 | 16/16 | 54 | 0 | 0 | **HARDCORE** |
 | `data/sql-rdbms/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
 | `engineering/async-parallel/` | 14 | 28 | 14/14 | 14/14 | 66 | 0 | 1 | **HARDCORE** |
+| `engineering/error-handling/` | 14 | 28 | 14/14 | 14/14 | 74 | 0 | 1 | **HARDCORE** |
 | `engineering/bdd/` | 14 | 28 | 14/14 | 14/14 | 61 | 0 | 1 | **HARDCORE** |
 | `engineering/extreme-programming/` | 14 | 28 | 14/14 | 14/14 | 61 | 0 | 1 | **HARDCORE** |
 | `engineering/chaos-load/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
@@ -206,3 +207,9 @@ Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 mo
 | Live Vault/Envoy/Tenable/GPU/cluster/Windows kernel | Out of scope — façades stay `FIDELITY`-labeled |
 
 Hub: [`README.md`](./README.md)
+
+## Wave L remediation (error handling)
+
+| Track | Focus |
+|-------|--------|
+| [`engineering/error-handling/`](./engineering/error-handling/) | Panic/Result · typed codes · chains · errno/retry · envelopes · redact · breaker |

@@ -16,3 +16,4 @@ Hub: [`../README.md`](../README.md)
 | [`bdd/`](./bdd/) | BDD | [START_HERE](./bdd/START_HERE.md) |
 | [`extreme-programming/`](./extreme-programming/) | XP | [START_HERE](./extreme-programming/START_HERE.md) |
 | [`async-parallel/`](./async-parallel/) | Async/parallel | [START_HERE](./async-parallel/START_HERE.md) |
+| [`error-handling/`](./error-handling/) | Error handling / exceptions (SOLID) | [START_HERE](./error-handling/START_HERE.md) |

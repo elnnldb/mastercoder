@@ -1,0 +1,8 @@
+[package]
+name = "m04_panic_vs_recoverable"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

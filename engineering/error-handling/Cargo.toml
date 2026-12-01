@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-error-mindset",
+    "01-typed-error-taxonomy",
+    "02-error-context-chain",
+    "03-result-composition",
+    "04-panic-vs-recoverable",
+    "05-errno-os-retry",
+    "06-retry-backoff-class",
+    "07-validation-parse-errors",
+    "08-error-envelope-api",
+    "09-log-redact-errors",
+    "10-partial-failure-agg",
+    "11-breaker-error-budget",
+    "12-poison-cancel-errors",
+    "13-delivery-error-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
