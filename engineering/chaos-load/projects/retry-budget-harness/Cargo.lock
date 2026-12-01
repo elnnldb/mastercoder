@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "retry-budget-harness"
+name = "retry_budget_harness"
 version = "0.1.0"

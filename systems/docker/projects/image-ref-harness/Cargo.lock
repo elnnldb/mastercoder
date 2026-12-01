@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "image-ref-harness"
+name = "image_ref_harness"
 version = "0.1.0"

@@ -102,11 +102,12 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 
 1. **Capstones mostly BRIEF-only** — runnable harnesses exist on select tracks; most BRIEFs still placeholder.
 2. **Sketches** — **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
-3. **P0 depth debt:** Wave E–G TOY tracks (web2/chain/contracts/docker/…) still need SOLID deepen — see [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
+3. **P0 depth debt:** Cleared in Wave M — see [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md). Remaining: BRIEF-only capstones (P1).
 4. **Wave I (2026-12-01):** RPC systems track at SOLID lab depth.
 5. **Wave J (2026-12-01):** Enterprise wire P0–P2 protocols.
 6. **Wave K (2026-12-01):** P2P + BDD + XP + memory + thread-safety + async/parallel — **79** tracks.
 7. **Wave L (2026-12-01):** Error handling & exceptions — **80** tracks.
+8. **Wave M (2026-12-01):** P0 TOY deepen (web2/chain/contracts/ml-cv/windows/chaos/ledger/docker) + unix FD I/O + priority harnesses.
 
 ## Verify
 

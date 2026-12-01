@@ -1,6 +1,10 @@
 [package]
-name = "iou-nms-harness"
+name = "iou_nms_harness"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+
 [workspace]
+
+[lib]
+path = "src/lib.rs"

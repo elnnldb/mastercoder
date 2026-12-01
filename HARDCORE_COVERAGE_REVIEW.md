@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **80** (Wave L).
+Review date: **2026-12-01**. Tracks audited: **80** (Wave M — P0 TOY deepen).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
@@ -56,22 +56,22 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `data/data-formats/` | 23 | 51 | 23/23 | 23/23 | 48 | 0 | 0 | **HARDCORE** |
 | `data/data-systems/` | 19 | 39 | 19/19 | 19/19 | 46 | 0 | 0 | **HARDCORE** |
 | `data/fast-query-parsers/` | 17 | 34 | 17/17 | 17/17 | 62 | 0 | 6 | **HARDCORE** |
-| `data/ledger-payments/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `data/ledger-payments/` | 14 | 28 | 14/14 | 14/14 | 116 | 0 | 1 | **HARDCORE**|
 | `data/schema-codegen/` | 16 | 32 | 16/16 | 16/16 | 54 | 0 | 0 | **HARDCORE** |
 | `data/sql-rdbms/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
 | `engineering/async-parallel/` | 14 | 28 | 14/14 | 14/14 | 66 | 0 | 1 | **HARDCORE** |
 | `engineering/error-handling/` | 14 | 28 | 14/14 | 14/14 | 74 | 0 | 1 | **HARDCORE** |
 | `engineering/bdd/` | 14 | 28 | 14/14 | 14/14 | 61 | 0 | 1 | **HARDCORE** |
 | `engineering/extreme-programming/` | 14 | 28 | 14/14 | 14/14 | 61 | 0 | 1 | **HARDCORE** |
-| `engineering/chaos-load/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `engineering/chaos-load/` | 14 | 28 | 14/14 | 14/14 | 84 | 0 | 1 | **HARDCORE**|
 | `engineering/cicd-supply-chain/` | 16 | 32 | 16/16 | 16/16 | 42 | 0 | 0 | **HARDCORE** |
 | `engineering/health-monitoring/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 6 | **HARDCORE** |
 | `engineering/llm-ai/` | 18 | 36 | 18/18 | 18/18 | 38 | 1 | 1 | **HARDCORE** |
-| `engineering/ml-cv/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `engineering/ml-cv/` | 14 | 28 | 14/14 | 14/14 | 104 | 0 | 1 | **HARDCORE**|
 | `engineering/sdk-libraries/` | 17 | 34 | 17/17 | 17/17 | 57 | 0 | 0 | **HARDCORE** |
 | `engineering/se-arch/` | 17 | 34 | 17/17 | 17/17 | 49 | 0 | 0 | **HARDCORE** |
 | `engineering/unified-logging/` | 17 | 34 | 17/17 | 17/17 | 44 | 0 | 0 | **HARDCORE** |
-| `engineering/web2/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `engineering/web2/` | 14 | 28 | 14/14 | 14/14 | 84 | 0 | 1 | **HARDCORE**|
 | `games/game-dev/` | 18 | 36 | 18/18 | 18/18 | 38 | 2 | 1 | **HARDCORE** |
 | `iot/iot-ot/` | 18 | 36 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
 | `languages/c/` | 20 | 162 | 20/20 | 20/20 | 36 | 5 | 0 | **HARDCORE** |
@@ -106,7 +106,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `networks/webrtc/` | 16 | 32 | 16/16 | 16/16 | 43 | 0 | 0 | **HARDCORE** |
 | `networks/wireless/` | 14 | 112 | 14/14 | 14/14 | 38 | 1 | 0 | **HARDCORE** |
 | `security/appsec-assessment/` | 20 | 41 | 20/20 | 20/20 | 51 | 0 | 0 | **HARDCORE** |
-| `security/blockchain/` | 14 | 28 | 14/14 | 14/14 | 40 | 0 | 1 | **HARDCORE** |
+| `security/blockchain/` | 14 | 28 | 14/14 | 14/14 | 117 | 0 | 1 | **HARDCORE**|
 | `security/controls/` | 18 | 36 | 18/18 | 18/18 | 49 | 0 | 0 | **HARDCORE** |
 | `security/crypto/` | 21 | 42 | 21/21 | 21/21 | 48 | 0 | 0 | **HARDCORE** |
 | `security/digital-forensics/` | 18 | 36 | 18/18 | 18/18 | 41 | 0 | 1 | **HARDCORE** |
@@ -118,20 +118,20 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `security/sca-oss-risk/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 0 | **HARDCORE** |
 | `security/secrets-hsm/` | 17 | 34 | 17/17 | 17/17 | 39 | 1 | 0 | **HARDCORE** |
 | `security/secure-sdlc/` | 17 | 34 | 17/17 | 17/17 | 49 | 0 | 0 | **HARDCORE** |
-| `security/smart-contracts/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `security/smart-contracts/` | 14 | 28 | 14/14 | 14/14 | 104 | 0 | 1 | **HARDCORE**|
 | `security/va-assessment/` | 17 | 34 | 17/17 | 17/17 | 41 | 0 | 0 | **HARDCORE** |
 | `systems/assembly/` | 16 | 146 | 16/16 | 16/16 | 49 | 0 | 0 | **HARDCORE** |
 | `systems/binary/` | 16 | 136 | 16/16 | 16/16 | 53 | 0 | 0 | **HARDCORE** |
 | `systems/compute/` | 17 | 136 | 17/17 | 17/17 | 46 | 0 | 0 | **HARDCORE** |
 | `systems/containers-k8s/` | 16 | 32 | 16/16 | 16/16 | 41 | 0 | 0 | **HARDCORE** |
-| `systems/docker/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `systems/docker/` | 14 | 28 | 14/14 | 14/14 | 84 | 0 | 1 | **HARDCORE**|
 | `systems/embedded/` | 17 | 136 | 17/17 | 17/17 | 56 | 0 | 0 | **HARDCORE** |
 | `systems/memory-management/` | 14 | 28 | 14/14 | 14/14 | 73 | 0 | 1 | **HARDCORE** |
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
 | `systems/thread-safety/` | 14 | 28 | 14/14 | 14/14 | 69 | 0 | 1 | **HARDCORE** |
-| `systems/unix-programming/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
-| `systems/windows-sysprog/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
+| `systems/unix-programming/` | 16 | 32 | 16/16 | 16/16 | 80 | 0 | 0 | **HARDCORE**|
+| `systems/windows-sysprog/` | 14 | 28 | 14/14 | 14/14 | 84 | 0 | 1 | **HARDCORE**|
 
 ## TCP/IP depth (networking)
 
@@ -213,3 +213,7 @@ Hub: [`README.md`](./README.md)
 | Track | Focus |
 |-------|--------|
 | [`engineering/error-handling/`](./engineering/error-handling/) | Panic/Result · typed codes · chains · errno/retry · envelopes · redact · breaker |
+
+## Wave M remediation (P0 TOY → SOLID/DEEP)
+
+Cleared all eight TOY tracks + `systems/unix-programming` THIN debt. Medians 80–117 LOC; **0** labs &lt;25 LOC on remediated set. Priority runnable harnesses added under firewall-proxy / api-gateway / sql-rdbms. See [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
