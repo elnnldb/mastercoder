@@ -29,3 +29,11 @@ Links prefer public landing pages ([IETF Datatracker](https://datatracker.ietf.o
 | `17-tls-pin-rotation-drill` | [RFC 7469](https://datatracker.ietf.org/doc/html/rfc7469) (pin concepts); [RFC 8446](https://datatracker.ietf.org/doc/html/rfc8446) TLS 1.3 | SPKI allowlist + rotation window (sketch) |
 
 When a row says **industry practice**, there is no single IETF/ISO document that fully specifies the lab—use the closest normative source and document assumptions.
+
+| `19-tcp-handshake-fsm` | **RFC 9293** TCP | Three-way handshake FSM |
+| `20-tcp-teardown-timewait` | **RFC 9293** | FIN/TIME-WAIT |
+| `21-tcp-sliding-window` | **RFC 9293** | Send window / ACK advance |
+| `22-ip-fragment-reassembly-sketch` | **RFC 791** / **RFC 8200** | Frag offset / caps |
+| `23-pmtu-icmp-frag-needed` | **RFC 1191** / **RFC 8201** | PMTUD |
+| `24-tcp-options-mss-wscale` | **RFC 9293** / **RFC 7323** | MSS / WS |
+| `25-tcp-slow-start-ca` | **RFC 5681** | Slow start vs CA |

@@ -53,7 +53,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | AppSec assessment (authorized) | [`security/appsec-assessment/`](./security/appsec-assessment/) | Rust | RoE → PTES phases → OWASP map → report → retest |
 | Data formats | [`data/data-formats/`](./data/data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 → CBOR/Avro |
 | Schema codegen | [`data/schema-codegen/`](./data/schema-codegen/) | Rust | ASN.1/schemas → IR → Rust/Java emit |
-| Networking | [`networks/networking/`](./networks/networking/) | C | Packets → routing → PCAP → defensive |
+| Networking / TCP/IP | [`networks/networking/`](./networks/networking/) | C | Eth/IP/TCP → routing → congestion → handshake/window/PMTU → PCAP |
 | RE & debug | [`systems/re-debug/`](./systems/re-debug/) | C | Debugger model → toy RE → safe scope |
 | SE / Architecture | [`engineering/se-arch/`](./engineering/se-arch/) | Rust | ADRs → hexagonal/DDD → SRE → platforms |
 | Compute (mem/IO/CPU/GPU) | [`systems/compute/`](./systems/compute/) | C | Latency → caches → SIMD → GPU host sims |

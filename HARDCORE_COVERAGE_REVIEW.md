@@ -114,6 +114,10 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
 
+## TCP/IP depth (networking)
+
+Extended [`networks/networking/`](./networks/networking/) with handshake/teardown/window/IP-frag/PMTU/options/slow-start (modules 19–25). TCP/IP spine = networking + ip-services + socket-programming.
+
 ## Socket programming track
 
 Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 modules) — Berkeley/POSIX sockets spine.

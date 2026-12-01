@@ -94,5 +94,6 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Classical ML & CV | Classification metrics; Model Cards; classical CV (IoU/NMS) — host CPU | [`engineering/ml-cv/REFERENCES.md`](./engineering/ml-cv/REFERENCES.md) |
 | Windows sysprog (façades) | Win32 conceptual docs; PE/COFF; ACL/SID; path limits — host sketches | [`systems/windows-sysprog/REFERENCES.md`](./systems/windows-sysprog/REFERENCES.md) |
 | Socket programming | POSIX.1 sockets/poll/getaddrinfo; RFC 3493; Stevens UNP | [`networks/socket-programming/REFERENCES.md`](./networks/socket-programming/REFERENCES.md) |
+| Networking / TCP/IP (deep) | RFC 791/8200; RFC 9293; RFC 5681; RFC 1191/8201; RFC 7323 | [`networks/networking/REFERENCES.md`](./networks/networking/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.
