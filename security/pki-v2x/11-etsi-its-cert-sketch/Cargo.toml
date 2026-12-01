@@ -1,0 +1,6 @@
+[package]
+name = "m11_etsi_its_cert_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

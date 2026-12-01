@@ -53,6 +53,8 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Messaging / SMSC | SMPP 3.4/5.0; 3GPP TS 23.040 / GSM 03.40; OASIS AMQP/MQTT; RFC 6120/6121 XMPP; RFC 2104 HMAC | [`networks/messaging/REFERENCES.md`](./networks/messaging/REFERENCES.md) |
 | Secrets / HSM / SE | NIST SP 800-57; PKCS#11; GlobalPlatform SE; FIPS 140-3 (high-level); Vault concepts (industry); RFC 7516 JWE | [`security/secrets-hsm/REFERENCES.md`](./security/secrets-hsm/REFERENCES.md) |
 | VA assessment | CVSS v3.1; NIST SP 800-115; CVE/NVD; CIS (high-level); Tenable.sc/VM workflow vocabulary (industry) | [`security/va-assessment/REFERENCES.md`](./security/va-assessment/REFERENCES.md) |
+| PKI + V2X PKI | RFC 5280; RFC 6960 OCSP; RFC 6962 CT; IEEE 1609.2; ETSI TS 103 097 / 102 941; SCMS (industry) | [`security/pki-v2x/REFERENCES.md`](./security/pki-v2x/REFERENCES.md) |
+| Messaging (ext) | RFC 5321 SMTP; 3501 IMAP; 2045/2046 MIME; STOMP; NATS; Kafka protocol; FIX; Matrix; ActivityPub; RFC 1459 IRC; RFC 8030 WebPush | [`networks/messaging-ext/REFERENCES.md`](./networks/messaging-ext/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |

@@ -1,0 +1,6 @@
+[package]
+name = "m02_san_eku_extensions"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

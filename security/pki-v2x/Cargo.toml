@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-pki-mindset",
+    "01-x509-tbs-fields-sketch",
+    "02-san-eku-extensions",
+    "03-chain-build-path",
+    "04-name-constraints-policy",
+    "05-crl-parse-sketch",
+    "06-ocsp-request-response-sketch",
+    "07-cert-lifecycle-enroll-renew-revoke",
+    "08-ct-sct-sketch",
+    "09-v2x-pki-mindset",
+    "10-ieee-1609-2-cert-sketch",
+    "11-etsi-its-cert-sketch",
+    "12-v2x-pseudonym-batch",
+    "13-v2x-crl-misbehavior-authority",
+    "14-scms-roles-raca-pca",
+    "15-policy-profile-validate",
+    "16-delivery-trust-store-ops"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.pkiv2x]
+description = "Hardcore PKI + V2X PKI sketches (Rust) — defensive validate/fail-closed/revocation/policy only; no key extraction, CA compromise, cert forgery, or V2X misbehavior attacks"

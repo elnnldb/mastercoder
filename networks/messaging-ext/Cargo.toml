@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-messaging-ext-mindset",
+    "01-smtp-command-reply",
+    "02-smtp-dot-stuffing-size-cap",
+    "03-imap-fetch-flags",
+    "04-mime-multipart-boundary",
+    "05-stomp-frame",
+    "06-nats-pub-sub-protocol",
+    "07-kafka-produce-fetch-sketch",
+    "08-rcs-mm4-interconnect-sketch",
+    "09-fix-tag-value",
+    "10-matrix-client-event-sketch",
+    "11-activitypub-inbox-sketch",
+    "12-irc-message-parse",
+    "13-webpush-vapid-envelope-sketch",
+    "14-jms-destination-mapping",
+    "15-partial-frame-reassembly",
+    "16-delivery-conformance-matrix"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.messaging_ext]
+description = "Hardcore other messaging protocols track (Rust) — SMTP/IMAP/MIME, STOMP, NATS, Kafka wire sketches, RCS/MM4, FIX, Matrix/ActivityPub, IRC, WebPush envelopes, JMS mapping; host-testable interop, no spam/injection/broker-abuse kits"

@@ -1,0 +1,6 @@
+[package]
+name = "m09_v2x_pki_mindset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

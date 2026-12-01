@@ -1,0 +1,6 @@
+[package]
+name = "m01_x509_tbs_fields_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

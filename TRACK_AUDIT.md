@@ -62,11 +62,13 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `networks/messaging/` | **NEW** Messaging / SMSC (16 modules, Rust): SMPP PDUs → SMSC route → GSM 03.40 TPDU → AMQP/MQTT/XMPP → signed webhooks → dedup/throttle. **No spam/SS7 exploits.** Capstones BRIEF-only. |
 | `security/secrets-hsm/` | **NEW** Vault/secret store/HSM/SE (16 modules, Rust): KV/lease → dynamic creds → policy → transit → PKCS#11 → SE APDU → attestation → rotation → break-glass → zeroize. Capstones BRIEF-only. |
 | `security/va-assessment/` | **NEW** Authorized VA (17 modules, Rust): RoE → asset CMDB → discovery/policy → auth scan gate → plugin/finding/CVSS → Tenable.sc/VM-style repo/export vocabulary → FP → remediation → continuous VA. **No exploits.** Capstones BRIEF-only. |
+| `security/pki-v2x/` | **NEW** PKI + V2X PKI (17 modules, Rust): X.509/SAN/EKU → chain → CRL/OCSP → CT → IEEE 1609.2 / ETSI ITS → PSE batch → SCMS roles → trust-store pin. **No forgery/compromise kits.** Capstones BRIEF-only. |
+| `networks/messaging-ext/` | **NEW** Other messaging protocols (17 modules, Rust): SMTP/IMAP/MIME → STOMP/NATS/Kafka → RCS/MM4 → FIX → Matrix/AP → IRC → WebPush → JMS map. Companion to `messaging/`. Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **46/46** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes newest: `networks/ip-services/`, `networks/messaging/`, `security/secrets-hsm/`, `security/va-assessment/`).
+- **48/48** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes newest: `security/pki-v2x/`, `networks/messaging-ext/`).
 
 ## Remaining next-wave gaps
 
@@ -95,6 +97,8 @@ cd mastercoder/networks/ip-services && cargo test --workspace --lib
 cd mastercoder/networks/messaging && cargo test --workspace --lib
 cd mastercoder/security/secrets-hsm && cargo test --workspace --lib
 cd mastercoder/security/va-assessment && cargo test --workspace --lib
+cd mastercoder/security/pki-v2x && cargo test --workspace --lib
+cd mastercoder/networks/messaging-ext && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

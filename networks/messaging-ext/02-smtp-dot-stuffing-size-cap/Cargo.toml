@@ -1,0 +1,9 @@
+[package]
+name = "m02_smtp_dot_stuffing_size_cap"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

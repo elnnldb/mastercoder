@@ -84,6 +84,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | API gateway edge | [`networks/api-gateway/`](./networks/api-gateway/) route → auth → rate limit → breaker → canary |
 | IP services protocols | [`networks/ip-services/`](./networks/ip-services/) DNS/DHCP/NTP/BGP/SNMP goldens |
 | Messaging / SMSC | [`networks/messaging/`](./networks/messaging/) SMPP → SMSC → TPDU → bus/webhooks |
+| Messaging (ext) | [`networks/messaging-ext/`](./networks/messaging-ext/) SMTP/IMAP/MIME → STOMP/NATS/Kafka/FIX/push |
 
 ### Critical remaining gaps (ranked)
 
@@ -172,6 +173,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Rate-limit / DDoS defense | [`security/controls/09-ddos-rate-limit-defense`](./security/controls/09-ddos-rate-limit-defense/) |
 | Vault / HSM / SE | [`security/secrets-hsm/`](./security/secrets-hsm/) KV/lease → PKCS#11 → SE → rotation/zeroize |
 | Authorized VA (scanner workflow) | [`security/va-assessment/`](./security/va-assessment/) assets → scan IR → CVSS/SLA → FP → continuous VA |
+| PKI + V2X PKI | [`security/pki-v2x/`](./security/pki-v2x/) X.509/CRL/OCSP/CT → 1609.2/ETSI/SCMS → trust-store |
 
 ### Critical remaining gaps (ranked)
 

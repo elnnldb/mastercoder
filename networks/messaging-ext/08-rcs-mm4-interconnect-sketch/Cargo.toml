@@ -1,0 +1,9 @@
+[package]
+name = "m08_rcs_mm4_interconnect_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
