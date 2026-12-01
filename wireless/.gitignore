@@ -1,0 +1,4 @@
+.lab_bin/
+*.o
+*.a
+.DS_Store

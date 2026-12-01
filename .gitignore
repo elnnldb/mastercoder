@@ -10,10 +10,11 @@ _gen/
 **/dist/
 **/coverage/
 
-# Rust / C / C++
+# Rust / C / C++ / embedded-style labs
 **/target/
 **/build/
 **/bin/
+**/.lab_bin/
 **/out/
 **/*.o
 **/*.a

@@ -15,6 +15,12 @@ ops-facing runtime (signals, drain, observability, resilience beyond retry, fuzz
 | `perl/` | Full track (15 modules) — new |
 | `shell/` | Full track (14 modules) — new |
 | `embedded/` | Full track (17 modules, host-sim HAL) — new |
+| `wireless/` | NFC / BLE / Wi-Fi contactless+RF (host-sim) — new |
+| `binary/` | Bits → ELF/PE/Mach-O → parsers — new |
+| `sysprog/` | Unix system programming (portable reactor) — new |
+| `crypto/` | Applied cryptography (correct-use / defensive) — new |
+| `data-systems/` | Queues, cache, vector DB, HA, data-intensive — new |
+| `iot-ot/` | IoT + OT (MQTT, PLC/Modbus sketches, safety) — new |
 | `c/` | `18-signals-shutdown`, `19-sockets-backpressure` |
 | `cpp/` | `17-stop-token-shutdown`, `18-resilience` |
 | `zig/` | `13-io-evented-shutdown`, `14-resilience` |

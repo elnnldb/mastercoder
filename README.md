@@ -19,6 +19,12 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Zig | [`zig/`](./zig/) | Comptime → allocators → build |
 | Swift | [`swift/`](./swift/) | Optionals → concurrency → SPM |
 | Embedded C | [`embedded/`](./embedded/) | MMIO → IRQ → OTA → host-sim HAL |
+| Wireless (NFC/BLE/Wi-Fi) | [`wireless/`](./wireless/) | RF → NFC/SE → BLE → 802.11 → coex |
+| Binary formats | [`binary/`](./binary/) | Bits → ELF/PE/Mach-O → parsers → delivery |
+| Unix system programming | [`sysprog/`](./sysprog/) | fork → IPC → portable reactor → security |
+| Applied cryptography | [`crypto/`](./crypto/) | Correct-use: KDF → AEAD → keys → KMS |
+| Data systems | [`data-systems/`](./data-systems/) | Messaging → cache → vectors → HA → SLOs |
+| IoT + OT | [`iot-ot/`](./iot-ot/) | MQTT/edge → PLC/Modbus sketches → safety → fleet |
 
 ## Quick start
 
@@ -28,6 +34,12 @@ cd rust && cargo test --workspace
 cd ds && cargo test --workspace
 cd c && make test
 cd embedded && make test
+cd wireless && make test
+cd binary && make test
+cd sysprog && make test
+cd crypto && make venv && make test
+cd data-systems && make venv && make test
+cd iot-ot && make venv && make test
 cd cpp && make test
 cd java && ./scripts/run-lab.sh 00-01
 cd kotlin && ./scripts/run-lab.sh 00-01

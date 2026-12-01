@@ -1,0 +1,21 @@
+# Hardcore programmer alignment — Crypto
+
+Not “implement AES.” **Ship systems that use crypto correctly** — threat models,
+primitive selection, nonce discipline, KDFs, AEAD, key lifecycle, side-channel
+awareness, and envelope encryption with KMS/HSM mental models.
+
+| Hardcore trait | How this track trains it |
+|----------------|--------------------------|
+| Mental models | Confidentiality vs integrity vs authenticity |
+| Failure-first | Nonce reuse, RNG failure, key-in-logs |
+| Ownership | Key lifecycle, rotation windows, wipe |
+| Testability | encrypt/decrypt round-trip oracles |
+| Delivery | Envelope encryption; never invent TLS |
+| Security | Constant-time compare; domain separation |
+
+## Explicit non-goals
+
+- Breaking production cryptography
+- Ransomware, stealers, bypass kits
+- Real cryptanalysis challenges as the learning goal
+- Replacing vetted libraries with homemade ciphers in production

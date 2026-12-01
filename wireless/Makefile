@@ -1,0 +1,27 @@
+# Hardcore curriculum — portable C11 + host sim
+CC      ?= cc
+CFLAGS  ?= -std=c11 -Wall -Wextra -Wpedantic -O0 -g
+BIN_DIR := .lab_bin
+
+.PHONY: lab test clean list help
+
+help:
+	@echo "make lab ID=00-01   — compile and run one lab (links sim/)"
+	@echo "make test           — run all labs"
+	@echo "make list           — list lab IDs"
+	@echo "make clean          — remove build artifacts"
+
+list:
+	@./scripts/run-lab.sh --list
+
+lab:
+ifndef ID
+	$(error Usage: make lab ID=00-01)
+endif
+	@./scripts/run-lab.sh $(ID)
+
+test:
+	@./scripts/run-lab.sh --all
+
+clean:
+	rm -rf $(BIN_DIR)

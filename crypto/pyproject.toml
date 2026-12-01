@@ -1,0 +1,31 @@
+[project]
+name = "mastercoder-crypto"
+version = "0.0.1"
+description = "Hardcore applied cryptography for engineers (defensive / correct-use)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
+pythonpath = [
+  "00-threat-model-crypto",
+  "01-hashing-integrity",
+  "02-mac-hmac",
+  "03-kdf-password",
+  "04-rng-secrets",
+  "05-symmetric-aead-sketch",
+  "06-nonce-iv-misuse",
+  "07-asymmetric-sign-verify",
+  "08-certs-pki-sketch",
+  "09-tls-handshake-mental-model",
+  "10-key-lifecycle-rotation",
+  "11-sidechannel-awareness",
+  "12-xp-testing-oracles",
+  "13-production-issues",
+  "14-secure-protocols-design",
+  "15-delivery-hsm-kms-sketch",
+]

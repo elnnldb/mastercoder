@@ -1,0 +1,17 @@
+# 03 — BLE GAP / GATT
+
+Advertising PDUs and attribute tables are the BLE surface.
+
+## Labs
+
+- `03-01` — Adv PDU parse
+- `03-02` — GATT attr table
+
+```bash
+make lab ID=03-01
+```
+
+## Checkpoint
+
+1. How are AD structures length-prefixed?
+2. What does ATT deny on missing read perm?

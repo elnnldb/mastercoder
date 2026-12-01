@@ -1,0 +1,12 @@
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+/build/
+/.lab_bin/
+__pycache__/
+_gen_*.py
+*.dSYM/
+.DS_Store
