@@ -1,0 +1,5 @@
+[package]
+name = "m01_dockerfile_instruction_ir"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

@@ -98,5 +98,6 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Web2 platform | RFC 6454 Origin; RFC 6265bis cookies; RFC 9110/9111; Fetch CORS; OWASP CSRF/Secure Headers | [`engineering/web2/REFERENCES.md`](./engineering/web2/REFERENCES.md) |
 | Blockchain fundamentals | Hash chaining / Merkle; Bitcoin/Ethereum conceptual models; NIST hash; fee/reorg practice — no mainnet keys | [`security/blockchain/REFERENCES.md`](./security/blockchain/REFERENCES.md) |
 | Smart contracts (EVM façades) | Solidity ABI/storage; EIP-20; EIP-1967 proxy; CEI/reentrancy patterns — defensive host façades | [`security/smart-contracts/REFERENCES.md`](./security/smart-contracts/REFERENCES.md) |
+| Docker engine | Dockerfile reference; BuildKit cache; Compose spec; Registry HTTP API V2; OCI Image/Runtime — no live daemon | [`systems/docker/REFERENCES.md`](./systems/docker/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

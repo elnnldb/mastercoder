@@ -81,10 +81,11 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `engineering/web2/` | **NEW** Web2 platform (14 modules, Rust): origin/SameSite → cookies/sessions → CSRF/CORS → REST/cache/ETag → SPA auth → rate/upload/headers → delivery. |
 | `security/blockchain/` | **NEW** Blockchain fundamentals (14 modules, Rust): hash-link/Merkle → PoW/PoS sketches → UTXO/account → sig gate → fees/reorg/light client/bridge caps. **No mainnet keys.** |
 | `security/smart-contracts/` | **NEW** Smart contracts / EVM façades (14 modules, Rust): ABI/calldata/storage → msg.sender → CEI/reentrancy → ERC-20 invariants → proxy admin. **Defensive only — no exploit kits.** |
+| `systems/docker/` | **NEW** Docker engine (14 modules, Rust): Dockerfile IR → layer cache/multi-stage → context/dockerignore → tag/digest → create/mounts/ports → Compose deps → registry scope → non-root delivery. **No live daemon / escape kits.** |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **69/69** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **70/70** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
 - Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
@@ -92,7 +93,8 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 1. **Capstones mostly BRIEF-only** — runnable harnesses exist on select tracks; most BRIEFs still placeholder.
 2. **Sketches** — **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
 3. **Wave E (2026-12-01):** closed residual curriculum gaps — eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh + ledger/chaos/ML-CV/Windows — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
-4. **Wave F (2026-12-01):** Web2 + blockchain + smart-contracts tracks — **69** tracks.
+4. **Wave F (2026-12-01):** Web2 + blockchain + smart-contracts tracks.
+5. **Wave G (2026-12-01):** Docker engine track — **70** tracks.
 
 ## Verify
 

@@ -11,5 +11,7 @@ Low-level systems programming, binaries, compute, and debug/RE (mostly portable 
 | [`compute/`](./compute/) | Latency → caches → SIMD → GPU host sims | [START_HERE](./compute/START_HERE.md) |
 | [`re-debug/`](./re-debug/) | Debugger model → toy RE → safe scope | [START_HERE](./re-debug/START_HERE.md) |
 | [`containers-k8s/`](./containers-k8s/) | OCI → PodSpec → Services → NetPol → HPA/RBAC (host-testable) | [START_HERE](./containers-k8s/START_HERE.md) |
+| [`docker/`](./docker/) | Dockerfile/cache → tag/digest → Compose → non-root gates (no live daemon) | [START_HERE](./docker/START_HERE.md) |
+| [`windows-sysprog/`](./windows-sysprog/) | Win32 HANDLE/path/ACL/job/PE host sketches | [START_HERE](./windows-sysprog/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

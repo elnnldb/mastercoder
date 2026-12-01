@@ -12,7 +12,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 |-------|--------------------|
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
-| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`windows-sysprog`](./systems/windows-sysprog/) |
+| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/) |
 | [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
@@ -94,6 +94,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Web2 platform | [`engineering/web2/`](./engineering/web2/) | Rust | Origin/cookies/sessions → CSRF/CORS → REST/cache → SPA auth → headers |
 | Blockchain fundamentals | [`security/blockchain/`](./security/blockchain/) | Rust | Hash-link/Merkle → PoW/PoS → UTXO/account → fees/reorg — no mainnet keys |
 | Smart contracts (EVM façades) | [`security/smart-contracts/`](./security/smart-contracts/) | Rust | ABI/storage → CEI/reentrancy → ERC-20 invariants → proxy admin — defensive |
+| Docker engine | [`systems/docker/`](./systems/docker/) | Rust | Dockerfile/cache/multi-stage → tag/digest → mounts/ports/Compose → non-root gates |
 
 ## Quick start
 
@@ -172,6 +173,7 @@ cd systems/windows-sysprog && cargo test --workspace --lib
 cd engineering/web2 && cargo test --workspace --lib
 cd security/blockchain && cargo test --workspace --lib
 cd security/smart-contracts && cargo test --workspace --lib
+cd systems/docker && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

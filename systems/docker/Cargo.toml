@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-docker-mindset",
+    "01-dockerfile-instruction-ir",
+    "02-layer-cache-invalidation",
+    "03-multi-stage-select",
+    "04-build-context-dockerignore",
+    "05-image-tag-digest-ref",
+    "06-container-create-config",
+    "07-volume-bind-mount-policy",
+    "08-port-publish-map",
+    "09-network-bridge-isolation",
+    "10-compose-service-deps",
+    "11-registry-auth-scope",
+    "12-rootless-nonroot-user",
+    "13-delivery-docker-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
