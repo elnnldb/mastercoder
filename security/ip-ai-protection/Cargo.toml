@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ip-ai-mindset",
+    "01-ownership-training-data-provenance",
+    "02-license-compat-matrix",
+    "03-code-snippet-origin-scan",
+    "04-model-card-ip-fields",
+    "05-output-filter-copyright-suspect",
+    "06-watermark-detect-sketch",
+    "07-prompt-caching-confidentiality",
+    "08-rag-corpus-acl",
+    "09-trade-secret-egress-gate",
+    "10-employee-ai-use-policy",
+    "11-third-party-tos-ingest-gate",
+    "12-generated-code-sbom-link",
+    "13-dmca-takedown-workflow-sketch",
+    "14-model-weight-access-control",
+    "15-eval-leakage-prevention",
+    "16-delivery-ip-review-gate",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.ip_ai_protection]
+description = "Hardcore IP protection in the Age of AI (Rust) — copyright/patent/TS/™ vs AI outputs, provenance, SPDX compat, origin scan sketches, model-card IP fields, output copyright gates, watermark detect fields, prompt-cache tenant isolation, RAG ACL, trade-secret egress, employee AI policy, ToS ingest flags, SBOM attribution, DMCA workflow sketch, weight export ACL, eval leakage, IP release checklist; defensive/compliance/fail-closed only — no piracy, DRM circumvention, or model-steal kits"

@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-dpi-ethics-authorization",
+    "01-capture-ring-lossless-sketch",
+    "02-frame-parse-ethernet-ip",
+    "03-tcp-stream-reassembly-sketch",
+    "04-http-request-line-headers",
+    "05-l7-protocol-classify",
+    "06-dpi-rule-match",
+    "07-rewrite-http-host-header",
+    "08-checksum-repair-ipv4-tcp",
+    "09-tls-record-boundary-parse",
+    "10-authorized-tls-decrypt-fixture",
+    "11-egress-encrypt-aead-sketch",
+    "12-policy-decrypt-allowlist",
+    "13-zero-copy-slice-pipeline",
+    "14-backpressure-drop-metrics",
+    "15-partial-frame-caps",
+    "16-delivery-dpi-conformance"
+]
+# Capstones under projects/ are standalone — see projects/README.md.
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.dpipipeline]
+description = "Hardcore authorized DPI pipeline (Rust) — lossless parse/inspect/rewrite/crypto boundaries; lab fixtures only"

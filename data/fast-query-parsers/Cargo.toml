@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-parser-mindset",
+    "01-byte-span-zero-copy",
+    "02-lexer-handwritten",
+    "03-streaming-chunk-reassembly",
+    "04-json-pointer-extract-lossless",
+    "05-csv-rfc4180-exact",
+    "06-sql-subset-select-parse",
+    "07-sql-parameter-bind-positions",
+    "08-jql-like-field-ops",
+    "09-jql-precedence-parens",
+    "10-query-normalize-canonical",
+    "11-error-offset-diagnostics",
+    "12-fuzz-oracle-roundtrip",
+    "13-bomb-caps-depth-length",
+    "14-simd-whitespace-skip-sketch",
+    "15-arena-ast-allocation",
+    "16-delivery-parser-bench-gate",
+]
+# Capstones under projects/ are standalone — see projects/README.md.
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.fast_query_parsers]
+description = "Hardcore fast efficient lossless string & custom query parsing (Rust) — zero-copy/streaming/exact round-trip; JQL-like & SQL subset; SIMD-friendly mental models without nightly"

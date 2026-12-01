@@ -1,0 +1,8 @@
+[package]
+name = "tls_policy_gate"
+version = "0.1.0"
+edition = "2021"
+description = "SNI/dest decrypt allowlist (fail-closed) (authorized lab)"
+license = "MIT"
+
+[workspace]

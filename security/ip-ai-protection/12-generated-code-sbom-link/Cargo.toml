@@ -1,0 +1,6 @@
+[package]
+name = "m12_generated_code_sbom"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

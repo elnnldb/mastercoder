@@ -1,0 +1,5 @@
+[package]
+name = "m01_capture_ring_lossless_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

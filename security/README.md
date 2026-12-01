@@ -15,5 +15,6 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`iam-identity/`](./iam-identity/) | IAM: principals → OAuth/OIDC/JWT → FIDO → MFA → KYC → BYOD → SCIM → access review | [START_HERE](./iam-identity/START_HERE.md) |
 | [`va-assessment/`](./va-assessment/) | Authorized VA: RoE → inventory → scan IR → CVSS/SLA → FP → report | [START_HERE](./va-assessment/START_HERE.md) |
 | [`digital-forensics/`](./digital-forensics/) | Authorized DF: custody → hash/image → FS/timeline → memory/PCAP → report/seal | [START_HERE](./digital-forensics/START_HERE.md) |
+| [`ip-ai-protection/`](./ip-ai-protection/) | IP in Age of AI: provenance → SPDX → origin/output gates → RAG ACL → TS egress → SBOM → weight ACL → release | [START_HERE](./ip-ai-protection/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

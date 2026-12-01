@@ -13,11 +13,11 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
 | [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/) |
-| [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/) |
+| [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
 | [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
@@ -80,6 +80,9 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Containers / Kubernetes | [`systems/containers-k8s/`](./systems/containers-k8s/) | Rust | OCI → Pod/probes → Service/Ingress → NetPol → HPA/RBAC → rollout |
 | CI/CD supply chain | [`engineering/cicd-supply-chain/`](./engineering/cicd-supply-chain/) | Rust | Pipeline IR → SBOM/SLSA → admission → canary → provenance consumer |
 | WebRTC | [`networks/webrtc/`](./networks/webrtc/) | Rust | SDP/ICE → RTP/RTCP → jitter/NACK → SFU → BWE → call QoS |
+| IP protection (Age of AI) | [`security/ip-ai-protection/`](./security/ip-ai-protection/) | Rust | Provenance → SPDX → origin/output gates → RAG ACL → release |
+| Fast lossless query parsers | [`data/fast-query-parsers/`](./data/fast-query-parsers/) | Rust | Spans → CSV/SQL/JQL → streaming → bomb caps → bench gate |
+| DPI pipeline (authorized) | [`networks/dpi-pipeline/`](./networks/dpi-pipeline/) | Rust | Lossless parse → classify/rewrite → TLS/AEAD policy |
 
 ## Quick start
 
@@ -144,6 +147,9 @@ cd data/sql-rdbms && cargo test --workspace --lib
 cd systems/containers-k8s && cargo test --workspace --lib
 cd engineering/cicd-supply-chain && cargo test --workspace --lib
 cd networks/webrtc && cargo test --workspace --lib
+cd security/ip-ai-protection && cargo test --workspace --lib
+cd data/fast-query-parsers && cargo test --workspace --lib
+cd networks/dpi-pipeline && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

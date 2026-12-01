@@ -1,0 +1,6 @@
+[package]
+name = "m02_license_compat_matrix"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

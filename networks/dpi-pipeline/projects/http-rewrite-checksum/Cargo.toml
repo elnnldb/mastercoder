@@ -1,0 +1,8 @@
+[package]
+name = "http_rewrite_checksum"
+version = "0.1.0"
+edition = "2021"
+description = "Host rewrite on copy + IPv4 header checksum repair (authorized lab)"
+license = "MIT"
+
+[workspace]

@@ -85,6 +85,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | IP services protocols | [`networks/ip-services/`](./networks/ip-services/) DNS/DHCP/NTP/BGP/SNMP goldens |
 | Messaging / SMSC | [`networks/messaging/`](./networks/messaging/) SMPP → SMSC → TPDU → bus/webhooks |
 | Messaging (ext) | [`networks/messaging-ext/`](./networks/messaging-ext/) SMTP/IMAP/MIME → STOMP/NATS/Kafka/FIX/push |
+| Authorized DPI | [`networks/dpi-pipeline/`](./networks/dpi-pipeline/) lossless parse → rewrite → TLS/AEAD policy |
 
 ### Critical remaining gaps (ranked)
 
@@ -107,13 +108,15 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Messaging backpressure / SLOs / HA failures | [`data/data-systems/04-backpressure-flow-control`](./data/data-systems/04-backpressure-flow-control/), [`data/data-systems/14-observability-slos`](./data/data-systems/14-observability-slos/), [`data/data-systems/16-production-failures`](./data/data-systems/16-production-failures/) |
 | Compression bombs | [`data/compression/14-security-zip-bomb-awareness`](./data/compression/14-security-zip-bomb-awareness/) |
 | Schema registry sketch | [`data/data-formats/16-delivery-schema-registry-sketch`](./data/data-formats/16-delivery-schema-registry-sketch/) |
+| SQL / RDBMS | [`data/sql-rdbms/`](./data/sql-rdbms/) isolation/MVCC/WAL/online DDL/PITR |
+| Lossless query parsers | [`data/fast-query-parsers/`](./data/fast-query-parsers/) spans → CSV/SQL/JQL → streaming/bench |
 
 ### Critical remaining gaps (ranked)
 
-1. **Online schema cutover** — evolution + codegen compat exist; missing dual-read/dual-write, expand/contract migrations under live traffic.
+1. **Online schema cutover under live traffic** — sql-rdbms expand/contract exists; dual-read/dual-write brownout drills still thin.
 2. **Poison-message / DLQ topology** — data-systems HA covers many failures; dead-letter + replay idempotency under partial commit needs a dedicated lab.
 3. **Registry / compatibility CI gates** — registry is a sketch; no enforced FULL_TRANSITIVE-style check in a pipeline façade.
-4. **Streaming inflate memory caps under adversarial members** — compression bomb awareness exists; multi-member gzip resource accounting can go deeper.
+4. **Production Jira/DB wire adapters** — fast-query-parsers are host grammars; no live JQL/JDBC harness.
 
 ---
 
@@ -176,6 +179,7 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | PKI + V2X PKI | [`security/pki-v2x/`](./security/pki-v2x/) X.509/CRL/OCSP/CT → 1609.2/ETSI/SCMS → trust-store |
 | IAM / identity | [`security/iam-identity/`](./security/iam-identity/) OAuth/JWT/FIDO → KYC → BYOD → SCIM → access review |
 | Digital forensics | [`security/digital-forensics/`](./security/digital-forensics/) custody → FS/timeline → memory/PCAP → report/seal |
+| IP protection (AI age) | [`security/ip-ai-protection/`](./security/ip-ai-protection/) provenance → SPDX → output/RAG ACL → release |
 
 ### Critical remaining gaps (ranked)
 

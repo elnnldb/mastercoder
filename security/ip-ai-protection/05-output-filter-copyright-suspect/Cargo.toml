@@ -1,0 +1,6 @@
+[package]
+name = "m05_output_filter_copyright"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

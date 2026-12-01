@@ -1,0 +1,8 @@
+[package]
+name = "dpi_drop_metrics"
+version = "0.1.0"
+edition = "2021"
+description = "Explicit DropReason counters under backpressure (authorized lab)"
+license = "MIT"
+
+[workspace]

@@ -1,0 +1,5 @@
+[package]
+name = "m13_zero_copy_slice_pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

@@ -1,0 +1,8 @@
+[package]
+name = "tcp_reassembly_lab"
+version = "0.1.0"
+edition = "2021"
+description = "Contiguous assemble; gaps → NeedMore (no invent) (authorized lab)"
+license = "MIT"
+
+[workspace]

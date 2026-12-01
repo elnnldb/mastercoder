@@ -1,0 +1,8 @@
+[package]
+name = "aead_egress_lab"
+version = "0.1.0"
+edition = "2021"
+description = "Seal with key id; tag verify on open (authorized lab)"
+license = "MIT"
+
+[workspace]

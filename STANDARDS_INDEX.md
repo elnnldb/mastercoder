@@ -62,6 +62,9 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Containers / Kubernetes | OCI Image Spec; Kubernetes API; CRI; RBAC | [`systems/containers-k8s/REFERENCES.md`](./systems/containers-k8s/REFERENCES.md) |
 | CI/CD supply chain | SLSA; in-toto; SPDX/CycloneDX; Sigstore; NIST SSDF | [`engineering/cicd-supply-chain/REFERENCES.md`](./engineering/cicd-supply-chain/REFERENCES.md) |
 | WebRTC | RFC 8829 JSEP; RFC 8445 ICE; RFC 3550 RTP; RFC 3711 SRTP; WebRTC W3C | [`networks/webrtc/REFERENCES.md`](./networks/webrtc/REFERENCES.md) |
+| IP protection (AI age) | SPDX; copyright/Berne (high-level); EU AI Act transparency; NIST AI RMF; OWASP LLM; model cards | [`security/ip-ai-protection/REFERENCES.md`](./security/ip-ai-protection/REFERENCES.md) |
+| Fast query parsers | RFC 4180 CSV; RFC 8259 JSON; SQL/JQL industry; Unicode TR#31 (light) | [`data/fast-query-parsers/REFERENCES.md`](./data/fast-query-parsers/REFERENCES.md) |
+| DPI pipeline (authorized) | RFC 791/8200/793; RFC 9110; RFC 8446; NIST SP 800-94; AEAD; PCAP | [`networks/dpi-pipeline/REFERENCES.md`](./networks/dpi-pipeline/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |

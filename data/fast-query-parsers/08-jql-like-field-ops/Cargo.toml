@@ -1,0 +1,9 @@
+[package]
+name = "m08_jql_like_field_ops"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

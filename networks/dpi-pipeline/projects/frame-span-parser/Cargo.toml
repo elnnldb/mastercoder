@@ -1,0 +1,8 @@
+[package]
+name = "frame_span_parser"
+version = "0.1.0"
+edition = "2021"
+description = "Exact Ethernet/IPv4 spans; reject truncated (authorized lab)"
+license = "MIT"
+
+[workspace]

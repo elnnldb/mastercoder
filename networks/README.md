@@ -2,7 +2,8 @@
 
 Packets, app-layer protocols, classic IP services, messaging/SMSC, wireless
 (NFC/BLE/Wi-Fi), API gateway core, defensive firewall/proxy control-plane sketches,
-and WebRTC real-time media/data peer engineering.
+WebRTC real-time media/data peer engineering, and authorized DPI pipeline
+(parse/inspect/rewrite/crypto boundaries).
 
 | Track | Focus | Start |
 |-------|-------|-------|
@@ -15,5 +16,6 @@ and WebRTC real-time media/data peer engineering.
 | [`api-gateway/`](./api-gateway/) | Gateway core: route/auth/limit/breaker (Rust) | [START_HERE](./api-gateway/START_HERE.md) |
 | [`firewall-proxy/`](./firewall-proxy/) | ACL/stateful/NAT/zones → proxy/WAF policy sketches (Rust) | [START_HERE](./firewall-proxy/START_HERE.md) |
 | [`webrtc/`](./webrtc/) | SDP/ICE → RTP/RTCP → jitter/NACK → SFU → BWE → call QoS | [START_HERE](./webrtc/START_HERE.md) |
+| [`dpi-pipeline/`](./dpi-pipeline/) | Authorized DPI: lossless parse → inspect/rewrite → TLS/AEAD policy | [START_HERE](./dpi-pipeline/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

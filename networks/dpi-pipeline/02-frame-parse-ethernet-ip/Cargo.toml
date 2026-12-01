@@ -1,0 +1,5 @@
+[package]
+name = "m02_frame_parse_ethernet_ip"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

@@ -1,4 +1,4 @@
-# MasterCoder — track audit (55 tracks)
+# MasterCoder — track audit (58 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 
@@ -71,10 +71,13 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `systems/containers-k8s/` | **NEW** Containers/K8s (16 modules, Rust): OCI → Pod/probes → Service/Ingress → NetPol → HPA/RBAC → rollout. Host-testable without cluster. |
 | `engineering/cicd-supply-chain/` | **NEW** CI/CD supply chain (16 modules, Rust): pipeline IR → SBOM/SLSA → Sigstore → admission → canary → provenance consumer. |
 | `networks/webrtc/` | **NEW** WebRTC (16 modules, Rust): SDP/ICE → RTP/RTCP → jitter/NACK → SFU → BWE → call QoS. |
+| `security/ip-ai-protection/` | **NEW** IP in Age of AI (17 modules, Rust): provenance → SPDX → origin/output → watermark → RAG ACL → trade-secret egress → DMCA workflow → weight ACL → release gate. **No piracy/DRM-circumvent/model-steal kits.** |
+| `data/fast-query-parsers/` | **NEW** Fast lossless parsers (17 modules, Rust): zero-copy spans → lexer → CSV/SQL/JQL → streaming → fuzz roundtrip → bomb caps → bench gate. |
+| `networks/dpi-pipeline/` | **NEW** Authorized DPI (17 modules, Rust): ethics → lossless capture → L3–L7 parse → rewrite/checksum → TLS policy + lab-key decrypt → AEAD egress → drop metrics. **No unauthorized sniff/MITM kits.** |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **55/55** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **58/58** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
 - Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
@@ -113,6 +116,9 @@ cd mastercoder/data/sql-rdbms && cargo test --workspace --lib
 cd mastercoder/systems/containers-k8s && cargo test --workspace --lib
 cd mastercoder/engineering/cicd-supply-chain && cargo test --workspace --lib
 cd mastercoder/networks/webrtc && cargo test --workspace --lib
+cd mastercoder/security/ip-ai-protection && cargo test --workspace --lib
+cd mastercoder/data/fast-query-parsers && cargo test --workspace --lib
+cd mastercoder/networks/dpi-pipeline && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

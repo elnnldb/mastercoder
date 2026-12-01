@@ -1,0 +1,5 @@
+[package]
+name = "m11_egress_encrypt_aead_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
