@@ -1,0 +1,12 @@
+[package]
+name = "m06_brainpool_p256r1_ecdsa"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+openssl = { workspace = true }

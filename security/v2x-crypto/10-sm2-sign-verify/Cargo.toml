@@ -1,0 +1,13 @@
+[package]
+name = "m10_sm2_sign_verify"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+sm2 = { workspace = true }
+rand_core = { workspace = true }

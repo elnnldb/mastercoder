@@ -233,3 +233,5 @@ Cleared remaining `lab_*.rs` &lt;25 LOC; +16 priority runnable capstones (crypto
 | Track | Focus |
 |-------|--------|
 | [`systems/runtime-debug/`](./systems/runtime-debug/) | PID attach SM · stacktraces · dumps · Valgrind/ASan |
+
+- **`security/v2x-crypto`** (SOLID): AES-128-CCM, AES-CMAC, ECIES-1609 teaching, ECDSA P-256, BrainpoolP256r1 (OpenSSL), ECQV reconstruct, butterfly HKDF, SM2/SM3/SM4.

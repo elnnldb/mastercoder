@@ -27,7 +27,7 @@ V2X roles and cert types as data.
 - Start: [START_HERE.md](./START_HERE.md)
 - Standards: [REFERENCES.md](./REFERENCES.md)
 
-Companion: [`../crypto/`](../crypto/), [`../secrets-hsm/`](../secrets-hsm/),
+Companion: [`../crypto/`](../crypto/), [`../v2x-crypto/`](../v2x-crypto/), [`../secrets-hsm/`](../secrets-hsm/),
 [`../../networks/wireless/`](../../networks/wireless/).
 
 ```bash

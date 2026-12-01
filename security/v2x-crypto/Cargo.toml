@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-v2x-crypto-mindset",
+    "01-suite-algorithm-ids",
+    "02-aes128-ccm",
+    "03-aes-cmac",
+    "04-ecies-1609",
+    "05-ecdsa-p256-1609",
+    "06-brainpool-p256r1-ecdsa",
+    "07-implicit-cert-ecqv",
+    "08-butterfly-key-expansion",
+    "09-sm3-hash",
+    "10-sm2-sign-verify",
+    "11-sm4-cipher",
+    "12-delivery-v2x-crypto-gate",
+    "projects/v2x-crypto-harness",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+aes = "0.8"
+ccm = "0.5"
+cmac = "0.7"
+sha2 = "0.10"
+hkdf = "0.12"
+p256 = { version = "0.13", features = ["ecdsa", "ecdh", "arithmetic"] }
+ecdsa = { version = "0.16", features = ["arithmetic"] }
+elliptic-curve = { version = "0.13", features = ["ecdh"] }
+sm2 = { version = "0.13", features = ["dsa", "arithmetic"] }
+sm3 = "0.4"
+sm4 = "0.5"
+cipher = "0.4"
+cbc = { version = "0.1", features = ["alloc"] }
+rand_core = { version = "0.6", features = ["getrandom"] }
+openssl = "0.10"
+hex-literal = "0.4"

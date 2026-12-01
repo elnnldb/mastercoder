@@ -17,7 +17,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/), [`otp-captcha`](./security/otp-captcha/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/), [`otp-captcha`](./security/otp-captcha/), [`v2x-crypto`](./security/v2x-crypto/) |
 | [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/), [`bdd`](./engineering/bdd/), [`extreme-programming`](./engineering/extreme-programming/), [`async-parallel`](./engineering/async-parallel/), [`error-handling`](./engineering/error-handling/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
@@ -106,6 +106,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Async & parallel | [`engineering/async-parallel/`](./engineering/async-parallel/) | Rust | Futures/poll → cancel/timeout → work-steal → pipeline/backpressure → delivery |
 | Error handling & exceptions | [`engineering/error-handling/`](./engineering/error-handling/) | Rust | Panic vs Result → typed codes/chains → errno/retry → envelopes/redact → breaker/gate |
 | HOTP / TOTP / CAPTCHA | [`security/otp-captcha/`](./security/otp-captcha/) | Rust | HMAC-SHA1 → HOTP/TOTP RFC vectors → replay/skew → CAPTCHA bind/PoW/lockout |
+| V2X crypto suite | [`security/v2x-crypto/`](./security/v2x-crypto/) | Rust | AES-CCM/CMAC → ECIES → ECDSA P-256/Brainpool → ECQV/butterfly → SM2/SM3/SM4 |
 | Runtime debugging | [`systems/runtime-debug/`](./systems/runtime-debug/) | Rust | ptrace attach SM → unwind/symbolicate → core/minidump → Valgrind/ASan → dump redact |
 
 ## Quick start
@@ -197,6 +198,7 @@ cd systems/thread-safety && cargo test --workspace --lib
 cd engineering/async-parallel && cargo test --workspace --lib
 cd engineering/error-handling && cargo test --workspace --lib
 cd security/otp-captcha && cargo test --workspace --lib
+cd security/v2x-crypto && cargo test --workspace --lib
 cd systems/runtime-debug && cargo test --workspace --lib
 ```
 

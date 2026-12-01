@@ -1,0 +1,14 @@
+[package]
+name = "m02_aes128_ccm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+aes = { workspace = true }
+ccm = { workspace = true }
+rand_core = { workspace = true }

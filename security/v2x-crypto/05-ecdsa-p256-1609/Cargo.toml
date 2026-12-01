@@ -1,0 +1,15 @@
+[package]
+name = "m05_ecdsa_p256_1609"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+p256 = { workspace = true }
+sha2 = { workspace = true }
+rand_core = { workspace = true }
+elliptic-curve = { workspace = true }
