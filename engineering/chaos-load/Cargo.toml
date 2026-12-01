@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-chaos-mindset",
+    "01-load-profile",
+    "02-virtual-users",
+    "03-latency-histogram",
+    "04-error-budget-load",
+    "05-fault-timeout",
+    "06-fault-partition",
+    "07-bulkhead",
+    "08-retry-storm-guard",
+    "09-circuit-under-chaos",
+    "10-soak-test-gate",
+    "11-regression-baseline",
+    "12-blast-radius",
+    "13-delivery-chaos-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

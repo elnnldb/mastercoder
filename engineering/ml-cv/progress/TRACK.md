@@ -1,0 +1,30 @@
+# Progress
+
+- [ ] `00-01` ml-cv-mindset
+- [ ] `00-02` ml-cv-mindset
+- [ ] `01-01` tensor-layout
+- [ ] `01-02` tensor-layout
+- [ ] `02-01` dataset-split
+- [ ] `02-02` dataset-split
+- [ ] `03-01` precision-recall
+- [ ] `03-02` precision-recall
+- [ ] `04-01` confusion-matrix
+- [ ] `04-02` confusion-matrix
+- [ ] `05-01` linear-model-sketch
+- [ ] `05-02` linear-model-sketch
+- [ ] `06-01` feature-scale
+- [ ] `06-02` feature-scale
+- [ ] `07-01` kmeans-step-sketch
+- [ ] `07-02` kmeans-step-sketch
+- [ ] `08-01` image-buffer-rgb
+- [ ] `08-02` image-buffer-rgb
+- [ ] `09-01` convolution-sketch
+- [ ] `09-02` convolution-sketch
+- [ ] `10-01` nms-bbox
+- [ ] `10-02` nms-bbox
+- [ ] `11-01` eval-harness
+- [ ] `11-02` eval-harness
+- [ ] `12-01` model-card
+- [ ] `12-02` model-card
+- [ ] `13-01` delivery-ml-gate
+- [ ] `13-02` delivery-ml-gate

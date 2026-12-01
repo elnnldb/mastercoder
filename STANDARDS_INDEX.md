@@ -89,5 +89,9 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Malware analysis (defensive) | NIST SP 800-61; PE/COFF; ELF; FIPS 180-4; ISO 32000 / MS-CFB triage; MITRE ATT&CK / Sigma (mapping) | [`security/malware-analysis/REFERENCES.md`](./security/malware-analysis/REFERENCES.md) |
 | Purple team (authorized) | MITRE ATT&CK; NIST SP 800-61; Cyber Kill Chain; PTES; NIST CSF | [`security/purple-team/REFERENCES.md`](./security/purple-team/REFERENCES.md) |
 | Game development (engine core) | **Glenn Fiedler Fix Your Timestep!**; **IEEE 754**; **glTF 2.0** (Khronos) asset IR; ECS/DOD (Mike Acton / Unity DOTS concepts); Valve Source snapshot interp (industry); RFC 3550 timing analogy | [`games/game-dev/REFERENCES.md`](./games/game-dev/REFERENCES.md) |
+| Ledger & payments | Double-entry practice; ISO 4217 minor units; PCI DSS scope awareness (no PAN in labs) | [`data/ledger-payments/REFERENCES.md`](./data/ledger-payments/REFERENCES.md) |
+| Chaos & load | Google SRE workbook; principles of chaos engineering; resilience patterns | [`engineering/chaos-load/REFERENCES.md`](./engineering/chaos-load/REFERENCES.md) |
+| Classical ML & CV | Classification metrics; Model Cards; classical CV (IoU/NMS) — host CPU | [`engineering/ml-cv/REFERENCES.md`](./engineering/ml-cv/REFERENCES.md) |
+| Windows sysprog (façades) | Win32 conceptual docs; PE/COFF; ACL/SID; path limits — host sketches | [`systems/windows-sysprog/REFERENCES.md`](./systems/windows-sysprog/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

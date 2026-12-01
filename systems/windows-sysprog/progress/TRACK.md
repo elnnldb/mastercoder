@@ -1,0 +1,30 @@
+# Progress
+
+- [ ] `00-01` windows-mindset
+- [ ] `00-02` windows-mindset
+- [ ] `01-01` handle-table-sketch
+- [ ] `01-02` handle-table-sketch
+- [ ] `02-01` path-jail
+- [ ] `02-02` path-jail
+- [ ] `03-01` overlapped-io-sketch
+- [ ] `03-02` overlapped-io-sketch
+- [ ] `04-01` registry-path-policy
+- [ ] `04-02` registry-path-policy
+- [ ] `05-01` acl-sid-sketch
+- [ ] `05-02` acl-sid-sketch
+- [ ] `06-01` job-object-limits
+- [ ] `06-02` job-object-limits
+- [ ] `07-01` service-state
+- [ ] `07-02` service-state
+- [ ] `08-01` named-pipe-acl
+- [ ] `08-02` named-pipe-acl
+- [ ] `09-01` etw-event-fields
+- [ ] `09-02` etw-event-fields
+- [ ] `10-01` pe-section-caps
+- [ ] `10-02` pe-section-caps
+- [ ] `11-01` utf16-path-len
+- [ ] `11-02` utf16-path-len
+- [ ] `12-01` privilege-allowlist
+- [ ] `12-02` privilege-allowlist
+- [ ] `13-01` delivery-windows-gate
+- [ ] `13-02` delivery-windows-gate

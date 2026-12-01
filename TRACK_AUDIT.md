@@ -1,4 +1,4 @@
-# MasterCoder — track audit (61 tracks)
+# MasterCoder — track audit (65 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 
@@ -86,9 +86,8 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 ## Remaining next-wave gaps
 
 1. **Capstones mostly BRIEF-only** — runnable harnesses exist on select tracks; most BRIEFs still placeholder.
-2. **Sketches** — now **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster.
-3. **Optional domains** — classical ML/CV, Windows sysprog, GraphQL, payments/ledger, load/chaos, eBPF/io_uring depth.
-4. **Wave D hardcore fill (2026-12-01):** CBOR/Avro, Raft sketch, QUIC/H3, NUMA/roofline, WG/IPsec, seccomp/Landlock, PQC migration policy, Kerberos/LDAP — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (**61/61** structural hardcore).
+2. **Sketches** — **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
+3. **Wave E (2026-12-01):** closed residual curriculum gaps — eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh modules + new tracks `data/ledger-payments`, `engineering/chaos-load`, `engineering/ml-cv`, `systems/windows-sysprog` — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (**65** tracks).
 
 ## Verify
 

@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-windows-mindset",
+    "01-handle-table-sketch",
+    "02-path-jail",
+    "03-overlapped-io-sketch",
+    "04-registry-path-policy",
+    "05-acl-sid-sketch",
+    "06-job-object-limits",
+    "07-service-state",
+    "08-named-pipe-acl",
+    "09-etw-event-fields",
+    "10-pe-section-caps",
+    "11-utf16-path-len",
+    "12-privilege-allowlist",
+    "13-delivery-windows-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

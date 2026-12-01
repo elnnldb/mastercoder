@@ -18,7 +18,8 @@ members = [
     "14-observability-access-log",
     "15-plugin-chain-order",
     "16-config-hot-reload-validate",
-    "17-delivery-canary-traffic-split"
+    "17-delivery-canary-traffic-split",
+    "18-service-mesh-sidecar-sketch",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

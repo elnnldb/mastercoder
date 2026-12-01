@@ -1,0 +1,8 @@
+[package]
+name = "m08_retry_storm_guard"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,8 @@
+[package]
+name = "m03_overlapped_io_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

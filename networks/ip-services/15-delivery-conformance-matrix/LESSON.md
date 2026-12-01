@@ -28,6 +28,10 @@ make lab 15-01
 2. Did you keep wire formats real (not string catalogs)?
 3. Do oversize counts/lengths fail closed?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** RFC coverage checklist gate for delivery

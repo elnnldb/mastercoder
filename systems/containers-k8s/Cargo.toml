@@ -16,7 +16,8 @@ members = [
     "12-pdb-disruption-gate",
     "13-rbac-rolebinding-sketch",
     "14-scheduler-predicates-sketch",
-    "15-delivery-rollout-status-gate"
+    "15-delivery-rollout-status-gate",
+    "16-spiffe-svid-mesh-sketch",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

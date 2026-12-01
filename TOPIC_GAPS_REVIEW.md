@@ -80,9 +80,9 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md), [`PRODUCTION_REVIEW.md`](./PRO
 ## Remaining (honest residual)
 
 1. **Most capstones still BRIEF-only** — expand harnesses when needed.
-2. **Façades remain façades** — labeled, but still not live Vault/Envoy/Tenable/GPU/cluster.
-3. **Optional future tracks** still open: classical ML/CV, Windows sysprog, GraphQL, payments/ledger, dedicated load/chaos, eBPF/io_uring depth.
-4. **Wave D (2026-12-01):** CBOR/Avro, Raft, QUIC/H3, NUMA/roofline, WG/IPsec, seccomp/Landlock, PQC policy, Kerberos/LDAP + short-LESSON deepen — full scorecard in [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (**61/61** hardcore bar).
+2. **Façades remain façades** — labeled, but still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
+
+Wave E closed prior “optional” curriculum holes (ledger, chaos/load, ML/CV, Windows façades, eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh) — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
 
 ---
 
@@ -90,10 +90,10 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md), [`PRODUCTION_REVIEW.md`](./PRO
 
 | Metric | Count |
 |--------|------:|
-| Tracks | 55 |
-| `LESSON.md` with ASCII `## Diagram` | 956 / 956 |
+| Tracks | **65** |
+| `LESSON.md` with ASCII `## Diagram` | 100% |
 | Mermaid in LESSONs | 0 |
-| FIDELITY banners (sketch) | ~148 |
-| Runnable capstone crates | 6 |
+| FIDELITY banners on `*sketch*` modules | 100% |
+| Runnable capstone crates | select tracks (incl. new Wave E harnesses) |
 
 Hub: [`README.md`](./README.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`TRACK_AUDIT.md`](./TRACK_AUDIT.md)

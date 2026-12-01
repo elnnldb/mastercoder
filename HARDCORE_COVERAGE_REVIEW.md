@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **61**.
+Review date: **2026-12-01**. Tracks audited: **65** (Wave E).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
 
@@ -8,8 +8,8 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 
 | Metric | Value |
 |--------|------:|
-| Tracks | 61 |
-| Structural **HARDCORE** bar | **61/61** |
+| Tracks | **65** |
+| Structural **HARDCORE** bar | **65/65** (Wave E added 4 tracks; prior spine intact) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics |
@@ -114,18 +114,25 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
 
-## Residual (optional future — not spine blockers)
+## Wave E remediation (gaps closed)
 
-| Gap | Suggested home |
-|-----|----------------|
-| eBPF / io_uring / RDMA | `systems/sysprog` or new track |
-| Service mesh / SPIFFE | `containers-k8s` / `api-gateway` |
-| GraphQL | `protocols` / `sdk-libraries` |
-| Payments / ledger | new `data/ledger-payments` |
-| Chaos / load product | new `engineering/chaos-load` |
-| Classical ML / CV | new `engineering/ml-cv` |
-| Windows sysprog | new `systems/windows-sysprog` |
-| Remaining BRIEF-only capstones | per-track `projects/` |
-| Live Vault/Envoy/Tenable/cluster | façades stay `FIDELITY`-labeled |
+| Item | Resolution |
+|------|------------|
+| Missing SCA `FIDELITY` banners | Fixed on 4 sketch LESSONs |
+| eBPF / io_uring | `systems/sysprog/18-*`, `19-*` |
+| RDMA | `systems/compute/17-rdma-verbs-sketch` |
+| GraphQL | `networks/protocols/17-graphql-over-http-sketch` |
+| SPIFFE / mesh | `systems/containers-k8s/16-spiffe-*`, `networks/api-gateway/18-service-mesh-*` |
+| Ledger / payments | **new** [`data/ledger-payments/`](./data/ledger-payments/) |
+| Chaos / load | **new** [`engineering/chaos-load/`](./engineering/chaos-load/) |
+| Classical ML / CV | **new** [`engineering/ml-cv/`](./engineering/ml-cv/) |
+| Windows sysprog | **new** [`systems/windows-sysprog/`](./systems/windows-sysprog/) |
+
+## Residual (honest — not curriculum holes)
+
+| Item | Status |
+|------|--------|
+| Most capstones still BRIEF-only | Intentional; harnesses exist on key tracks — expand as needed |
+| Live Vault/Envoy/Tenable/GPU/cluster/Windows kernel | Out of scope — façades stay `FIDELITY`-labeled |
 
 Hub: [`README.md`](./README.md)

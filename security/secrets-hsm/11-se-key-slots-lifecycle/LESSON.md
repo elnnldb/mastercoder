@@ -26,6 +26,10 @@ make lab 11-01
 1. Can you teach the lab without scrolling?
 2. Did you keep the ethics boundary (defensive / correct-use only)?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** GlobalPlatform SE; NIST SP 800-57

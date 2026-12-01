@@ -73,3 +73,7 @@ version = "0.1.0"
 [[package]]
 name = "m17_delivery_canary_traffic_split"
 version = "0.1.0"
+
+[[package]]
+name = "m18_service_mesh_sidecar_sketch"
+version = "0.1.0"

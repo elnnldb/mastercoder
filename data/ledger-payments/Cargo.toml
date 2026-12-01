@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ledger-mindset",
+    "01-double-entry-post",
+    "02-chart-of-accounts",
+    "03-journal-sequence",
+    "04-balance-invariant",
+    "05-idempotency-keys",
+    "06-payment-intent-states",
+    "07-capture-void-refund",
+    "08-settlement-batch",
+    "09-fx-conversion-sketch",
+    "10-reconciliation",
+    "11-fraud-rule-sketch",
+    "12-audit-hash-chain",
+    "13-delivery-ledger-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.track]
+description = "Ledger & payments"

@@ -1,0 +1,8 @@
+[package]
+name = "m01_double_entry_post"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+path = "src/lib.rs"

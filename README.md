@@ -12,13 +12,13 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 |-------|--------------------|
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
-| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/) |
+| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`windows-sysprog`](./systems/windows-sysprog/) |
 | [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/) |
-| [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/) |
+| [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
 | [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
-| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
 ### Track focus (at a glance)
@@ -86,6 +86,10 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Unified format logging | [`engineering/unified-logging/`](./engineering/unified-logging/) | Rust | JSON/ECS/OTel logs → correlate → redact → route → gates |
 | Health & monitoring | [`engineering/health-monitoring/`](./engineering/health-monitoring/) | Rust | Probes → deps → Prom IR → SLI/SLO/burn → alerts |
 | SCA / OSS risk (Black Duck–class) | [`security/sca-oss-risk/`](./security/sca-oss-risk/) | Rust | Inventory → PURL → license/CVE → SBOM → CI gate → ASPM rollup |
+| Ledger & payments | [`data/ledger-payments/`](./data/ledger-payments/) | Rust | Double-entry → intents → settlement/recon (no PAN) |
+| Chaos & load | [`engineering/chaos-load/`](./engineering/chaos-load/) | Rust | Load profiles → fault inject → bulkhead/retry → soak gates |
+| Classical ML & CV | [`engineering/ml-cv/`](./engineering/ml-cv/) | Rust | Metrics → linear/k-means → image/NMS → model card |
+| Windows sysprog (façades) | [`systems/windows-sysprog/`](./systems/windows-sysprog/) | Rust | HANDLE/path/ACL/job/PE host sketches |
 
 ## Quick start
 
@@ -156,6 +160,10 @@ cd networks/dpi-pipeline && cargo test --workspace --lib
 cd engineering/unified-logging && cargo test --workspace --lib
 cd engineering/health-monitoring && cargo test --workspace --lib
 cd security/sca-oss-risk && cargo test --workspace --lib
+cd data/ledger-payments && cargo test --workspace --lib
+cd engineering/chaos-load && cargo test --workspace --lib
+cd engineering/ml-cv && cargo test --workspace --lib
+cd systems/windows-sysprog && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

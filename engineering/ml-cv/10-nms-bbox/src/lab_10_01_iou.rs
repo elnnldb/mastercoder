@@ -1,0 +1,2 @@
+pub fn iou(a:[f64;4], b:[f64;4]) -> f64 { let x1=a[0].max(b[0]); let y1=a[1].max(b[1]); let x2=a[2].min(b[2]); let y2=a[3].min(b[3]); let inter=(x2-x1).max(0.0)*(y2-y1).max(0.0); let area_a=(a[2]-a[0])*(a[3]-a[1]); let area_b=(b[2]-b[0])*(b[3]-b[1]); let uni=area_a+area_b-inter; if uni<=0.0 {0.0} else {inter/uni} }
+#[cfg(test)] mod tests { use super::*; #[test] fn i(){assert!(iou([0.0,0.0,2.0,2.0],[1.0,1.0,3.0,3.0])>0.0);} }

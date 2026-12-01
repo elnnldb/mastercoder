@@ -27,6 +27,10 @@ make lab 02-01
 1. Can you teach the lab without scrolling?
 2. Did you keep algorithms real (not string catalogs)?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** IEEE Std 754 floating-point

@@ -1,5 +1,7 @@
 # 15 — ASPM risk rollup sketch
 
+> **FIDELITY:** Teaching sketch / host façade — synthetic fixtures; **not** wire-compatible with production scanners, binary match engines, or ASPM platforms.
+
 **DEFENSIVE PRODUCT ENGINEERING ONLY — no exploit kits, no pirate license bypass, no malware.**
 
 Host-testable SCA / OSS-risk product engineering in Rust (fixtures/mocks).

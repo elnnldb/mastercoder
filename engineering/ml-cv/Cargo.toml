@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ml-cv-mindset",
+    "01-tensor-layout",
+    "02-dataset-split",
+    "03-precision-recall",
+    "04-confusion-matrix",
+    "05-linear-model-sketch",
+    "06-feature-scale",
+    "07-kmeans-step-sketch",
+    "08-image-buffer-rgb",
+    "09-convolution-sketch",
+    "10-nms-bbox",
+    "11-eval-harness",
+    "12-model-card",
+    "13-delivery-ml-gate"
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
