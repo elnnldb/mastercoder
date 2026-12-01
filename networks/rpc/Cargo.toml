@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-rpc-mindset",
+    "01-jsonrpc-envelope",
+    "02-correlation-pending",
+    "03-deadline-budget",
+    "04-idempotent-retry",
+    "05-overload-shed",
+    "06-grpc-length-preface",
+    "07-status-code-map",
+    "08-metadata-auth-gate",
+    "09-stream-window",
+    "10-method-route",
+    "11-circuit-breaker",
+    "12-delivery-semantics",
+    "13-delivery-rpc-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

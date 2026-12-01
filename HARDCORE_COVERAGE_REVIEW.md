@@ -1,15 +1,15 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **71** (Wave H).
+Review date: **2026-12-01**. Tracks audited: **72** (Wave I).
 
-Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
+Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
 ## Verdict
 
 | Metric | Value |
 |--------|------:|
-| Tracks | **71** |
-| Structural **HARDCORE** bar | **71/71** (Wave H: Unix programming / APUE) |
+| Tracks | **72** |
+| Structural **HARDCORE** bar | **72/72** (Wave I: RPC systems @ SOLID depth) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -95,6 +95,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `networks/messaging-ext/` | 17 | 34 | 17/17 | 17/17 | 38 | 1 | 0 | **HARDCORE** |
 | `networks/networking/` | 26 | 208 | 26/26 | 26/26 | 56 | 0 | 0 | **HARDCORE** |
 | `networks/protocols/` | 17 | 136 | 17/17 | 17/17 | 51 | 0 | 0 | **HARDCORE** |
+| `networks/rpc/` | 14 | 28 | 14/14 | 14/14 | 47 | 0 | 1 | **HARDCORE** |
 | `networks/socket-programming/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
 | `networks/webrtc/` | 16 | 32 | 16/16 | 16/16 | 43 | 0 | 0 | **HARDCORE** |
 | `networks/wireless/` | 14 | 112 | 14/14 | 14/14 | 38 | 1 | 0 | **HARDCORE** |
@@ -165,6 +166,12 @@ Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 mo
 | Track | Focus |
 |-------|--------|
 | [`systems/unix-programming/`](./systems/unix-programming/) | Classic APUE spine in C: FD/open/partial I/O/lseek/stat/dirs/umask/links/dup2/fcntl/locks/env/rlimit/clocks/wait (16 mods). Companion to `sysprog` (process/IPC/reactor). |
+
+## Wave I remediation (RPC @ SOLID)
+
+| Track | Focus |
+|-------|--------|
+| [`networks/rpc/`](./networks/rpc/) | JSON-RPC + gRPC framing, correlation/deadlines, idempotent retry, overload shed, auth/window/breaker, delivery semantics (14 mods, median lab LOC ≈47, adversarial harness). Companion to `protocols/08` sketch. |
 
 ## Residual (honest — not curriculum holes)
 

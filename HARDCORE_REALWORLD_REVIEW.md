@@ -95,7 +95,7 @@ BRIEF-only is fine as a stretch goal **after** module labs are SOLID — it is n
 1. Domain tracks: **median lab LOC ≥ 40**; **&lt;10%** labs under 25 LOC.
 2. Every module: **≥1 failure-mode case** (timeout, poison, partial, deny).
 3. Capstone: **runnable harness** with adversarial inputs — BRIEF alone insufficient for “hardcore complete.”
-4. **No new tracks** until the 8 TOY tracks are at least SOLID.
+4. Prefer deepening the 8 TOY tracks before new topics; if a topic is required, ship at **SOLID** depth (median lab LOC ≥40, failure modes) — e.g. Wave I `networks/rpc`.
 
 ## Remediation order
 

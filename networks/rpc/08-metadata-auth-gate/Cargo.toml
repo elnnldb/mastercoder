@@ -1,0 +1,5 @@
+[package]
+name = "m08_metadata_auth_gate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
