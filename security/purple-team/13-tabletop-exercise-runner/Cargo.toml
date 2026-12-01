@@ -1,0 +1,6 @@
+[package]
+name = "m13_tabletop_exercise_runner"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

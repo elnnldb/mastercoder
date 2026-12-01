@@ -1,0 +1,6 @@
+[package]
+name = "m05_scenario_phishing_credential"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

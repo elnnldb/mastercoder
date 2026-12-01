@@ -1,0 +1,6 @@
+[package]
+name = "m15_delivery_after_action_report"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

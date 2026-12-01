@@ -54,11 +54,12 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `data/compression/` | **NEW** Data compression (16 modules, Rust): mindset → RLE → Huffman → canonical → LZ77/LZSS → DEFLATE blocks (RFC 1951) → zlib (RFC 1950) → gzip (RFC 1952) → dict → CRC → streaming → sniff → goldens → bomb caps → codec API. Capstones BRIEF-only. |
 | `media/ffmpeg/` | **NEW** FFmpeg / media pipeline (17 modules, C11): mindset → FourCC → NAL framing → MPEG-TS → ISO BMFF → AVCC/HVCC → ADTS → PTS/DTS → BSF → transcode → libav map → filters → hwaccel → goldens → partial → parser DoS caps → CLI/probe parity. Host `make test` **without** ffmpeg binary. Capstones BRIEF-only. |
 | `security/malware-analysis/` | **NEW** Defensive malware analysis / IR (16 modules, Rust): ethics → ext vs content → magic → polyglot → PE/ELF triage → PDF/OLE heuristics → entropy/strings → YARA-like → hashes → telemetry → findings → detection map → IR handoff. **No malware / exploits / samples.** Capstones BRIEF-only. |
+| `security/purple-team/` | **NEW** Authorized purple-team / adversarial simulation for defense (16 modules, Rust): RoE → kill-chain → ATT&CK catalog → red phases (no exploits) → blue detection → scenario packs → attack-path → purple loop → containment → tabletop → MTTD/MTTC → AAR. **No exploits / malware / phishing kits.** Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **38/38** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `systems/assembly/` + `data/compression/` + `media/ffmpeg/` + `security/malware-analysis/`).
+- **39/39** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `systems/assembly/` + `data/compression/` + `media/ffmpeg/` + `security/malware-analysis/` + `security/purple-team/`).
 
 ## Remaining next-wave gaps
 
@@ -79,6 +80,7 @@ cd mastercoder/systems/assembly && make test
 cd mastercoder/data/compression && cargo test --workspace --lib
 cd mastercoder/media/ffmpeg && make test
 cd mastercoder/security/malware-analysis && cargo test --workspace --lib
+cd mastercoder/security/purple-team && cargo test --workspace --lib
 cd mastercoder/mobile/ios && make test
 cd mastercoder/mobile/android && make test
 cd mastercoder/security/controls && cargo test --workspace --lib

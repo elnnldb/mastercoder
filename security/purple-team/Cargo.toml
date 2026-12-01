@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-ethics-authorization-purple",
+    "01-kill-chain-mental-model",
+    "02-attck-matrix-catalog",
+    "03-red-methodology-phases",
+    "04-blue-detection-engineering",
+    "05-scenario-phishing-credential",
+    "06-scenario-ransomware-like",
+    "07-scenario-insider-data-exfil",
+    "08-scenario-cloud-token-theft",
+    "09-scenario-supply-chain",
+    "10-attack-path-graph",
+    "11-purple-loop-inject-detect",
+    "12-containment-playbook",
+    "13-tabletop-exercise-runner",
+    "14-metrics-mttDetect-mttContain",
+    "15-delivery-after-action-report"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.purpleteam]
+description = "Hardcore AUTHORIZED purple-team / adversarial simulation for defense (Rust) — no exploits/malware"

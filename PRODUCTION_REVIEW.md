@@ -139,7 +139,8 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Concern | Examples |
 |---------|----------|
 | SBOM / supply chain | [`security/controls/06-supply-chain-sbom`](./security/controls/06-supply-chain-sbom/), [`security/secure-sdlc/05-dependency-sbom-cve`](./security/secure-sdlc/05-dependency-sbom-cve/), [`security/secure-sdlc/14-release-attestation`](./security/secure-sdlc/14-release-attestation/) |
-| RoE / ethics gate | [`security/appsec-assessment/00-ethics-authorization`](./security/appsec-assessment/00-ethics-authorization/), [`security/malware-analysis/00-ethics-safe-handling`](./security/malware-analysis/00-ethics-safe-handling/) |
+| RoE / ethics gate | [`security/appsec-assessment/00-ethics-authorization`](./security/appsec-assessment/00-ethics-authorization/), [`security/malware-analysis/00-ethics-safe-handling`](./security/malware-analysis/00-ethics-safe-handling/), [`security/purple-team/00-ethics-authorization-purple`](./security/purple-team/00-ethics-authorization-purple/) |
+| Purple inject→detect / AAR | [`security/purple-team/11-purple-loop-inject-detect`](./security/purple-team/11-purple-loop-inject-detect/), [`security/purple-team/15-delivery-after-action-report`](./security/purple-team/15-delivery-after-action-report/) |
 | Incident / vuln SLA | [`security/controls/15-incident-response-sketch`](./security/controls/15-incident-response-sketch/), [`security/secure-sdlc/15-incident-vuln-mgmt`](./security/secure-sdlc/15-incident-vuln-mgmt/) |
 | Crypto production misuse | [`security/crypto/13-production-issues`](./security/crypto/13-production-issues/) (+ ECC `16`–`19`) |
 | Rate-limit / DDoS defense | [`security/controls/09-ddos-rate-limit-defense`](./security/controls/09-ddos-rate-limit-defense/) |

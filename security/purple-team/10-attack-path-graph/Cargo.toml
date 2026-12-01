@@ -1,0 +1,6 @@
+[package]
+name = "m10_attack_path_graph"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

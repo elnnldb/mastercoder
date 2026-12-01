@@ -9,5 +9,6 @@ Defensive security curricula only — no exploit development, unauthorized testi
 | [`appsec-assessment/`](./appsec-assessment/) | RoE → PTES phases → findings → report → retest | [START_HERE](./appsec-assessment/START_HERE.md) |
 | [`crypto/`](./crypto/) | Correct-use crypto: KDF → AEAD → ECC → KMS | [START_HERE](./crypto/START_HERE.md) |
 | [`malware-analysis/`](./malware-analysis/) | Safe triage → magic/PE/ELF → YARA-like → IR handoff | [START_HERE](./malware-analysis/START_HERE.md) |
+| [`purple-team/`](./purple-team/) | Authorized purple: RoE → ATT&CK → scenarios → inject→detect → AAR | [START_HERE](./purple-team/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

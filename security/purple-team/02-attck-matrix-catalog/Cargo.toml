@@ -1,0 +1,6 @@
+[package]
+name = "m02_attck_matrix_catalog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false

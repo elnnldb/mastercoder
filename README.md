@@ -16,7 +16,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`wireless`](./networks/wireless/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
-| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`crypto`](./security/crypto/), [`malware-analysis`](./security/malware-analysis/) |
+| [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`crypto`](./security/crypto/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/) |
 | [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
@@ -62,6 +62,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Compression | [`data/compression/`](./data/compression/) | Rust | RLE → Huffman → LZ → DEFLATE/zlib/gzip (RFC 1950–1952) |
 | FFmpeg / media pipeline | [`media/ffmpeg/`](./media/ffmpeg/) | C | Containers → NAL/BMFF → PTS/DTS → filters → parser caps |
 | Malware analysis (defensive) | [`security/malware-analysis/`](./security/malware-analysis/) | Rust | Safe handling → magic/PE/ELF triage → YARA-like → IR handoff |
+| Purple team (authorized) | [`security/purple-team/`](./security/purple-team/) | Rust | RoE → kill-chain/ATT&CK → scenarios → purple loop → AAR |
 
 ## Quick start
 
@@ -109,6 +110,7 @@ cd systems/assembly && make test                 # darwin arm64; C harness + .S
 cd data/compression && cargo test --workspace --lib
 cd media/ffmpeg && make test
 cd security/malware-analysis && cargo test --workspace --lib
+cd security/purple-team && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

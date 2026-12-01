@@ -1,0 +1,26 @@
+# 01 — Kill-chain mental model
+
+**AUTHORIZED PURPLE TEAM ONLY — authorized environments; offense = adversary emulation for defense. No exploit/PoC/payload/malware code.**
+
+## Mental model
+
+Study each lab header (**WHY** / **HARD MODE**). Predict before you run.
+
+## Labs
+
+- `01-01` — Kill-chain phase order (`lab_01_01_phase_order`)
+- `01-02` — Kill-chain as state machine (`lab_01_02_state_machine`)
+
+```bash
+make lab 01-01
+```
+
+## Checkpoint
+
+1. Can you teach the lab without scrolling?
+2. Did you keep the ethics boundary (authorized purple / defense only)?
+
+## Standards
+
+- **PRIMARY:** Lockheed Martin Cyber Kill Chain — mental model only
+- See also track [REFERENCES.md](../REFERENCES.md)
