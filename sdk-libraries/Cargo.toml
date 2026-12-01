@@ -1,0 +1,30 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-library-mindset",
+    "01-api-surface-design",
+    "02-semver-compat",
+    "03-error-model",
+    "04-config-builder",
+    "05-sync-async-surface",
+    "06-http-sdk-client",
+    "07-auth-hooks",
+    "08-pagination-streaming",
+    "09-codegen-client-from-openapi-sketch",
+    "10-ffi-c-abi-sketch",
+    "11-multi-lang-wrappers",
+    "12-docs-examples-doctests",
+    "13-feature-flags-cargo",
+    "14-testing-contract",
+    "15-security-supply-chain",
+    "16-delivery-publish",
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.sdk_libraries]
+description = "Hardcore SDK & library engineering track (Rust)"

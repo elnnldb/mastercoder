@@ -12,6 +12,7 @@ Language: **Rust** (cargo workspace).
 - Start: [START_HERE.md](./START_HERE.md)
 - Standards: [REFERENCES.md](./REFERENCES.md)
 - ASN.1 encoding rules: [ASN1_ENCODING.md](./ASN1_ENCODING.md)
+- Schema → codegen companion: [`../schema-codegen/`](../schema-codegen/)
 
 ```bash
 cd mastercoder/data-formats

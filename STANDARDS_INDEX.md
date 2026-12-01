@@ -50,6 +50,7 @@ Every domain track also has [`REFERENCES.md`](./networking/REFERENCES.md) at its
 | Compute | IEEE 754, Khronos Vulkan/OpenCL | [`compute/REFERENCES.md`](./compute/REFERENCES.md) |
 | RE & debug | DWARF, System V AMD64 ABI | [`re-debug/REFERENCES.md`](./re-debug/REFERENCES.md) |
 | Data formats | RFC 8259 JSON, 4180 CSV; X.680/X.690 ASN.1 BER/CER/DER; X.691 PER; X.693 XER; X.696 OER/COER; X.697 JER — see also [`data-formats/ASN1_ENCODING.md`](./data-formats/ASN1_ENCODING.md) | [`data-formats/REFERENCES.md`](./data-formats/REFERENCES.md) |
+| Schema codegen | ITU-T X.680 (types) + X.690/X.691/X.696 encodings; industry asn1c / OSS / protoc / OpenAPI Generator / JSON Schema — pipeline mental model, not a toolchain replacement; cross-link [`data-formats/ASN1_ENCODING.md`](./data-formats/ASN1_ENCODING.md) | [`schema-codegen/REFERENCES.md`](./schema-codegen/REFERENCES.md) |
 | IoT + OT | OASIS MQTT; Modbus; OPC UA / IEC 62541; IEC 62443 | [`iot-ot/REFERENCES.md`](./iot-ot/REFERENCES.md) |
 | Crypto | FIPS 180-4/186-5/198-1; RFC 5869/7748/8032/8446; NIST SP 800-186 | [`crypto/REFERENCES.md`](./crypto/REFERENCES.md) |
 | Security | OWASP ASVS/Top 10; NIST SSDF SP 800-218; CWE | [`security/REFERENCES.md`](./security/REFERENCES.md) |
@@ -57,5 +58,6 @@ Every domain track also has [`REFERENCES.md`](./networking/REFERENCES.md) at its
 | AppSec assessment | PTES; OWASP WSTG; CVSS v3.1 | [`appsec-assessment/REFERENCES.md`](./appsec-assessment/REFERENCES.md) |
 | SE / Architecture | ISO/IEC/IEEE 42010; ISO 12207 | [`se-arch/REFERENCES.md`](./se-arch/REFERENCES.md) |
 | Data systems | RESP; Kafka protocol; OpenTelemetry; RFC 9111 | [`data-systems/REFERENCES.md`](./data-systems/REFERENCES.md) |
+| SDK / Libraries | SemVer 2.0; Cargo Book; OpenAPI; SPDX/REUSE; Keep a Changelog; RFC 9110/6750; JPMS/javadoc (light) | [`sdk-libraries/REFERENCES.md`](./sdk-libraries/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

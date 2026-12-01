@@ -33,11 +33,13 @@ Multi-language **hardcore programmer** tracks — language mastery, algorithms, 
 | Secure SDLC (AppSec lifecycle) | [`secure-sdlc/`](./secure-sdlc/) | Rust | Requirements → gates → CI → attestation → vuln SLA |
 | AppSec assessment (authorized) | [`appsec-assessment/`](./appsec-assessment/) | Rust | RoE → PTES phases → OWASP map → report → retest |
 | Data formats | [`data-formats/`](./data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 |
+| Schema codegen | [`schema-codegen/`](./schema-codegen/) | Rust | ASN.1/schemas → IR → Rust/Java emit |
 | Networking | [`networking/`](./networking/) | C | Packets → routing → PCAP → defensive |
 | RE & debug | [`re-debug/`](./re-debug/) | C | Debugger model → toy RE → safe scope |
 | SE / Architecture | [`se-arch/`](./se-arch/) | Rust | ADRs → hexagonal/DDD → SRE → platforms |
 | Compute (mem/IO/CPU/GPU) | [`compute/`](./compute/) | C | Latency → caches → SIMD → GPU host sims |
 | Protocols (app-layer) | [`protocols/`](./protocols/) | C | HTTP/WS/MQTT/SIP/SSH → golden frames |
+| SDK / Libraries | [`sdk-libraries/`](./sdk-libraries/) | Rust | API surface → SemVer → HTTP SDK → FFI → publish |
 
 ## Quick start
 
@@ -77,6 +79,8 @@ cd security && cargo test --workspace --lib
 cd secure-sdlc && cargo test --workspace --lib
 cd appsec-assessment && cargo test --workspace --lib
 cd data-formats && cargo test --workspace --lib
+cd schema-codegen && cargo test --workspace --lib
+cd sdk-libraries && cargo test --workspace --lib
 ```
 
 Each folder is self-contained — see its `START_HERE.md`.

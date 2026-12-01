@@ -1,4 +1,4 @@
-# MasterCoder — track audit (32 tracks)
+# MasterCoder — track audit (34 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 
@@ -40,20 +40,21 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 | `security/` | Defensive controls (18). Some sketches. Capstones BRIEF-only. |
 | `secure-sdlc/` | **NEW** AppSec Secure SDLC lifecycle/gates (17 modules, Rust). Capstones BRIEF-only. Overlaps `security/` as process vs controls. |
 | `appsec-assessment/` | **NEW** Authorized assessment methodology (16 modules, Rust): RoE gate → PTES-like phases → fixture recon → OWASP/findings → CVSS/report/retest/metrics. Capstones BRIEF-only. Companion to `secure-sdlc/` + `security/`. |
-| `data-formats/` | Streams → ASN.1 (17). Sketch modules. Capstones BRIEF-only. |
+| `data-formats/` | Streams → ASN.1 (17+). Sketch modules. Capstones BRIEF-only. |
+| `schema-codegen/` | **NEW** Schema → codegen (16 modules, Rust): IR pipeline → ASN.1-like AST → type map → encoding-aware IR → Rust/Java emit → Emitter trait → constraints/goldens/CLI/oracle/defensive caps/SDK layout. Capstones BRIEF-only. Companion to `data-formats/`. |
 | `networking/` | Packets → PCAP (17). Short LESSONs; sketches. Capstones BRIEF-only. |
 | `re-debug/` | Debug + educational RE (16). Short LESSONs; sketches. Capstones BRIEF-only. |
 | `se-arch/` | ADRs → platforms (16). Some sketches. Capstones BRIEF-only. |
 | `compute/` | Mem/IO/CPU/GPU sims (16). Some sketches. Capstones BRIEF-only. |
 | `protocols/` | App-layer frames (16). Short LESSONs; sketch modules. Capstones BRIEF-only. |
+| `sdk-libraries/` | **NEW** SDK & library engineering (17 modules, Rust): library mindset → API surface → SemVer detector → errors/builders → HTTP SDK → OpenAPI IR → FFI/wrappers → docs/features → contracts → SBOM/publish. Capstones BRIEF-only. Companion to `schema-codegen/` + `se-arch/`. |
 | `ios/` | Native iOS platform (16). SPM host tests; no device. Capstones BRIEF-only. |
 | `android/` | Native Android platform (16). kotlinc host tests; no SDK/emulator. Capstones BRIEF-only. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **32/32** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
-- **559/559** `LESSON.md` files include a `## Standards` PRIMARY cite.
-- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
+- **34/34** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite (includes `sdk-libraries/` 17).
 
 ## Remaining next-wave gaps
 
@@ -68,6 +69,8 @@ Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md).
 cd mastercoder/crypto && cargo test --workspace --lib
 cd mastercoder/secure-sdlc && cargo test --workspace --lib
 cd mastercoder/appsec-assessment && cargo test --workspace --lib
+cd mastercoder/schema-codegen && cargo test --workspace --lib
+cd mastercoder/sdk-libraries && cargo test --workspace --lib
 cd mastercoder/ios && make test
 cd mastercoder/android && make test
 ```

@@ -1,0 +1,8 @@
+[package]
+name = "m05_sync_async_surface"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -1,0 +1,8 @@
+[package]
+name = "m11_multi_lang_wrappers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

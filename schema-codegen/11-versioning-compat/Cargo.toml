@@ -1,0 +1,8 @@
+[package]
+name = "m11_versioning_compat"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]

@@ -1,0 +1,45 @@
+# 02 — SemVer compatibility
+
+Hardcore floor: if you cannot teach these labs without scrolling, you do not own this topic yet.
+
+## Mental model
+
+Study each lab header (**WHY** / **WORKED EXAMPLE** / **HARD MODE**). Predict behavior before you run.
+Focus: **building SDKs and libraries** others consume — stable surfaces, versioning, packaging, docs.
+
+## Labs
+
+- `lab_02_01_api_snapshot` — API snapshot
+- `lab_02_02_breaking_change_detect` — Breaking change detector
+
+## Do This
+
+1. Read this lesson.
+2. Run the reference labs green: `make lab 02` or `cargo test -p m02_semver_compat --lib`.
+3. Study implementations + comments line by line.
+4. Wipe function/method bodies (keep signatures + tests).
+5. Reimplement blind until green; explain aloud.
+6. 48h later: HARD MODE redo.
+
+## Common Mistakes
+
+- Shipping app-shaped crates (env/`main`/process) as libraries.
+- Expanding the public surface without a SemVer decision.
+- Stringly errors and unvalidated builders that fail on first request.
+- Retries on non-idempotent calls without an Idempotency-Key.
+- Docs/examples that drift from the real API.
+
+## Extra Credit / Hard Mode
+
+Delete every lab body in this module. Rebuild from the test contracts only.
+
+## Cross-links
+
+- Architecture tradeoffs: [`../se-arch/`](../se-arch/)
+- Schema / codegen craft: [`../schema-codegen/`](../schema-codegen/)
+- Language delivery: [`../rust/18-crate-delivery/`](../rust/18-crate-delivery/), [`../java/`](../java/), [`../python/`](../python/)
+
+## Standards
+
+- Primary: SemVer 2.0.0; Cargo SemVer compatibility reference
+- Full map: [REFERENCES.md](../REFERENCES.md)

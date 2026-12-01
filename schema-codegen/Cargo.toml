@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-codegen-mindset",
+    "01-schema-ast",
+    "02-type-mapping",
+    "03-encoding-aware-ir",
+    "04-rust-emit",
+    "05-java-emit",
+    "06-multi-target-backend",
+    "07-name-mangling-packages",
+    "08-optional-presence",
+    "09-constraint-codegen",
+    "10-golden-roundtrip",
+    "11-versioning-compat",
+    "12-tooling-cli",
+    "13-testing-oracle",
+    "14-security-codegen",
+    "15-delivery-sdk-packaging",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.schemacodegen]
+description = "Hardcore schema → codegen track (ASN.1 mental model → multi-target emit)"
