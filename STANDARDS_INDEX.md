@@ -93,5 +93,6 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Chaos & load | Google SRE workbook; principles of chaos engineering; resilience patterns | [`engineering/chaos-load/REFERENCES.md`](./engineering/chaos-load/REFERENCES.md) |
 | Classical ML & CV | Classification metrics; Model Cards; classical CV (IoU/NMS) — host CPU | [`engineering/ml-cv/REFERENCES.md`](./engineering/ml-cv/REFERENCES.md) |
 | Windows sysprog (façades) | Win32 conceptual docs; PE/COFF; ACL/SID; path limits — host sketches | [`systems/windows-sysprog/REFERENCES.md`](./systems/windows-sysprog/REFERENCES.md) |
+| Socket programming | POSIX.1 sockets/poll/getaddrinfo; RFC 3493; Stevens UNP | [`networks/socket-programming/REFERENCES.md`](./networks/socket-programming/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.

@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **65** (Wave E).
+Review date: **2026-12-01**. Tracks audited: **66** (Wave E).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
 
@@ -9,7 +9,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | Metric | Value |
 |--------|------:|
 | Tracks | **65** |
-| Structural **HARDCORE** bar | **65/65** (Wave E added 4 tracks; prior spine intact) |
+| Structural **HARDCORE** bar | **66/66** (Wave E added 4 tracks; prior spine intact) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics |
@@ -113,6 +113,10 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `systems/embedded/` | 17 | 136 | 17/17 | 17/17 | 56 | 0 | 0 | **HARDCORE** |
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
+
+## Socket programming track
+
+Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 modules) — Berkeley/POSIX sockets spine.
 
 ## Wave E remediation (gaps closed)
 

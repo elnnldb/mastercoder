@@ -13,7 +13,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
 | [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`windows-sysprog`](./systems/windows-sysprog/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
@@ -83,6 +83,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | IP protection (Age of AI) | [`security/ip-ai-protection/`](./security/ip-ai-protection/) | Rust | Provenance → SPDX → origin/output gates → RAG ACL → release |
 | Fast lossless query parsers | [`data/fast-query-parsers/`](./data/fast-query-parsers/) | Rust | Spans → CSV/SQL/JQL → streaming → bomb caps → bench gate |
 | DPI pipeline (authorized) | [`networks/dpi-pipeline/`](./networks/dpi-pipeline/) | Rust | Lossless parse → classify/rewrite → TLS/AEAD policy |
+| Socket programming (Berkeley) | [`networks/socket-programming/`](./networks/socket-programming/) | C | socket/bind/listen/accept → partial I/O → poll → shutdown |
 | Unified format logging | [`engineering/unified-logging/`](./engineering/unified-logging/) | Rust | JSON/ECS/OTel logs → correlate → redact → route → gates |
 | Health & monitoring | [`engineering/health-monitoring/`](./engineering/health-monitoring/) | Rust | Probes → deps → Prom IR → SLI/SLO/burn → alerts |
 | SCA / OSS risk (Black Duck–class) | [`security/sca-oss-risk/`](./security/sca-oss-risk/) | Rust | Inventory → PURL → license/CVE → SBOM → CI gate → ASPM rollup |
@@ -157,6 +158,7 @@ cd networks/webrtc && cargo test --workspace --lib
 cd security/ip-ai-protection && cargo test --workspace --lib
 cd data/fast-query-parsers && cargo test --workspace --lib
 cd networks/dpi-pipeline && cargo test --workspace --lib
+cd networks/socket-programming && make test
 cd engineering/unified-logging && cargo test --workspace --lib
 cd engineering/health-monitoring && cargo test --workspace --lib
 cd security/sca-oss-risk && cargo test --workspace --lib

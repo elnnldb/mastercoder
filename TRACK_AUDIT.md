@@ -1,4 +1,4 @@
-# MasterCoder — track audit (65 tracks)
+# MasterCoder — track audit (66 tracks)
 
 Review date: 2026-12-01. Companion to [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) and [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md).
 
@@ -76,6 +76,7 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `networks/dpi-pipeline/` | **NEW** Authorized DPI (17 modules, Rust): ethics → lossless capture → L3–L7 parse → rewrite/checksum → TLS policy + lab-key decrypt → AEAD egress → drop metrics. **No unauthorized sniff/MITM kits.** |
 | `engineering/unified-logging/` | **NEW** Unified format logging (17 modules, Rust): core fields → JSON lines → ECS/OTel → correlation → redact → sample → multi-sink → schema version → audit split → conformance. |
 | `engineering/health-monitoring/` | **NEW** Health & monitoring (17 modules, Rust): liveness/readiness/startup → deps → metrics IR → Prom text → SLI/SLO/burn → alerts → cardinality/staleness → conformance. |
+| `networks/socket-programming/` | **NEW** Berkeley/POSIX socket programming (16 modules, C): API map → sockaddr → listen/accept/connect → partial I/O → nonblock/select/poll → options → UDP/Unix → shutdown → getaddrinfo → accept caps.
 | `security/sca-oss-risk/` | **NEW** Black Duck–class SCA/OSS risk product core (17 modules, Rust): lockfile inventory → PURL → license policy → CVE range match → snippet KB sketch → CycloneDX → CI gate → container/AI/ASPM → release report. **No exploits / license piracy.** |
 
 ## Standards / RFC coverage (2026-12-01)
