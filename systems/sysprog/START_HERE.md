@@ -51,6 +51,11 @@ projects/  proof (briefs — you build)
 - “Does this work on macOS without epoll?”
 - “Where is the TOCTOU window?”
 
+## Companions
+
+- [`systems/unix-programming`](../unix-programming/) — classic APUE FD/file/stat/fcntl spine
+- [`networks/socket-programming`](../../networks/socket-programming/) — Berkeley sockets
+
 ## Next action
 
 Open `00-processes-fork-exec/lab_00_01_fork_wait.c`, read the header + impl, run `make lab ID=00-01`, then blank and rebuild.

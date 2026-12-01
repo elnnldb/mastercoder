@@ -82,7 +82,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md), [`PRODUCTION_REVIEW.md`](./PRO
 1. **Most capstones still BRIEF-only** — expand harnesses when needed.
 2. **Façades remain façades** — labeled, but still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
 
-Wave E–G closed prior holes and added Web2/blockchain/smart-contracts/Docker — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
+Wave E–H closed prior holes and added Web2/blockchain/smart-contracts/Docker/Unix-APUE — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
 
 ---
 
@@ -90,10 +90,10 @@ Wave E–G closed prior holes and added Web2/blockchain/smart-contracts/Docker �
 
 | Metric | Count |
 |--------|------:|
-| Tracks | **70** |
+| Tracks | **71** |
 | `LESSON.md` with ASCII `## Diagram` | 100% |
 | Mermaid in LESSONs | 0 |
 | FIDELITY banners on `*sketch*` modules | 100% |
-| Runnable capstone crates | select tracks (incl. Wave E/F/G harnesses) |
+| Runnable capstone crates | select tracks (incl. Wave E–H harnesses) |
 
 Hub: [`README.md`](./README.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`TRACK_AUDIT.md`](./TRACK_AUDIT.md)

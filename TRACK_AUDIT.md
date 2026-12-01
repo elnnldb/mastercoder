@@ -82,10 +82,11 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 | `security/blockchain/` | **NEW** Blockchain fundamentals (14 modules, Rust): hash-link/Merkle → PoW/PoS sketches → UTXO/account → sig gate → fees/reorg/light client/bridge caps. **No mainnet keys.** |
 | `security/smart-contracts/` | **NEW** Smart contracts / EVM façades (14 modules, Rust): ABI/calldata/storage → msg.sender → CEI/reentrancy → ERC-20 invariants → proxy admin. **Defensive only — no exploit kits.** |
 | `systems/docker/` | **NEW** Docker engine (14 modules, Rust): Dockerfile IR → layer cache/multi-stage → context/dockerignore → tag/digest → create/mounts/ports → Compose deps → registry scope → non-root delivery. **No live daemon / escape kits.** |
+| `systems/unix-programming/` | **NEW** Unix programming / APUE classic (16 modules, C): FD/open → partial I/O/lseek → stat/dirs/umask/links → dup2/fcntl/locks → env/getopt → rlimit/clocks/wait → delivery. Companion to `sysprog`. |
 
 ## Standards / RFC coverage (2026-12-01)
 
-- **70/70** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
+- **71/71** tracks have `REFERENCES.md` (module → RFC/ISO/NIST/OASIS/spec).
 - Hub index: [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md). Each track `LESSON.md` includes a `## Standards` PRIMARY cite **and** ASCII `## Diagram` (` ```text `, no mermaid) — see [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md).
 
 ## Remaining next-wave gaps
@@ -94,7 +95,8 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 2. **Sketches** — **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster/Windows kernel.
 3. **Wave E (2026-12-01):** closed residual curriculum gaps — eBPF/io_uring/RDMA/GraphQL/SPIFFE/mesh + ledger/chaos/ML-CV/Windows — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md).
 4. **Wave F (2026-12-01):** Web2 + blockchain + smart-contracts tracks.
-5. **Wave G (2026-12-01):** Docker engine track — **70** tracks.
+5. **Wave G (2026-12-01):** Docker engine track.
+6. **Wave H (2026-12-01):** Unix programming (APUE) track — **71** tracks.
 
 ## Verify
 

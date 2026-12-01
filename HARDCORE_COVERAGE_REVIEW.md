@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **70** (Wave G).
+Review date: **2026-12-01**. Tracks audited: **71** (Wave H).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
 
@@ -8,8 +8,8 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 
 | Metric | Value |
 |--------|------:|
-| Tracks | **70** |
-| Structural **HARDCORE** bar | **70/70** (Wave G: Docker engine) |
+| Tracks | **71** |
+| Structural **HARDCORE** bar | **71/71** (Wave H: Unix programming / APUE) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -121,6 +121,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `systems/embedded/` | 17 | 136 | 17/17 | 17/17 | 56 | 0 | 0 | **HARDCORE** |
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
+| `systems/unix-programming/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
 | `systems/windows-sysprog/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 
 ## TCP/IP depth (networking)
@@ -158,6 +159,12 @@ Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 mo
 | Track | Focus |
 |-------|--------|
 | [`systems/docker/`](./systems/docker/) | Dockerfile/cache/multi-stage/context → tag/digest → mounts/ports/Compose/registry → non-root delivery (14 mods + image-ref harness). Companion to `containers-k8s` (OCI/K8s). **No live daemon.** |
+
+## Wave H remediation (Unix / APUE)
+
+| Track | Focus |
+|-------|--------|
+| [`systems/unix-programming/`](./systems/unix-programming/) | Classic APUE spine in C: FD/open/partial I/O/lseek/stat/dirs/umask/links/dup2/fcntl/locks/env/rlimit/clocks/wait (16 mods). Companion to `sysprog` (process/IPC/reactor). |
 
 ## Residual (honest — not curriculum holes)
 

@@ -1,0 +1,41 @@
+# 03 — lseek offsets
+
+## Mental model
+
+Each open file description has a current offset; lseek moves it (SEEK_SET/CUR/END).
+
+## Diagram
+
+```text
+offset ──SEEK_SET──► absolute
+        ──SEEK_CUR──► relative
+        ──SEEK_END──► size+off
+```
+
+## Labs
+
+- `03-01` / `03-02` — filled LTHW references (green on host)
+
+```bash
+make lab ID=03-01
+```
+
+## Common Mistakes
+
+Ignoring short reads/writes; use-after-close; following symlinks unintentionally; assuming advisory locks are mandatory; wall-clock for intervals.
+
+## Checkpoint
+
+1. What invariant does this module enforce?
+2. What fails closed under hostile input?
+3. How does it connect to the next module?
+4. Which POSIX call is load-bearing in production?
+
+## Production depth
+
+Named failure modes, FD/ownership discipline, and assertable gates before ship.
+
+## Standards
+
+- **PRIMARY:** POSIX.1 lseek
+- See also track [REFERENCES.md](../REFERENCES.md)
