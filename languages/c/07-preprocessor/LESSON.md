@@ -23,6 +23,10 @@ source ──▶ #include / #define / #if ──▶ expanded TU
 2. What does `#x` do in a macro?
 3. When should you prefer an `inline` function over a macro?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 **PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.

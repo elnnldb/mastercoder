@@ -30,6 +30,10 @@ make lab ID=06-01
 1. Why timeout is a first-class event?
 2. What is a roam margin?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** IEEE 802.11 (association / roaming)

@@ -1,4 +1,4 @@
-//! Lab crate — implement todo!() bodies until tests pass.
+//! Lab crate — filled LTHW references; wipe bodies and rebuild blind.
 
 pub mod lab_16_01_kmp;
 pub mod lab_16_02_z_algo;

@@ -73,3 +73,7 @@ version = "0.1.0"
 [[package]]
 name = "m17_delivery_access_review"
 version = "0.1.0"
+
+[[package]]
+name = "m18_kerberos_ldap_sketch"
+version = "0.1.0"

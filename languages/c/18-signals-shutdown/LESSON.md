@@ -26,6 +26,10 @@ main loop ──▶ see flag ──▶ drain ──▶ cleanup ──▶ exit
 2. What does the self-pipe buy you over a bare `sig_atomic_t` flag?
 3. When is a pool “drained” vs merely “signaled to stop”?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 **PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.

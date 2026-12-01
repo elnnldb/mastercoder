@@ -26,6 +26,10 @@ Client ──▶ Port/Interface
 2. Why inject a `Clock` function pointer instead of calling `time()` in domain code?
 3. What does ISP look like with multiple small callback structs?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 **PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.

@@ -19,6 +19,7 @@ members = [
     "15-xp-testing-load-sketch",
     "16-production-failures",
     "17-delivery-ops",
+    "18-raft-consensus-sketch",
 ]
 
 [workspace.package]

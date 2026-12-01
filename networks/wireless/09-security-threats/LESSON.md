@@ -28,6 +28,10 @@ make lab ID=09-01
 1. What RTT budget means?
 2. Pinned BSSID mismatch?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** IEEE 802.11i / WPA3; Bluetooth LE Secure Connections

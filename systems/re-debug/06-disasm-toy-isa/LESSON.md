@@ -28,6 +28,10 @@ make lab ID=06-01
 1. Opcode nibble?
 2. Why format text?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** Industry pedagogy; vendor ISA manuals for real decode

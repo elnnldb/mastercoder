@@ -33,6 +33,10 @@ link: resolve symbols → one definition (ODR-ish)
 2. What is the type of `qsort`'s comparator?
 3. When does `inline` without `static` cause duplicate-symbol issues?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 **PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.

@@ -18,7 +18,8 @@ members = [
     "14-byod-device-trust",
     "15-federation-saml-oidc-map",
     "16-scim-provision-deprovision",
-    "17-delivery-access-review"
+    "17-delivery-access-review",
+    "18-kerberos-ldap-sketch",
 ]
 # Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
 

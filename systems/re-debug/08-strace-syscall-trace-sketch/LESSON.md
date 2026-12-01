@@ -31,6 +31,10 @@ make lab ID=08-01
 1. Parse fake line?
 2. Histogram use?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** Linux ptrace(2)/strace

@@ -22,6 +22,8 @@ members = [
     "18-asn1-cer-canonical",
     "19-asn1-oer-coer",
     "20-asn1-per-aligned",
+    "21-cbor-minimal",
+    "22-avro-schema-sketch",
 ]
 
 [workspace.package]

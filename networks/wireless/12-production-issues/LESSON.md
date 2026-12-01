@@ -28,6 +28,10 @@ make lab ID=12-01
 1. When to stop retrying?
 2. Drop-oldest vs reject-new?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** Industry practice (field RF / stack failures)

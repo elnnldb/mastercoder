@@ -1,4 +1,4 @@
-//! Lab crate — implement todo!() bodies until tests pass.
+//! Lab crate — filled LTHW references; wipe bodies and rebuild blind.
 
 pub mod lab_13_01_interval;
 pub mod lab_13_02_bitmask;

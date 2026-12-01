@@ -85,10 +85,10 @@ Paths use the topic-folder layout. The old flat `security/` track is now [`secur
 
 ## Remaining next-wave gaps
 
-1. **Capstones mostly BRIEF-only** — **6** runnable harnesses exist; ~291 BRIEFs still placeholder.
+1. **Capstones mostly BRIEF-only** — runnable harnesses exist on select tracks; most BRIEFs still placeholder.
 2. **Sketches** — now **FIDELITY**-labeled; still not live Vault/Envoy/Tenable/GPU/cluster.
-3. **Optional domains** — classical ML/CV, Raft depth, Windows sysprog, GraphQL, payments/ledger, load/chaos track.
-4. Wave B façades added (OTLP, TLS pin, dual-reader secrets, mobile symbolicate, detection promote) — still in-process.
+3. **Optional domains** — classical ML/CV, Windows sysprog, GraphQL, payments/ledger, load/chaos, eBPF/io_uring depth.
+4. **Wave D hardcore fill (2026-12-01):** CBOR/Avro, Raft sketch, QUIC/H3, NUMA/roofline, WG/IPsec, seccomp/Landlock, PQC migration policy, Kerberos/LDAP — see [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (**61/61** structural hardcore).
 
 ## Verify
 

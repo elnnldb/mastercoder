@@ -22,6 +22,7 @@ declare -A PKG=(
   [15]="m15_xp_testing_load_sketch"
   [16]="m16_production_failures"
   [17]="m17_delivery_ops"
+  [18]="m18_raft_consensus_sketch"
 )
 
 if [[ "${1:-}" == "--list" ]]; then

@@ -31,6 +31,10 @@ make lab ID=05-01
 1. Reg vs stack args?
 2. Local offsets?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** System V AMD64 ABI; ARM AAPCS64

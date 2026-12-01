@@ -45,19 +45,19 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Wireless (NFC/BLE/Wi-Fi) | [`networks/wireless/`](./networks/wireless/) | C | RF → NFC/SE → BLE → 802.11 → coex |
 | Binary | [`systems/binary/`](./systems/binary/) | C | Bitwise → ELF/PE/Mach-O → parsers |
 | Unix system programming | [`systems/sysprog/`](./systems/sysprog/) | C | fork → IPC → portable reactor |
-| Applied cryptography | [`security/crypto/`](./security/crypto/) | Rust | Correct-use: KDF → AEAD → ECC (`ring`) → keys → KMS |
-| Data systems | [`data/data-systems/`](./data/data-systems/) | Rust | Messaging → cache → vectors → HA |
+| Applied cryptography | [`security/crypto/`](./security/crypto/) | Rust | Correct-use: KDF → AEAD → ECC (`ring`) → PQC migration → keys → KMS |
+| Data systems | [`data/data-systems/`](./data/data-systems/) | Rust | Messaging → cache → vectors → HA → Raft sketch |
 | IoT + OT | [`iot/iot-ot/`](./iot/iot-ot/) | Rust | MQTT/edge → PLC/Modbus → safety → fleet |
 | Security (defensive controls) | [`security/controls/`](./security/controls/) | Rust | Threat model → SDL → auth → privacy → IR |
 | Secure SDLC (AppSec lifecycle) | [`security/secure-sdlc/`](./security/secure-sdlc/) | Rust | Requirements → gates → CI → attestation → vuln SLA |
 | AppSec assessment (authorized) | [`security/appsec-assessment/`](./security/appsec-assessment/) | Rust | RoE → PTES phases → OWASP map → report → retest |
-| Data formats | [`data/data-formats/`](./data/data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 |
+| Data formats | [`data/data-formats/`](./data/data-formats/) | Rust | Streams → JSON → protobuf → ASN.1 → CBOR/Avro |
 | Schema codegen | [`data/schema-codegen/`](./data/schema-codegen/) | Rust | ASN.1/schemas → IR → Rust/Java emit |
 | Networking | [`networks/networking/`](./networks/networking/) | C | Packets → routing → PCAP → defensive |
 | RE & debug | [`systems/re-debug/`](./systems/re-debug/) | C | Debugger model → toy RE → safe scope |
 | SE / Architecture | [`engineering/se-arch/`](./engineering/se-arch/) | Rust | ADRs → hexagonal/DDD → SRE → platforms |
 | Compute (mem/IO/CPU/GPU) | [`systems/compute/`](./systems/compute/) | C | Latency → caches → SIMD → GPU host sims |
-| Protocols (app-layer) | [`networks/protocols/`](./networks/protocols/) | C | HTTP/WS/MQTT/SIP/SSH → golden frames |
+| Protocols (app-layer) | [`networks/protocols/`](./networks/protocols/) | C | HTTP/WS/MQTT/SIP/SSH/QUIC → golden frames |
 | SDK / Libraries | [`engineering/sdk-libraries/`](./engineering/sdk-libraries/) | Rust | API surface → SemVer → HTTP SDK → FFI → publish |
 | Assembly (AArch64) | [`systems/assembly/`](./systems/assembly/) | C + `.S` | Registers → AAPCS64 → NEON → ABI delivery (darwin arm64) |
 | Compression | [`data/compression/`](./data/compression/) | Rust | RLE → Huffman → LZ → DEFLATE/zlib/gzip (RFC 1950–1952) |
@@ -73,7 +73,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | VA assessment (authorized) | [`security/va-assessment/`](./security/va-assessment/) | Rust | RoE → assets → scan IR → CVSS/SLA → FP → continuous VA |
 | PKI + V2X PKI | [`security/pki-v2x/`](./security/pki-v2x/) | Rust | X.509/CRL/OCSP/CT → IEEE 1609.2 / ETSI ITS → SCMS → trust-store |
 | Messaging protocols (ext) | [`networks/messaging-ext/`](./networks/messaging-ext/) | Rust | SMTP/IMAP/MIME → STOMP/NATS/Kafka → FIX/Matrix/IRC/push |
-| IAM / identity | [`security/iam-identity/`](./security/iam-identity/) | Rust | OAuth/OIDC/JWT → FIDO → MFA → KYC → BYOD → SCIM → access review |
+| IAM / identity | [`security/iam-identity/`](./security/iam-identity/) | Rust | OAuth/OIDC/JWT → FIDO → MFA → KYC → BYOD → SAML → Kerberos/LDAP → SCIM |
 | LLM / AI engineering | [`engineering/llm-ai/`](./engineering/llm-ai/) | Rust | Prompts → tools → RAG → eval → safety → budgets → tracing |
 | Digital forensics (authorized) | [`security/digital-forensics/`](./security/digital-forensics/) | Rust | Custody → hash/image → FS/timeline → memory/PCAP → report/seal |
 | SQL / RDBMS | [`data/sql-rdbms/`](./data/sql-rdbms/) | Rust | Algebra → joins → isolation/MVCC → WAL → online DDL → PITR |
@@ -169,5 +169,6 @@ Each track folder is self-contained — see its `START_HERE.md`.
 | [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) | Production coverage & gaps by topic group |
 | [`GAPS_REVIEW.md`](./GAPS_REVIEW.md) | Hard-way / production gap history |
 | [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) | Full topic review: depth, diagrams, missing domains |
+| [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) | End-to-end hardcore bar scorecard (all tracks) |
 
 Standards & RFCs: every track has `REFERENCES.md`; every `LESSON.md` cites a PRIMARY standard.

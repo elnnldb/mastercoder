@@ -28,6 +28,10 @@ make lab ID=15-01
 1. Why strip?
 2. Build-id purpose?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** ELF/DWARF split debug; industry strip practice

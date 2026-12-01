@@ -30,6 +30,10 @@ make lab ID=02-01
 1. What is Lc?
 2. Map 6D00.
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** ISO/IEC 7816; GlobalPlatform Card Specification

@@ -30,6 +30,10 @@ make lab ID=01-01
 1. What does SAK tell you?
 2. Where does NDEF length live in SR records?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** ISO/IEC 14443 (proximity / NFC)

@@ -85,3 +85,11 @@ version = "0.1.0"
 [[package]]
 name = "m20_asn1_per_aligned"
 version = "0.1.0"
+
+[[package]]
+name = "m21_cbor_minimal"
+version = "0.1.0"
+
+[[package]]
+name = "m22_avro_schema_sketch"
+version = "0.1.0"

@@ -265,6 +265,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "m20_pqc_migration_mindset"
+version = "0.1.0"
+
+[[package]]
 name = "opaque-debug"
 version = "0.3.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"

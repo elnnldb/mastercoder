@@ -25,6 +25,10 @@ Intent → choose pattern → structure → tradeoffs
 2. What belongs in the vtable vs in the instance struct?
 3. When is a vtable YAGNI vs a single function pointer?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 **PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.

@@ -31,6 +31,10 @@ make lab ID=10-01
 1. Happens-before?
 2. Lost update interleave?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** C11 memory model; ThreadSanitizer (industry)

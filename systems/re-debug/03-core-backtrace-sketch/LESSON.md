@@ -31,6 +31,10 @@ make lab ID=03-01
 1. FP chain?
 2. What is PRSTATUS-ish?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 - **PRIMARY:** ELF core notes; DWARF/.eh_frame unwinding

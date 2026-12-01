@@ -73,3 +73,7 @@ version = "0.1.0"
 [[package]]
 name = "m17_delivery_ops"
 version = "0.1.0"
+
+[[package]]
+name = "m18_raft_consensus_sketch"
+version = "0.1.0"

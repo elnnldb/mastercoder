@@ -26,6 +26,10 @@ client ──▶ socket ──▶ kernel buffers ──▶ server
 2. How does a full work queue protect memory vs just shrinking `listen` backlog?
 3. When would you refuse (`EAGAIN`-style) vs block the acceptor?
 
+## Production depth
+
+Ship this module only when invariants are explicit, failure modes are named, and tests reject hostile/partial input. Prefer fail-closed behavior, bounded buffers, and measurable gates (asserts, goldens, caps) over “works on happy path.”
+
 ## Standards
 
 **PRIMARY:** ISO/IEC 9899 (C11/C17) + [POSIX.1-2017](https://pubs.opengroup.org/onlinepubs/9699919799/) for systems APIs.

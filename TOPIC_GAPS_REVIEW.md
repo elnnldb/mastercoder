@@ -79,10 +79,10 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md), [`PRODUCTION_REVIEW.md`](./PRO
 
 ## Remaining (honest residual)
 
-1. **~291 capstones still BRIEF-only** — only 6 harnesses implemented; expand when needed.
+1. **Most capstones still BRIEF-only** — expand harnesses when needed.
 2. **Façades remain façades** — labeled, but still not live Vault/Envoy/Tenable/GPU/cluster.
-3. **Optional future tracks** still open: classical ML/CV, Raft consensus depth, Windows sysprog, GraphQL, payments/ledger, dedicated load/chaos track.
-4. Some language LESSON diagrams are topic-generic ASCII; deepen further per module when teaching.
+3. **Optional future tracks** still open: classical ML/CV, Windows sysprog, GraphQL, payments/ledger, dedicated load/chaos, eBPF/io_uring depth.
+4. **Wave D (2026-12-01):** CBOR/Avro, Raft, QUIC/H3, NUMA/roofline, WG/IPsec, seccomp/Landlock, PQC policy, Kerberos/LDAP + short-LESSON deepen — full scorecard in [`HARDCORE_COVERAGE_REVIEW.md`](./HARDCORE_COVERAGE_REVIEW.md) (**61/61** hardcore bar).
 
 ---
 

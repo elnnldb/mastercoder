@@ -25,6 +25,8 @@ declare -A PKG=(
   [18]="m18_asn1_cer_canonical"
   [19]="m19_asn1_oer_coer"
   [20]="m20_asn1_per_aligned"
+  [21]="m21_cbor_minimal"
+  [22]="m22_avro_schema_sketch"
 )
 
 if [[ "${1:-}" == "--list" ]]; then

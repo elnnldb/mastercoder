@@ -1,0 +1,131 @@
+# MasterCoder — hardcore coverage review (end-to-end)
+
+Review date: **2026-12-01**. Tracks audited: **61**.
+
+Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md).
+
+## Verdict
+
+| Metric | Value |
+|--------|------:|
+| Tracks | 61 |
+| Structural **HARDCORE** bar | **61/61** |
+| LESSONs with ASCII `## Diagram` | 100% |
+| LESSONs with `## Standards` | 100% |
+| Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics |
+| Runnable capstone harness crates | 24 |
+
+### Hardcore bar
+
+1. ≥14 modules with filled reference labs + tests (LTHW wipe-rebuild)
+2. Every `LESSON.md` has ASCII `## Diagram` + `## Standards`
+3. `REFERENCES.md` + `HARDCORE_PROGRAMMER.md` + `LEARN_THE_HARD_WAY.md`
+4. Median LESSON depth ≥32 lines; short LESSONs (<35 lines) ≤ ~25% of modules
+5. Domain tracks Rust/C/C++; defensive dual-use ethics where required
+
+```text
+  START_HERE → LTHW → HARDCORE map → REFERENCES
+       │
+       ▼
+  NN-module/  LESSON (Diagram+Standards) + green reference labs
+       │
+       ▼
+  projects/   BRIEF (± harness)
+```
+
+## Wave D remediation (this pass)
+
+| Track | Module | Why |
+|-------|--------|-----|
+| `data/data-formats` | `21-cbor-minimal`, `22-avro-schema-sketch` | CBOR + Avro schema IR |
+| `data/data-systems` | `18-raft-consensus-sketch` | Raft vote / log-match |
+| `networks/protocols` | `16-quic-http3-sketch` | QUIC/HTTP3 |
+| `systems/compute` | `16-numa-roofline-sketch` | NUMA + roofline |
+| `networks/networking` | `18-wireguard-ipsec-sketch` | WG + IPsec SA model |
+| `systems/sysprog` | `17-seccomp-landlock-sketch` | seccomp + Landlock |
+| `security/crypto` | `20-pqc-migration-mindset` | PQC hybrid policy |
+| `security/iam-identity` | `18-kerberos-ldap-sketch` | Kerberos + LDAP→RBAC |
+| `languages/c`, `media/ffmpeg`, `networks/wireless`, `systems/re-debug`, `data/sql-rdbms` | LESSON deepen | Short-lesson depth bar |
+| `languages/ds` | lib.rs banners | Clarify filled LTHW refs |
+
+## Per-track scorecard
+
+| Track | Mods | Labs≈ | Diagram | Standards | Med | Short | Harness | Tier |
+|-------|-----:|------:|---------|-----------|----:|------:|--------:|------|
+| `data/compression/` | 16 | 32 | 16/16 | 16/16 | 49 | 0 | 0 | **HARDCORE** |
+| `data/data-formats/` | 23 | 51 | 23/23 | 23/23 | 48 | 0 | 0 | **HARDCORE** |
+| `data/data-systems/` | 19 | 39 | 19/19 | 19/19 | 46 | 0 | 0 | **HARDCORE** |
+| `data/fast-query-parsers/` | 17 | 34 | 17/17 | 17/17 | 62 | 0 | 6 | **HARDCORE** |
+| `data/schema-codegen/` | 16 | 32 | 16/16 | 16/16 | 54 | 0 | 0 | **HARDCORE** |
+| `data/sql-rdbms/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
+| `engineering/cicd-supply-chain/` | 16 | 32 | 16/16 | 16/16 | 42 | 0 | 0 | **HARDCORE** |
+| `engineering/health-monitoring/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 6 | **HARDCORE** |
+| `engineering/llm-ai/` | 18 | 36 | 18/18 | 18/18 | 38 | 1 | 1 | **HARDCORE** |
+| `engineering/sdk-libraries/` | 17 | 34 | 17/17 | 17/17 | 57 | 0 | 0 | **HARDCORE** |
+| `engineering/se-arch/` | 17 | 34 | 17/17 | 17/17 | 49 | 0 | 0 | **HARDCORE** |
+| `engineering/unified-logging/` | 17 | 34 | 17/17 | 17/17 | 44 | 0 | 0 | **HARDCORE** |
+| `games/game-dev/` | 18 | 36 | 18/18 | 18/18 | 38 | 2 | 1 | **HARDCORE** |
+| `iot/iot-ot/` | 18 | 36 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
+| `languages/c/` | 20 | 162 | 20/20 | 20/20 | 36 | 5 | 0 | **HARDCORE** |
+| `languages/cpp/` | 19 | 38 | 19/19 | 19/19 | 42 | 0 | 0 | **HARDCORE** |
+| `languages/dart/` | 20 | 137 | 20/20 | 20/20 | 89 | 0 | 0 | **HARDCORE** |
+| `languages/ds/` | 19 | 57 | 19/19 | 19/19 | 57 | 0 | 0 | **HARDCORE** |
+| `languages/java/` | 18 | 103 | 18/18 | 18/18 | 75 | 0 | 0 | **HARDCORE** |
+| `languages/js/` | 23 | 77 | 23/23 | 23/23 | 54 | 0 | 0 | **HARDCORE** |
+| `languages/kotlin/` | 17 | 103 | 17/17 | 17/17 | 74 | 0 | 0 | **HARDCORE** |
+| `languages/perl/` | 15 | 60 | 15/15 | 15/15 | 71 | 0 | 0 | **HARDCORE** |
+| `languages/python/` | 20 | 80 | 20/20 | 20/20 | 46 | 0 | 0 | **HARDCORE** |
+| `languages/rust/` | 22 | 72 | 22/22 | 22/22 | 45 | 0 | 0 | **HARDCORE** |
+| `languages/shell/` | 14 | 56 | 14/14 | 14/14 | 71 | 0 | 0 | **HARDCORE** |
+| `languages/swift/` | 16 | 576 | 16/16 | 16/16 | 46 | 0 | 0 | **HARDCORE** |
+| `languages/zig/` | 15 | 30 | 15/15 | 15/15 | 46 | 0 | 0 | **HARDCORE** |
+| `media/ffmpeg/` | 17 | 136 | 17/17 | 17/17 | 38 | 0 | 0 | **HARDCORE** |
+| `mobile/android/` | 17 | 147 | 17/17 | 17/17 | 77 | 0 | 0 | **HARDCORE** |
+| `mobile/flutter/` | 20 | 114 | 20/20 | 20/20 | 60 | 0 | 0 | **HARDCORE** |
+| `mobile/ios/` | 17 | 621 | 17/17 | 17/17 | 76 | 0 | 0 | **HARDCORE** |
+| `networks/api-gateway/` | 18 | 36 | 18/18 | 18/18 | 38 | 0 | 1 | **HARDCORE** |
+| `networks/dpi-pipeline/` | 17 | 34 | 17/17 | 17/17 | 37 | 0 | 6 | **HARDCORE** |
+| `networks/firewall-proxy/` | 16 | 32 | 16/16 | 16/16 | 38 | 1 | 1 | **HARDCORE** |
+| `networks/ip-services/` | 16 | 32 | 16/16 | 16/16 | 40 | 1 | 0 | **HARDCORE** |
+| `networks/messaging/` | 16 | 32 | 16/16 | 16/16 | 39 | 1 | 0 | **HARDCORE** |
+| `networks/messaging-ext/` | 17 | 34 | 17/17 | 17/17 | 38 | 1 | 0 | **HARDCORE** |
+| `networks/networking/` | 19 | 152 | 19/19 | 19/19 | 56 | 0 | 0 | **HARDCORE** |
+| `networks/protocols/` | 17 | 136 | 17/17 | 17/17 | 51 | 0 | 0 | **HARDCORE** |
+| `networks/webrtc/` | 16 | 32 | 16/16 | 16/16 | 43 | 0 | 0 | **HARDCORE** |
+| `networks/wireless/` | 14 | 112 | 14/14 | 14/14 | 38 | 1 | 0 | **HARDCORE** |
+| `security/appsec-assessment/` | 20 | 41 | 20/20 | 20/20 | 51 | 0 | 0 | **HARDCORE** |
+| `security/controls/` | 18 | 36 | 18/18 | 18/18 | 49 | 0 | 0 | **HARDCORE** |
+| `security/crypto/` | 21 | 42 | 21/21 | 21/21 | 48 | 0 | 0 | **HARDCORE** |
+| `security/digital-forensics/` | 18 | 36 | 18/18 | 18/18 | 41 | 0 | 1 | **HARDCORE** |
+| `security/iam-identity/` | 19 | 38 | 19/19 | 19/19 | 41 | 2 | 1 | **HARDCORE** |
+| `security/ip-ai-protection/` | 17 | 34 | 17/17 | 17/17 | 43 | 0 | 0 | **HARDCORE** |
+| `security/malware-analysis/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
+| `security/pki-v2x/` | 17 | 34 | 17/17 | 17/17 | 41 | 1 | 0 | **HARDCORE** |
+| `security/purple-team/` | 17 | 34 | 17/17 | 17/17 | 38 | 2 | 0 | **HARDCORE** |
+| `security/sca-oss-risk/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 0 | **HARDCORE** |
+| `security/secrets-hsm/` | 17 | 34 | 17/17 | 17/17 | 39 | 1 | 0 | **HARDCORE** |
+| `security/secure-sdlc/` | 17 | 34 | 17/17 | 17/17 | 49 | 0 | 0 | **HARDCORE** |
+| `security/va-assessment/` | 17 | 34 | 17/17 | 17/17 | 41 | 0 | 0 | **HARDCORE** |
+| `systems/assembly/` | 16 | 146 | 16/16 | 16/16 | 49 | 0 | 0 | **HARDCORE** |
+| `systems/binary/` | 16 | 136 | 16/16 | 16/16 | 53 | 0 | 0 | **HARDCORE** |
+| `systems/compute/` | 17 | 136 | 17/17 | 17/17 | 46 | 0 | 0 | **HARDCORE** |
+| `systems/containers-k8s/` | 16 | 32 | 16/16 | 16/16 | 41 | 0 | 0 | **HARDCORE** |
+| `systems/embedded/` | 17 | 136 | 17/17 | 17/17 | 56 | 0 | 0 | **HARDCORE** |
+| `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
+| `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
+
+## Residual (optional future — not spine blockers)
+
+| Gap | Suggested home |
+|-----|----------------|
+| eBPF / io_uring / RDMA | `systems/sysprog` or new track |
+| Service mesh / SPIFFE | `containers-k8s` / `api-gateway` |
+| GraphQL | `protocols` / `sdk-libraries` |
+| Payments / ledger | new `data/ledger-payments` |
+| Chaos / load product | new `engineering/chaos-load` |
+| Classical ML / CV | new `engineering/ml-cv` |
+| Windows sysprog | new `systems/windows-sysprog` |
+| Remaining BRIEF-only capstones | per-track `projects/` |
+| Live Vault/Envoy/Tenable/cluster | façades stay `FIDELITY`-labeled |
+
+Hub: [`README.md`](./README.md)
