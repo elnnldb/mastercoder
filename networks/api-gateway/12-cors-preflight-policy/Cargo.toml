@@ -1,0 +1,9 @@
+[package]
+name = "m12_cors_preflight_policy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,5 @@
+[package]
+name = "m00_firewall_proxy_mindset"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

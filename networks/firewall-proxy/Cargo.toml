@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-firewall-proxy-mindset",
+    "01-packet-5tuple-match",
+    "02-acl-ordered-rules",
+    "03-stateful-firewall-sketch",
+    "04-nat-snat-dnat-sketch",
+    "05-zone-based-policy",
+    "06-application-firewall-l7",
+    "07-forward-proxy-http",
+    "08-reverse-proxy-upstream",
+    "09-tls-terminate-policy",
+    "10-waf-rule-eval-sketch",
+    "11-hardware-appliance-capabilities",
+    "12-ha-failover-health",
+    "13-logging-flow-records",
+    "14-policy-as-code-compile",
+    "15-delivery-change-control"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.firewallproxy]
+description = "Hardcore defensive firewall + proxy rule engines / sketches (Rust) — no bypass, no live nftables mutation"

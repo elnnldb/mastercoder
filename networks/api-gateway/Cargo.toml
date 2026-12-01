@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-gateway-mindset",
+    "01-route-match-path-method",
+    "02-route-priority-conflicts",
+    "03-upstream-cluster-lb",
+    "04-health-checks-outlier",
+    "05-authn-jwt-gate-sketch",
+    "06-authz-scope-rbac",
+    "07-rate-limit-token-bucket",
+    "08-request-transform-headers",
+    "09-response-filter-status-map",
+    "10-timeout-retry-budget",
+    "11-circuit-breaker-sketch",
+    "12-cors-preflight-policy",
+    "13-api-versioning-strip",
+    "14-observability-access-log",
+    "15-plugin-chain-order",
+    "16-config-hot-reload-validate",
+    "17-delivery-canary-traffic-split"
+]
+# Capstones under projects/ are standalone — scaffold when ready (see projects/README.md).
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.metadata.apigateway]
+description = "Hardcore API gateway core track (Rust) — routing, authn/z, rate limit, transforms, circuit breaker; host-testable without Envoy/Kong/nginx"

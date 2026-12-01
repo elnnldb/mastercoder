@@ -80,13 +80,16 @@ Scope: **real-world production failure modes** the curriculum already drills, an
 | Observability delivery | [`networks/networking/16-delivery-observability`](./networks/networking/16-delivery-observability/) |
 | RF / coex production issues | [`networks/wireless/12-production-issues`](./networks/wireless/12-production-issues/) |
 | Golden frames / defensive parsing | protocols + networking packet labs |
+| Firewall / proxy control plane | [`networks/firewall-proxy/`](./networks/firewall-proxy/) ACL → stateful/NAT/zones → L7/WAF → proxy → change control |
+| API gateway edge | [`networks/api-gateway/`](./networks/api-gateway/) route → auth → rate limit → breaker → canary |
 
 ### Critical remaining gaps (ranked)
 
 1. **Backpressure across L4↔L7** — TCP window / app read-loop coupling under slow consumers is under-taught vs parse correctness.
-2. **TLS session / pinning production failures** — framing labs exist; pin rotation, middlebox breakage, and ticket lifetime incidents are thin.
+2. **TLS session / pinning production failures** — framing + TLS-terminate *policy* labs exist; pin rotation, middlebox breakage, and ticket lifetime incidents are thin.
 3. **Multi-path / brownout routing** — ECMP sketches exist; missing sustained partial partition + retry amplification drills.
 4. **Wireless cert/interop** — host-sim only; no captured airtime contention or SE applet update failure modes beyond sketches.
+5. **Live appliance / dataplane** — firewall-proxy and api-gateway are host rule engines; no nftables/Envoy/Kong integration harness yet.
 
 ---
 

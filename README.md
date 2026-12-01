@@ -13,7 +13,7 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
 | [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`wireless`](./networks/wireless/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
@@ -65,6 +65,8 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 | Malware analysis (defensive) | [`security/malware-analysis/`](./security/malware-analysis/) | Rust | Safe handling → magic/PE/ELF triage → YARA-like → IR handoff |
 | Purple team (authorized) | [`security/purple-team/`](./security/purple-team/) | Rust | RoE → kill-chain/ATT&CK → scenarios → purple loop → AAR |
 | Game development (engine core) | [`games/game-dev/`](./games/game-dev/) | Rust | Loop → ECS → math/physics → netcode → AI → save/delivery |
+| Firewall + proxy (defensive) | [`networks/firewall-proxy/`](./networks/firewall-proxy/) | Rust | ACL → stateful/NAT/zones → L7/WAF → proxy → appliance → change control |
+| API gateway (edge core) | [`networks/api-gateway/`](./networks/api-gateway/) | Rust | Route → LB → JWT/RBAC → rate limit → breaker → canary |
 
 ## Quick start
 
@@ -114,6 +116,8 @@ cd media/ffmpeg && make test
 cd security/malware-analysis && cargo test --workspace --lib
 cd security/purple-team && cargo test --workspace --lib
 cd games/game-dev && cargo test --workspace --lib
+cd networks/firewall-proxy && cargo test --workspace --lib
+cd networks/api-gateway && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

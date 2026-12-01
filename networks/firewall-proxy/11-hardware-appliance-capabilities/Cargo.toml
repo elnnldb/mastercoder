@@ -1,0 +1,5 @@
+[package]
+name = "m11_hardware_appliance_capabilities"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

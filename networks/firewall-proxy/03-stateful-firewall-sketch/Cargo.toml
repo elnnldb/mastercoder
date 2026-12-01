@@ -1,0 +1,5 @@
+[package]
+name = "m03_stateful_firewall_sketch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

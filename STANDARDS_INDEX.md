@@ -47,6 +47,8 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Networking | RFC 791/8200 (IP), 768/9293 (UDP/TCP), 1035 DNS, 8446 TLS | [`networks/networking/REFERENCES.md`](./networks/networking/REFERENCES.md) |
 | Protocols | RFC 9110/9112/9113 HTTP, 6455 WS, 3261 SIP, 4253 SSH, 7252 CoAP; OASIS MQTT/AMQP | [`networks/protocols/REFERENCES.md`](./networks/protocols/REFERENCES.md) |
 | Wireless | ISO/IEC 14443, Bluetooth Core Spec, IEEE 802.11 | [`networks/wireless/REFERENCES.md`](./networks/wireless/REFERENCES.md) |
+| Firewall + proxy | NIST SP 800-41; RFC 791/8200/793/1918; RFC 7230/9110; PCI DSS segmentation (high-level) | [`networks/firewall-proxy/REFERENCES.md`](./networks/firewall-proxy/REFERENCES.md) |
+| API gateway | RFC 9110; RFC 7519 JWT; OpenAPI 3.x; OWASP API Security Top 10; Envoy/Kong concepts (industry) | [`networks/api-gateway/REFERENCES.md`](./networks/api-gateway/REFERENCES.md) |
 | Binary | System V ELF, ITU-T X.690, protobuf encoding | [`systems/binary/REFERENCES.md`](./systems/binary/REFERENCES.md) |
 | Embedded | ISO/IEC 9899, I²C UM10204, IEC 61508 | [`systems/embedded/REFERENCES.md`](./systems/embedded/REFERENCES.md) |
 | Sysprog | POSIX.1-2017, OCI Runtime Spec | [`systems/sysprog/REFERENCES.md`](./systems/sysprog/REFERENCES.md) |
