@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-memory-mindset",
+    "01-stack-heap-accounting",
+    "02-arena-bump-alloc",
+    "03-freelist-sketch",
+    "04-slab-class-sizes",
+    "05-alignment-padding",
+    "06-uaf-detect-sketch",
+    "07-double-free-detect",
+    "08-leak-budget-watermark",
+    "09-numa-locality-hint",
+    "10-huge-page-policy",
+    "11-oom-fail-closed",
+    "12-compaction-relocate",
+    "13-delivery-memory-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

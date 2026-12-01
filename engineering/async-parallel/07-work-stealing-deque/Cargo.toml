@@ -1,0 +1,5 @@
+[package]
+name = "m07_work_stealing_deque"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

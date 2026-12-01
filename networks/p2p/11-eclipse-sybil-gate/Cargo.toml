@@ -1,0 +1,5 @@
+[package]
+name = "m11_eclipse_sybil_gate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

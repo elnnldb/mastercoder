@@ -12,13 +12,13 @@ Tracks are grouped by **topic folder** so related curricula sit together (langua
 |-------|--------------------|
 | [`languages/`](./languages/) | [`js`](./languages/js/), [`rust`](./languages/rust/), [`c`](./languages/c/), [`cpp`](./languages/cpp/), [`java`](./languages/java/), [`kotlin`](./languages/kotlin/), [`python`](./languages/python/), [`perl`](./languages/perl/), [`shell`](./languages/shell/), [`zig`](./languages/zig/), [`swift`](./languages/swift/), [`dart`](./languages/dart/), [`ds`](./languages/ds/) |
 | [`mobile/`](./mobile/) | [`flutter`](./mobile/flutter/), [`ios`](./mobile/ios/), [`android`](./mobile/android/) |
-| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`unix-programming`](./systems/unix-programming/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/) |
-| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/), [`enterprise-wire`](./networks/enterprise-wire/) |
+| [`systems/`](./systems/) | [`embedded`](./systems/embedded/), [`sysprog`](./systems/sysprog/), [`unix-programming`](./systems/unix-programming/), [`assembly`](./systems/assembly/), [`binary`](./systems/binary/), [`compute`](./systems/compute/), [`re-debug`](./systems/re-debug/), [`containers-k8s`](./systems/containers-k8s/), [`docker`](./systems/docker/), [`windows-sysprog`](./systems/windows-sysprog/), [`memory-management`](./systems/memory-management/), [`thread-safety`](./systems/thread-safety/) |
+| [`networks/`](./networks/) | [`networking`](./networks/networking/), [`protocols`](./networks/protocols/), [`ip-services`](./networks/ip-services/), [`messaging`](./networks/messaging/), [`messaging-ext`](./networks/messaging-ext/), [`wireless`](./networks/wireless/), [`firewall-proxy`](./networks/firewall-proxy/), [`api-gateway`](./networks/api-gateway/), [`webrtc`](./networks/webrtc/), [`dpi-pipeline`](./networks/dpi-pipeline/), [`socket-programming`](./networks/socket-programming/), [`rpc`](./networks/rpc/), [`enterprise-wire`](./networks/enterprise-wire/), [`p2p`](./networks/p2p/) |
 | [`data/`](./data/) | [`data-formats`](./data/data-formats/), [`data-systems`](./data/data-systems/), [`compression`](./data/compression/), [`schema-codegen`](./data/schema-codegen/), [`sql-rdbms`](./data/sql-rdbms/), [`fast-query-parsers`](./data/fast-query-parsers/), [`ledger-payments`](./data/ledger-payments/) |
 | [`media/`](./media/) | [`ffmpeg`](./media/ffmpeg/) |
 | [`games/`](./games/) | [`game-dev`](./games/game-dev/) |
 | [`security/`](./security/) | [`controls`](./security/controls/) *(ex-`security/`)*, [`secure-sdlc`](./security/secure-sdlc/), [`appsec-assessment`](./security/appsec-assessment/), [`va-assessment`](./security/va-assessment/), [`crypto`](./security/crypto/), [`secrets-hsm`](./security/secrets-hsm/), [`pki-v2x`](./security/pki-v2x/), [`iam-identity`](./security/iam-identity/), [`ip-ai-protection`](./security/ip-ai-protection/), [`sca-oss-risk`](./security/sca-oss-risk/), [`digital-forensics`](./security/digital-forensics/), [`malware-analysis`](./security/malware-analysis/), [`purple-team`](./security/purple-team/), [`blockchain`](./security/blockchain/), [`smart-contracts`](./security/smart-contracts/) |
-| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/) |
+| [`engineering/`](./engineering/) | [`se-arch`](./engineering/se-arch/), [`sdk-libraries`](./engineering/sdk-libraries/), [`llm-ai`](./engineering/llm-ai/), [`cicd-supply-chain`](./engineering/cicd-supply-chain/), [`unified-logging`](./engineering/unified-logging/), [`health-monitoring`](./engineering/health-monitoring/), [`chaos-load`](./engineering/chaos-load/), [`ml-cv`](./engineering/ml-cv/), [`web2`](./engineering/web2/), [`bdd`](./engineering/bdd/), [`extreme-programming`](./engineering/extreme-programming/), [`async-parallel`](./engineering/async-parallel/) |
 | [`iot/`](./iot/) | [`iot-ot`](./iot/iot-ot/) |
 
 ### Track focus (at a glance)
@@ -180,6 +180,12 @@ cd systems/docker && cargo test --workspace --lib
 cd systems/unix-programming && make test
 cd networks/rpc && cargo test --workspace --lib
 cd networks/enterprise-wire && cargo test --workspace --lib
+cd networks/p2p && cargo test --workspace --lib
+cd engineering/bdd && cargo test --workspace --lib
+cd engineering/extreme-programming && cargo test --workspace --lib
+cd systems/memory-management && cargo test --workspace --lib
+cd systems/thread-safety && cargo test --workspace --lib
+cd engineering/async-parallel && cargo test --workspace --lib
 ```
 
 Each track folder is self-contained — see its `START_HERE.md`.

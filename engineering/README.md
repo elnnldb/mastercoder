@@ -12,3 +12,7 @@ Software architecture, SDK/library engineering, LLM/AI systems, CI/CD supply-cha
 | [`unified-logging/`](./unified-logging/) | Structured schemas → ECS/OTel → correlate → redact → route → gates | [START_HERE](./unified-logging/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)
+
+| [`bdd/`](./bdd/) | BDD | [START_HERE](./bdd/START_HERE.md) |
+| [`extreme-programming/`](./extreme-programming/) | XP | [START_HERE](./extreme-programming/START_HERE.md) |
+| [`async-parallel/`](./async-parallel/) | Async/parallel | [START_HERE](./async-parallel/START_HERE.md) |

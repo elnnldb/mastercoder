@@ -1,0 +1,5 @@
+[package]
+name = "m11_cpu_io_classifier"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

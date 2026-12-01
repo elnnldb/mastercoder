@@ -1,6 +1,6 @@
 # MasterCoder — hardcore coverage review (end-to-end)
 
-Review date: **2026-12-01**. Tracks audited: **73** (Wave J).
+Review date: **2026-12-01**. Tracks audited: **79** (Wave K).
 
 Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./TOPIC_GAPS_REVIEW.md) · [`PRODUCTION_REVIEW.md`](./PRODUCTION_REVIEW.md) · [`STANDARDS_INDEX.md`](./STANDARDS_INDEX.md) · [`HARDCORE_REALWORLD_REVIEW.md`](./HARDCORE_REALWORLD_REVIEW.md).
 
@@ -8,8 +8,8 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 
 | Metric | Value |
 |--------|------:|
-| Tracks | **73** |
-| Structural **HARDCORE** bar | **73/73** (Wave J: enterprise-wire P0–P2 @ SOLID depth) |
+| Tracks | **79** |
+| Structural **HARDCORE** bar | **79/79** (Wave K: P2P/BDD/XP/memory/threads/async @ SOLID) |
 | LESSONs with ASCII `## Diagram` | 100% |
 | LESSONs with `## Standards` | 100% |
 | Dual-use ethics/RoE | malware / purple / VA / DPI / appsec / forensics / smart-contracts / docker |
@@ -59,6 +59,9 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `data/ledger-payments/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `data/schema-codegen/` | 16 | 32 | 16/16 | 16/16 | 54 | 0 | 0 | **HARDCORE** |
 | `data/sql-rdbms/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
+| `engineering/async-parallel/` | 14 | 28 | 14/14 | 14/14 | 66 | 0 | 1 | **HARDCORE** |
+| `engineering/bdd/` | 14 | 28 | 14/14 | 14/14 | 61 | 0 | 1 | **HARDCORE** |
+| `engineering/extreme-programming/` | 14 | 28 | 14/14 | 14/14 | 61 | 0 | 1 | **HARDCORE** |
 | `engineering/chaos-load/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `engineering/cicd-supply-chain/` | 16 | 32 | 16/16 | 16/16 | 42 | 0 | 0 | **HARDCORE** |
 | `engineering/health-monitoring/` | 17 | 34 | 17/17 | 17/17 | 40 | 0 | 6 | **HARDCORE** |
@@ -95,6 +98,7 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `networks/messaging/` | 16 | 32 | 16/16 | 16/16 | 39 | 1 | 0 | **HARDCORE** |
 | `networks/messaging-ext/` | 17 | 34 | 17/17 | 17/17 | 38 | 1 | 0 | **HARDCORE** |
 | `networks/networking/` | 26 | 208 | 26/26 | 26/26 | 56 | 0 | 0 | **HARDCORE** |
+| `networks/p2p/` | 14 | 28 | 14/14 | 14/14 | 64 | 0 | 1 | **HARDCORE** |
 | `networks/protocols/` | 17 | 136 | 17/17 | 17/17 | 51 | 0 | 0 | **HARDCORE** |
 | `networks/rpc/` | 14 | 28 | 14/14 | 14/14 | 47 | 0 | 1 | **HARDCORE** |
 | `networks/socket-programming/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
@@ -121,8 +125,10 @@ Companions: [`TRACK_AUDIT.md`](./TRACK_AUDIT.md) · [`TOPIC_GAPS_REVIEW.md`](./T
 | `systems/containers-k8s/` | 16 | 32 | 16/16 | 16/16 | 41 | 0 | 0 | **HARDCORE** |
 | `systems/docker/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 | `systems/embedded/` | 17 | 136 | 17/17 | 17/17 | 56 | 0 | 0 | **HARDCORE** |
+| `systems/memory-management/` | 14 | 28 | 14/14 | 14/14 | 73 | 0 | 1 | **HARDCORE** |
 | `systems/re-debug/` | 16 | 128 | 16/16 | 16/16 | 38 | 0 | 0 | **HARDCORE** |
 | `systems/sysprog/` | 18 | 144 | 18/18 | 18/18 | 50 | 0 | 0 | **HARDCORE** |
+| `systems/thread-safety/` | 14 | 28 | 14/14 | 14/14 | 69 | 0 | 1 | **HARDCORE** |
 | `systems/unix-programming/` | 16 | 32 | 16/16 | 16/16 | 40 | 0 | 0 | **HARDCORE** |
 | `systems/windows-sysprog/` | 14 | 28 | 14/14 | 14/14 | 39 | 0 | 1 | **HARDCORE** |
 
@@ -179,6 +185,18 @@ Added [`networks/socket-programming/`](./networks/socket-programming/) (C, 16 mo
 | Track | Focus |
 |-------|--------|
 | [`networks/enterprise-wire/`](./networks/enterprise-wire/) | RADIUS/Diameter, SOCKS5, Redis RESP, VXLAN/Geneve, DoH/DoT, Syslog 5424, ACME, LDAP, SMB2, NETCONF/RESTCONF, Postgres FE/BE (16 mods, median ≈46, wire-caps harness). |
+
+
+## Wave K remediation (P2P / BDD / XP / memory / threads / async)
+
+| Track | Focus |
+|-------|--------|
+| [`networks/p2p/`](./networks/p2p/) | Peer/gossip/DHT/bitfield/reputation/eclipse gates |
+| [`engineering/bdd/`](./engineering/bdd/) | Gherkin/steps/outlines/living docs |
+| [`engineering/extreme-programming/`](./engineering/extreme-programming/) | TDD/CI/YAGNI/pair/velocity |
+| [`systems/memory-management/`](./systems/memory-management/) | Arena/slab/UAF tags/OOM |
+| [`systems/thread-safety/`](./systems/thread-safety/) | Deadlock/atomics/MPMC/ABA |
+| [`engineering/async-parallel/`](./engineering/async-parallel/) | Futures/cancel/work-steal/pipeline |
 
 ## Residual (honest — not curriculum holes)
 

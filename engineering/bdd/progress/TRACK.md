@@ -1,0 +1,30 @@
+# Progress — BDD (Behavior-Driven Development)
+
+- [ ] `00-01` bdd-mindset
+- [ ] `00-02` bdd-mindset
+- [ ] `01-01` gherkin-parse
+- [ ] `01-02` gherkin-parse
+- [ ] `02-01` step-registry
+- [ ] `02-02` step-registry
+- [ ] `03-01` scenario-outline
+- [ ] `03-02` scenario-outline
+- [ ] `04-01` tags-hooks-order
+- [ ] `04-02` tags-hooks-order
+- [ ] `05-01` failing-assertion-map
+- [ ] `05-02` failing-assertion-map
+- [ ] `06-01` living-doc-gate
+- [ ] `06-02` living-doc-gate
+- [ ] `07-01` flaky-detect-sketch
+- [ ] `07-02` flaky-detect-sketch
+- [ ] `08-01` data-tables
+- [ ] `08-02` data-tables
+- [ ] `09-01` background-steps
+- [ ] `09-02` background-steps
+- [ ] `10-01` cucumber-json-report
+- [ ] `10-02` cucumber-json-report
+- [ ] `11-01` ambiguous-step-detect
+- [ ] `11-02` ambiguous-step-detect
+- [ ] `12-01` example-matching
+- [ ] `12-02` example-matching
+- [ ] `13-01` delivery-bdd-gate
+- [ ] `13-02` delivery-bdd-gate

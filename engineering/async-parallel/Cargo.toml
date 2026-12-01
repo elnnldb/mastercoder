@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-async-parallel-mindset",
+    "01-future-state-machine",
+    "02-async-task-queue",
+    "03-cancellation-token",
+    "04-timeout-select-race",
+    "05-structured-concurrency",
+    "06-backpressure-channel",
+    "07-work-stealing-deque",
+    "08-data-parallel-chunk",
+    "09-pipeline-stages",
+    "10-rayon-join-fork",
+    "11-cpu-io-classifier",
+    "12-shutdown-drain",
+    "13-delivery-async-parallel-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

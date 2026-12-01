@@ -1,0 +1,5 @@
+[package]
+name = "m09_reputation_ban_score"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

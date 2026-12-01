@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-xp-mindset",
+    "01-tdd-rgr",
+    "02-characterization-tests",
+    "03-yagni-feature-flag",
+    "04-ci-green-gate",
+    "05-pair-rotation",
+    "06-small-release-checklist",
+    "07-spike-timebox",
+    "08-refactor-safety",
+    "09-collective-ownership",
+    "10-coding-standard-lint",
+    "11-customer-acceptance",
+    "12-velocity-pace-cap",
+    "13-delivery-xp-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

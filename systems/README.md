@@ -13,6 +13,8 @@ Low-level systems programming, binaries, compute, and debug/RE (mostly portable 
 | [`re-debug/`](./re-debug/) | Debugger model → toy RE → safe scope | [START_HERE](./re-debug/START_HERE.md) |
 | [`containers-k8s/`](./containers-k8s/) | OCI → PodSpec → Services → NetPol → HPA/RBAC (host-testable) | [START_HERE](./containers-k8s/START_HERE.md) |
 | [`docker/`](./docker/) | Dockerfile/cache → tag/digest → Compose → non-root gates (no live daemon) | [START_HERE](./docker/START_HERE.md) |
+| [`memory-management/`](./memory-management/) | Arena/slab/UAF tags/OOM gates (SOLID) | [START_HERE](./memory-management/START_HERE.md) |
+| [`thread-safety/`](./thread-safety/) | Deadlock/atomics/MPMC/ABA (SOLID) | [START_HERE](./thread-safety/START_HERE.md) |
 | [`windows-sysprog/`](./windows-sysprog/) | Win32 HANDLE/path/ACL/job/PE host sketches | [START_HERE](./windows-sysprog/START_HERE.md) |
 
 Hub: [`../README.md`](../README.md)

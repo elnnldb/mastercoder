@@ -1,0 +1,5 @@
+[package]
+name = "m10_cucumber_json_report"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

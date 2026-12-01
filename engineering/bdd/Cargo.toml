@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-bdd-mindset",
+    "01-gherkin-parse",
+    "02-step-registry",
+    "03-scenario-outline",
+    "04-tags-hooks-order",
+    "05-failing-assertion-map",
+    "06-living-doc-gate",
+    "07-flaky-detect-sketch",
+    "08-data-tables",
+    "09-background-steps",
+    "10-cucumber-json-report",
+    "11-ambiguous-step-detect",
+    "12-example-matching",
+    "13-delivery-bdd-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

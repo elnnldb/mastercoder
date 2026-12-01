@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-thread-safety-mindset",
+    "01-mutex-lock-order",
+    "02-deadlock-detect-sketch",
+    "03-rwlock-readers-writers",
+    "04-atomics-happens-before",
+    "05-thread-safe-counter",
+    "06-mpmc-queue-sketch",
+    "07-happens-before-edge",
+    "08-false-sharing-pad",
+    "09-thread-park-timeout",
+    "10-interruptible-cancel",
+    "11-barrier-sync",
+    "12-treiber-stack-aba",
+    "13-delivery-thread-safety-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

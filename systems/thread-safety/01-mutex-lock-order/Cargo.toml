@@ -1,0 +1,5 @@
+[package]
+name = "m01_mutex_lock_order"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

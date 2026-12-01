@@ -1,0 +1,5 @@
+[package]
+name = "m01_future_state_machine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

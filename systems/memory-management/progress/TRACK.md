@@ -1,0 +1,30 @@
+# Progress — memory-management
+
+- [ ] `00-01` memory-mindset
+- [ ] `00-02` memory-mindset
+- [ ] `01-01` stack-heap-accounting
+- [ ] `01-02` stack-heap-accounting
+- [ ] `02-01` arena-bump-alloc
+- [ ] `02-02` arena-bump-alloc
+- [ ] `03-01` freelist-sketch
+- [ ] `03-02` freelist-sketch
+- [ ] `04-01` slab-class-sizes
+- [ ] `04-02` slab-class-sizes
+- [ ] `05-01` alignment-padding
+- [ ] `05-02` alignment-padding
+- [ ] `06-01` uaf-detect-sketch
+- [ ] `06-02` uaf-detect-sketch
+- [ ] `07-01` double-free-detect
+- [ ] `07-02` double-free-detect
+- [ ] `08-01` leak-budget-watermark
+- [ ] `08-02` leak-budget-watermark
+- [ ] `09-01` numa-locality-hint
+- [ ] `09-02` numa-locality-hint
+- [ ] `10-01` huge-page-policy
+- [ ] `10-02` huge-page-policy
+- [ ] `11-01` oom-fail-closed
+- [ ] `11-02` oom-fail-closed
+- [ ] `12-01` compaction-relocate
+- [ ] `12-02` compaction-relocate
+- [ ] `13-01` delivery-memory-gate
+- [ ] `13-02` delivery-memory-gate

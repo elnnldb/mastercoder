@@ -1,0 +1,5 @@
+[package]
+name = "m08_leak_budget_watermark"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

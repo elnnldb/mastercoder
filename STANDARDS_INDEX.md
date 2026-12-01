@@ -104,3 +104,9 @@ Every domain track also has `REFERENCES.md` at its root (module → RFC/ISO/OASI
 | Enterprise wire (P0–P2) | RFC 2865/6733/1928/7348/8926/8484/7858/5424/8555/4511/6241/8040; RESP; MS-SMB2; Postgres FE/BE | [`networks/enterprise-wire/REFERENCES.md`](./networks/enterprise-wire/REFERENCES.md) |
 
 **Policy:** Prefer normative text (IETF / ISO / OASIS / NIST / Khronos / vendor ABI). When no single standard exists, LESSONS mark **industry practice** and still point at the closest authoritative source.
+| P2P systems | Peer protocols; Kademlia XOR; BitTorrent-like piece selection — host façades | [`networks/p2p/REFERENCES.md`](./networks/p2p/REFERENCES.md) |
+| BDD | Gherkin/Cucumber practice; living documentation | [`engineering/bdd/REFERENCES.md`](./engineering/bdd/REFERENCES.md) |
+| Extreme Programming | XP/TDD practices (Beck); CI green-main gates | [`engineering/extreme-programming/REFERENCES.md`](./engineering/extreme-programming/REFERENCES.md) |
+| Memory management | Allocator/arena practice; generation-tag UAF sketches | [`systems/memory-management/REFERENCES.md`](./systems/memory-management/REFERENCES.md) |
+| Thread safety | Mutex ordering; atomics memory-order labels; ABA | [`systems/thread-safety/REFERENCES.md`](./systems/thread-safety/REFERENCES.md) |
+| Async & parallel | Futures/structured concurrency; work-stealing; backpressure | [`engineering/async-parallel/REFERENCES.md`](./engineering/async-parallel/REFERENCES.md) |

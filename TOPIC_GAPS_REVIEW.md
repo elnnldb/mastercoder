@@ -90,7 +90,7 @@ Wave E–H closed prior holes and added Web2/blockchain/smart-contracts/Docker/U
 
 | Metric | Count |
 |--------|------:|
-| Tracks | **73** |
+| Tracks | **79** |
 | `LESSON.md` with ASCII `## Diagram` | 100% |
 | Mermaid in LESSONs | 0 |
 | FIDELITY banners on `*sketch*` modules | 100% |

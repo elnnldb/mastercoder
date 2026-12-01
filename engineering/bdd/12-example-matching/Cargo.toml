@@ -1,0 +1,5 @@
+[package]
+name = "m12_example_matching"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

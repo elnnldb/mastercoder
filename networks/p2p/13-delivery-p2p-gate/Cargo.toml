@@ -1,0 +1,5 @@
+[package]
+name = "m13_delivery_p2p_gate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

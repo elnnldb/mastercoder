@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "00-p2p-mindset",
+    "01-peer-identity",
+    "02-handshake",
+    "03-gossip-fanout",
+    "04-dht-kademlia-xor",
+    "05-peer-discovery-bootstrap",
+    "06-nat-hole-punch-policy",
+    "07-piece-bitfield",
+    "08-rarest-first-select",
+    "09-reputation-ban-score",
+    "10-message-framing-cap",
+    "11-eclipse-sybil-gate",
+    "12-churn-membership",
+    "13-delivery-p2p-gate",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"

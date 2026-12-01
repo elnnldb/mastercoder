@@ -1,0 +1,5 @@
+[package]
+name = "m12_treiber_stack_aba"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

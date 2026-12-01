@@ -1,0 +1,5 @@
+[package]
+name = "m12_velocity_pace_cap"
+version.workspace = true
+edition.workspace = true
+license.workspace = true

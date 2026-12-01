@@ -1,0 +1,30 @@
+# Progress — Extreme Programming practices
+
+- [ ] `00-01` xp-mindset
+- [ ] `00-02` xp-mindset
+- [ ] `01-01` tdd-rgr
+- [ ] `01-02` tdd-rgr
+- [ ] `02-01` characterization-tests
+- [ ] `02-02` characterization-tests
+- [ ] `03-01` yagni-feature-flag
+- [ ] `03-02` yagni-feature-flag
+- [ ] `04-01` ci-green-gate
+- [ ] `04-02` ci-green-gate
+- [ ] `05-01` pair-rotation
+- [ ] `05-02` pair-rotation
+- [ ] `06-01` small-release-checklist
+- [ ] `06-02` small-release-checklist
+- [ ] `07-01` spike-timebox
+- [ ] `07-02` spike-timebox
+- [ ] `08-01` refactor-safety
+- [ ] `08-02` refactor-safety
+- [ ] `09-01` collective-ownership
+- [ ] `09-02` collective-ownership
+- [ ] `10-01` coding-standard-lint
+- [ ] `10-02` coding-standard-lint
+- [ ] `11-01` customer-acceptance
+- [ ] `11-02` customer-acceptance
+- [ ] `12-01` velocity-pace-cap
+- [ ] `12-02` velocity-pace-cap
+- [ ] `13-01` delivery-xp-gate
+- [ ] `13-02` delivery-xp-gate
