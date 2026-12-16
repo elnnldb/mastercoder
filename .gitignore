@@ -4,6 +4,7 @@
 .idea/
 .vscode/
 _gen/
+__tmp__/
 
 # JS
 **/node_modules/
